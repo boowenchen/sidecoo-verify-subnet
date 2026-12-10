@@ -1,0 +1,727 @@
+{
+  "kind": "local signed dispatch, fresh public EVM RPC reads",
+  "results": [
+    {
+      "caseId": "live-8453-001",
+      "status": "SETTLED",
+      "allocated": "48713/50",
+      "rpcCallsByMiner": 8,
+      "truth": "VERIFIED"
+    },
+    {
+      "caseId": "live-56-001",
+      "status": "SETTLED",
+      "allocated": "98191/100",
+      "rpcCallsByMiner": 8,
+      "truth": "VERIFIED"
+    }
+  ],
+  "rounds": [
+    {
+      "caseId": "live-8453-001",
+      "credits": {
+        "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": "0",
+        "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": "0",
+        "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": "48713/50"
+      },
+      "delivery": {
+        "closedMs": 1796834869375,
+        "commit": {
+          "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": {
+            "reason": "accepted",
+            "receivedMs": 1796834846196,
+            "rpcCalls": 0
+          },
+          "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": {
+            "reason": "accepted",
+            "receivedMs": 1796834846082,
+            "rpcCalls": 0
+          },
+          "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": {
+            "reason": "accepted",
+            "receivedMs": 1796834851739,
+            "rpcCalls": 8
+          }
+        },
+        "openMs": 1796834844165,
+        "reveal": {
+          "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": {
+            "reason": "accepted",
+            "receivedMs": 1796834859280
+          },
+          "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": {
+            "reason": "accepted",
+            "receivedMs": 1796834859280
+          },
+          "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": {
+            "reason": "accepted",
+            "receivedMs": 1796834859282
+          }
+        }
+      },
+      "receipt": {
+        "allocated": "48713/50",
+        "blockHash": "0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5",
+        "budget": 1000,
+        "chainId": 8453,
+        "credits": {
+          "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": "0",
+          "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": "0",
+          "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": "48713/50"
+        },
+        "paidFacts": [
+          "[8453,\"0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5\",\"0x73c13dcb94c6ed56145c7bdbbe95738ba3b495a1dc7a1beeef2e56e6f96d1661\",12,\"erc20.transfer\"]"
+        ],
+        "roundId": "live-8453-001",
+        "scores": {
+          "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": {
+            "G": 0,
+            "L": 0,
+            "N": 0,
+            "P": 0,
+            "Q": 0,
+            "QExact": "0",
+            "R": null,
+            "awardedFacts": [],
+            "credit": "0",
+            "fp": 0,
+            "reason": "miner-abstained",
+            "tp": 0
+          },
+          "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": {
+            "G": 0,
+            "L": 0,
+            "N": 0,
+            "P": 0,
+            "Q": 0,
+            "QExact": "0",
+            "R": null,
+            "awardedFacts": [],
+            "credit": "0",
+            "fp": 0,
+            "reason": "miner-abstained",
+            "tp": 0
+          },
+          "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": {
+            "G": 1,
+            "L": 0.7426,
+            "N": 1.0,
+            "P": 1.0,
+            "Q": 0.97426,
+            "QExact": "48713/50000",
+            "R": 1.0,
+            "awardedFacts": [
+              {
+                "credit": "48713/50",
+                "fact": "[8453,\"0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5\",\"0x73c13dcb94c6ed56145c7bdbbe95738ba3b495a1dc7a1beeef2e56e6f96d1661\",12,\"erc20.transfer\"]",
+                "resourceShare": "1"
+              }
+            ],
+            "credit": "48713/50",
+            "fp": 0,
+            "reason": "valid",
+            "tp": 1
+          }
+        },
+        "status": "SETTLED",
+        "unallocated": "1287/50",
+        "unitBudget": "1000",
+        "weights": {
+          "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": 0,
+          "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": 0,
+          "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": 65535
+        }
+      },
+      "roundId": "live-8453-001",
+      "schema": "sidecoo.verify/1",
+      "transcript": {
+        "attestation": {
+          "kind": "transcript",
+          "sha256": "fc392e3fa9c10239ab5e974174ffaa15f4ed6e2662d7f3103477cb87caf290c0",
+          "signature": "58603f51542316941a4d6ccc21509b1c80d620dbdc681e45515c8ec48f611e18bd0f0423547b14d6365752085054ded1ab21fae759c78e59bbc502ef2804b182"
+        },
+        "descriptor": {
+          "admission": {
+            "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": 100,
+            "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": 100,
+            "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": 100
+          },
+          "blockHash": "0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5",
+          "budget": 1000,
+          "chainId": 8453,
+          "commitEndMs": 1796834859165,
+          "openedMs": 1796834844165,
+          "revealEndMs": 1796834866165,
+          "roundId": "live-8453-001",
+          "selectionCommitment": "fd3ff95b94c9ea3ddfaeab69ad945277111786c1d6ac3fc3c791bb3d17d86f20",
+          "signature": "e8391e20485234a9cb68a9b46bb9fa275128ec358ee75e29d34c9ae0475e2263e3ba82a7130fba05dd0181279a8cb758898948755d8a2dcdbe3bb70e91105983",
+          "validator": "5ELpMgsQtqcC7C65MCAFof4ziVuzZfWkqif9kM4tqkwYkfH6",
+          "version": "sidecoo/settlement/1"
+        },
+        "events": [
+          {
+            "kind": "commit",
+            "packet": {
+              "chainId": 8453,
+              "commitment": "62fd1e14c669370f9e78a1858a773ddd5c11f410410f3239e439ba965b29a0fb",
+              "descriptorHash": "d418daffb3e89bd578865b3179a96d0b9fd168ed742e1ee55878362817b7945f",
+              "hotkey": "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn",
+              "kind": "commit",
+              "roundId": "live-8453-001",
+              "signature": "38639c91d65b0287c5a56504cfb2591dcb66a413d19ef31e243804d95ce49947971877c233c1c3271e262daf11a104a59db7eb3d34eac50a7b6511ea7ee2998f"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834846082
+          },
+          {
+            "kind": "commit",
+            "packet": {
+              "chainId": 8453,
+              "commitment": "8ce4d408b16ddc0c0067a9ccef579abc470d147720a45e19e9967eb05ac93411",
+              "descriptorHash": "d418daffb3e89bd578865b3179a96d0b9fd168ed742e1ee55878362817b7945f",
+              "hotkey": "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V",
+              "kind": "commit",
+              "roundId": "live-8453-001",
+              "signature": "d8c90d8d44c463c252c18acaec7497614c98456224714a788d369685eab5e843ca665e4426d8dc1f2458bde5a2eb77fa9769800f2b15fcba5f50912ab4190489"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834846196
+          },
+          {
+            "kind": "commit",
+            "packet": {
+              "chainId": 8453,
+              "commitment": "55b39ccb79eaf800f730c6f772112ac05ff01f59aba9b3e4e81ea60c65180e42",
+              "descriptorHash": "d418daffb3e89bd578865b3179a96d0b9fd168ed742e1ee55878362817b7945f",
+              "hotkey": "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA",
+              "kind": "commit",
+              "roundId": "live-8453-001",
+              "signature": "9869b6c8e886ec8e3feac74816d59500611bb699926f18651b9effafd3500a695fef5800b6601a2c4349794bbd1f7953feef0b7a92f3d2920e875f1dfd2e4887"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834851739
+          },
+          {
+            "kind": "reveal",
+            "packet": {
+              "answer": {
+                "facts": [],
+                "status": "UNKNOWN"
+              },
+              "chainId": 8453,
+              "descriptorHash": "d418daffb3e89bd578865b3179a96d0b9fd168ed742e1ee55878362817b7945f",
+              "hotkey": "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn",
+              "kind": "reveal",
+              "roundId": "live-8453-001",
+              "salt": "e4a774e5978586a11669650ac8b59ec8e635c3d33bb6bb78c74eb55a43e4b37d",
+              "signature": "14fc2c5a4fa559d131a66757505e635e5cbf8430f343a0c7fe2acf62605b6b0294474a65854027db0c5c550d8b29def073c1170c660641cd176f9b0cee1ac68d"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834859280
+          },
+          {
+            "kind": "reveal",
+            "packet": {
+              "answer": {
+                "facts": [],
+                "status": "UNKNOWN"
+              },
+              "chainId": 8453,
+              "descriptorHash": "d418daffb3e89bd578865b3179a96d0b9fd168ed742e1ee55878362817b7945f",
+              "hotkey": "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V",
+              "kind": "reveal",
+              "roundId": "live-8453-001",
+              "salt": "7a8fa9c9e8886f3eac3cc53d1c6429288f3c0d2551d0d70d3f9e5db35637ca9c",
+              "signature": "325ea2922bed7bb72e0d345b4376a90d89a5c9da7d5e087ee852da282366f21c28ceed0c73301e35dad901748b04c27c599533cfbc3698871578228a808cf386"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834859280
+          },
+          {
+            "kind": "reveal",
+            "packet": {
+              "answer": {
+                "facts": [
+                  {
+                    "amountRaw": "18500",
+                    "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                    "blockHash": "0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5",
+                    "chainId": 8453,
+                    "factType": "erc20.transfer",
+                    "from": "0xa0208cb600eee0faac8b20a05942664fa6e05fd6",
+                    "logIndex": 12,
+                    "to": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+                    "txHash": "0x73c13dcb94c6ed56145c7bdbbe95738ba3b495a1dc7a1beeef2e56e6f96d1661"
+                  }
+                ],
+                "status": "VERIFIED"
+              },
+              "chainId": 8453,
+              "descriptorHash": "d418daffb3e89bd578865b3179a96d0b9fd168ed742e1ee55878362817b7945f",
+              "hotkey": "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA",
+              "kind": "reveal",
+              "roundId": "live-8453-001",
+              "salt": "7eddac7421c3a3bd3b94aa3130bd76c705873a1e59fffbc14f155b7b645144e8",
+              "signature": "3e83f35a126f1fe56270feb64b6e6df6d7298e4f7be0e44700d9babdf528a67d889577c19f13c303b9e51dfb300128f38329c93e3e067156cc4eba101bfeb581"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834859282
+          }
+        ],
+        "prepaid": [],
+        "receipt": {
+          "allocated": "48713/50",
+          "blockHash": "0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5",
+          "budget": 1000,
+          "chainId": 8453,
+          "credits": {
+            "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": "0",
+            "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": "0",
+            "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": "48713/50"
+          },
+          "paidFacts": [
+            "[8453,\"0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5\",\"0x73c13dcb94c6ed56145c7bdbbe95738ba3b495a1dc7a1beeef2e56e6f96d1661\",12,\"erc20.transfer\"]"
+          ],
+          "roundId": "live-8453-001",
+          "scores": {
+            "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": {
+              "G": 0,
+              "L": 0,
+              "N": 0,
+              "P": 0,
+              "Q": 0,
+              "QExact": "0",
+              "R": null,
+              "awardedFacts": [],
+              "credit": "0",
+              "fp": 0,
+              "reason": "miner-abstained",
+              "tp": 0
+            },
+            "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": {
+              "G": 0,
+              "L": 0,
+              "N": 0,
+              "P": 0,
+              "Q": 0,
+              "QExact": "0",
+              "R": null,
+              "awardedFacts": [],
+              "credit": "0",
+              "fp": 0,
+              "reason": "miner-abstained",
+              "tp": 0
+            },
+            "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": {
+              "G": 1,
+              "L": 0.7426,
+              "N": 1.0,
+              "P": 1.0,
+              "Q": 0.97426,
+              "QExact": "48713/50000",
+              "R": 1.0,
+              "awardedFacts": [
+                {
+                  "credit": "48713/50",
+                  "fact": "[8453,\"0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5\",\"0x73c13dcb94c6ed56145c7bdbbe95738ba3b495a1dc7a1beeef2e56e6f96d1661\",12,\"erc20.transfer\"]",
+                  "resourceShare": "1"
+                }
+              ],
+              "credit": "48713/50",
+              "fp": 0,
+              "reason": "valid",
+              "tp": 1
+            }
+          },
+          "status": "SETTLED",
+          "unallocated": "1287/50",
+          "unitBudget": "1000",
+          "weights": {
+            "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": 0,
+            "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": 0,
+            "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": 65535
+          }
+        },
+        "selection": {
+          "baseline": [],
+          "caseDigest": "ee113a349e280939610951438d8e18a62287c7631169fcf0236c82e02e49b307",
+          "caseId": "live-8453-001",
+          "selectionVersion": "frozen-catalog-v1"
+        },
+        "selectionSalt": "ef56fe07d5ca358b3b4cf7d2d31b8b9a48e5e7c94d5782d5c81d079a65f396be",
+        "settledMs": 1796834868055,
+        "truth": {
+          "complete": true,
+          "facts": [
+            {
+              "amountRaw": "18500",
+              "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "blockHash": "0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5",
+              "chainId": 8453,
+              "factType": "erc20.transfer",
+              "from": "0xa0208cb600eee0faac8b20a05942664fa6e05fd6",
+              "logIndex": 12,
+              "to": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+              "txHash": "0x73c13dcb94c6ed56145c7bdbbe95738ba3b495a1dc7a1beeef2e56e6f96d1661"
+            }
+          ],
+          "scopeDigest": "3e508ae6ebd2404a662b32847e43e0b40b7d35575cf8cc72f801ee0bdc36a44b",
+          "status": "VERIFIED"
+        }
+      }
+    },
+    {
+      "caseId": "live-56-001",
+      "credits": {
+        "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": "0",
+        "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": "0",
+        "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": "98191/100"
+      },
+      "delivery": {
+        "closedMs": 1796834868211,
+        "commit": {
+          "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": {
+            "reason": "accepted",
+            "receivedMs": 1796834845921,
+            "rpcCalls": 0
+          },
+          "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": {
+            "reason": "accepted",
+            "receivedMs": 1796834845912,
+            "rpcCalls": 0
+          },
+          "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": {
+            "reason": "accepted",
+            "receivedMs": 1796834850586,
+            "rpcCalls": 8
+          }
+        },
+        "openMs": 1796834843777,
+        "reveal": {
+          "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": {
+            "reason": "accepted",
+            "receivedMs": 1796834859281
+          },
+          "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": {
+            "reason": "accepted",
+            "receivedMs": 1796834859137
+          },
+          "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": {
+            "reason": "accepted",
+            "receivedMs": 1796834859050
+          }
+        }
+      },
+      "receipt": {
+        "allocated": "98191/100",
+        "blockHash": "0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9",
+        "budget": 1000,
+        "chainId": 56,
+        "credits": {
+          "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": "0",
+          "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": "0",
+          "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": "98191/100"
+        },
+        "paidFacts": [
+          "[56,\"0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9\",\"0x293d0a8fc6f6b41d32a2cdc21586b481818cab2d25597fc5d0fb7ff181a2e614\",32,\"erc20.transfer\"]"
+        ],
+        "roundId": "live-56-001",
+        "scores": {
+          "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": {
+            "G": 0,
+            "L": 0,
+            "N": 0,
+            "P": 0,
+            "Q": 0,
+            "QExact": "0",
+            "R": null,
+            "awardedFacts": [],
+            "credit": "0",
+            "fp": 0,
+            "reason": "miner-abstained",
+            "tp": 0
+          },
+          "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": {
+            "G": 0,
+            "L": 0,
+            "N": 0,
+            "P": 0,
+            "Q": 0,
+            "QExact": "0",
+            "R": null,
+            "awardedFacts": [],
+            "credit": "0",
+            "fp": 0,
+            "reason": "miner-abstained",
+            "tp": 0
+          },
+          "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": {
+            "G": 1,
+            "L": 0.8191,
+            "N": 1.0,
+            "P": 1.0,
+            "Q": 0.98191,
+            "QExact": "98191/100000",
+            "R": 1.0,
+            "awardedFacts": [
+              {
+                "credit": "98191/100",
+                "fact": "[56,\"0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9\",\"0x293d0a8fc6f6b41d32a2cdc21586b481818cab2d25597fc5d0fb7ff181a2e614\",32,\"erc20.transfer\"]",
+                "resourceShare": "1"
+              }
+            ],
+            "credit": "98191/100",
+            "fp": 0,
+            "reason": "valid",
+            "tp": 1
+          }
+        },
+        "status": "SETTLED",
+        "unallocated": "1809/100",
+        "unitBudget": "1000",
+        "weights": {
+          "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": 0,
+          "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": 0,
+          "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": 65535
+        }
+      },
+      "roundId": "live-56-001",
+      "schema": "sidecoo.verify/1",
+      "transcript": {
+        "attestation": {
+          "kind": "transcript",
+          "sha256": "076d3fd1e1953d08ac6d4be622113a71a8a26bb654a1fc9a1ce02177f5b71b86",
+          "signature": "362571c6013f03b99715e84d69616bc35ddef4a1c5ca41e437ed964401a23e73b5052a039a9cce28ed1223b72718745bdc60d2962f9075da7d30c1792d2abe80"
+        },
+        "descriptor": {
+          "admission": {
+            "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": 100,
+            "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": 100,
+            "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": 100
+          },
+          "blockHash": "0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9",
+          "budget": 1000,
+          "chainId": 56,
+          "commitEndMs": 1796834858777,
+          "openedMs": 1796834843777,
+          "revealEndMs": 1796834865777,
+          "roundId": "live-56-001",
+          "selectionCommitment": "4293f739f1efd5ce6466db551638ec1a2923459698a16152f486d23b974e71df",
+          "signature": "4c7927c57e460c9ed1c2489b9832a49c59e39f2fc0f727b9b1beccc458ac796ed5289f696d07f2c35257b170aa2314ddfc1d33a43f9f6d09a89d66c94bfbf382",
+          "validator": "5ELpMgsQtqcC7C65MCAFof4ziVuzZfWkqif9kM4tqkwYkfH6",
+          "version": "sidecoo/settlement/1"
+        },
+        "events": [
+          {
+            "kind": "commit",
+            "packet": {
+              "chainId": 56,
+              "commitment": "062c2ae1e4d6f7de4984ee4330bcac84e35f807248003c29b90fbf2fbba69268",
+              "descriptorHash": "5c63ff06ff9f907dd124831ca113da5fbf8dd61ecbf5b0d1f6ae09b9218e5e89",
+              "hotkey": "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn",
+              "kind": "commit",
+              "roundId": "live-56-001",
+              "signature": "a0f59675d0e90d60ecce5f7737dd5febdafa0dcb16691ebc6339a60fd052f525f9a17fe52f1e52c6f78f16c1dbb7b6daa5f190bdf0dfe1125c60993c9dce4080"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834845912
+          },
+          {
+            "kind": "commit",
+            "packet": {
+              "chainId": 56,
+              "commitment": "3a45fda62d01f523d375375eb15f67d470efd20d7287d01760c976a16a4de175",
+              "descriptorHash": "5c63ff06ff9f907dd124831ca113da5fbf8dd61ecbf5b0d1f6ae09b9218e5e89",
+              "hotkey": "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V",
+              "kind": "commit",
+              "roundId": "live-56-001",
+              "signature": "d62a60ea6547fe40b47eeec5e9b6f840c460940e03756a779933f1d82fc34e51245ef2cb855ed833f366db0c56525b3ed42a85260e1f725e14ac545ccd37d88f"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834845921
+          },
+          {
+            "kind": "commit",
+            "packet": {
+              "chainId": 56,
+              "commitment": "35057abe3676b4c6b4fa3dc3ddc5c040614a930691e348752368269fd94c926c",
+              "descriptorHash": "5c63ff06ff9f907dd124831ca113da5fbf8dd61ecbf5b0d1f6ae09b9218e5e89",
+              "hotkey": "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA",
+              "kind": "commit",
+              "roundId": "live-56-001",
+              "signature": "b6cd4bd26852b02ff3c6b000896ea54c9619f0cf44ec3338a94cad035c45fd29899265031d2af5aafbacc7921692ea4f98e3f212aba0c6203cb3dc0bfac91683"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834850586
+          },
+          {
+            "kind": "reveal",
+            "packet": {
+              "answer": {
+                "facts": [
+                  {
+                    "amountRaw": "490885196579395268592",
+                    "asset": "0x55d398326f99059ff775485246999027b3197955",
+                    "blockHash": "0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9",
+                    "chainId": 56,
+                    "factType": "erc20.transfer",
+                    "from": "0x46cf1cf8c69595804ba91dfdd8d6b960c9b0a7c4",
+                    "logIndex": 32,
+                    "to": "0x76801132a22801640284cd67f7dd41fed2926b6a",
+                    "txHash": "0x293d0a8fc6f6b41d32a2cdc21586b481818cab2d25597fc5d0fb7ff181a2e614"
+                  }
+                ],
+                "status": "VERIFIED"
+              },
+              "chainId": 56,
+              "descriptorHash": "5c63ff06ff9f907dd124831ca113da5fbf8dd61ecbf5b0d1f6ae09b9218e5e89",
+              "hotkey": "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA",
+              "kind": "reveal",
+              "roundId": "live-56-001",
+              "salt": "a5e3bb3d3ddffcf0cbcd4697e6199eedc011b9122ecb68ded156c1722ad8fc7e",
+              "signature": "c88627e43fc6083b34ad788d755749459a18ae83194b048e4937a925b03efe738224a30aee060a587c50a9e36f67ceb82d095e45bdfeaab8f79eb51473a0ad81"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834859050
+          },
+          {
+            "kind": "reveal",
+            "packet": {
+              "answer": {
+                "facts": [],
+                "status": "UNKNOWN"
+              },
+              "chainId": 56,
+              "descriptorHash": "5c63ff06ff9f907dd124831ca113da5fbf8dd61ecbf5b0d1f6ae09b9218e5e89",
+              "hotkey": "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn",
+              "kind": "reveal",
+              "roundId": "live-56-001",
+              "salt": "7be66d5e80b26fc56ea8a2718e0074688ce4e1bdc6bae1f1965f9253b293fb0a",
+              "signature": "bc593632e375d25ab364548c9feb4b1c5d5c21d934eebbd57de038721be0d840dba59c64fa80d51aed0bf5b2056b8bac9228bb64b261219b4cc2c05ca4547983"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834859137
+          },
+          {
+            "kind": "reveal",
+            "packet": {
+              "answer": {
+                "facts": [],
+                "status": "UNKNOWN"
+              },
+              "chainId": 56,
+              "descriptorHash": "5c63ff06ff9f907dd124831ca113da5fbf8dd61ecbf5b0d1f6ae09b9218e5e89",
+              "hotkey": "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V",
+              "kind": "reveal",
+              "roundId": "live-56-001",
+              "salt": "3d8b6781e58a33f4593aed0931a8e1ad071a2d5532bbb269f02e08ffed041f74",
+              "signature": "f4ca2777d37785e9b7d8df337539b4ee312ac2ad5ab02374db131f495e181e2228cc36da345b102189c861c5d4016f34b5fd4c27d5bb43317220d2a19197c48f"
+            },
+            "reason": "accepted",
+            "receivedMs": 1796834859281
+          }
+        ],
+        "prepaid": [],
+        "receipt": {
+          "allocated": "98191/100",
+          "blockHash": "0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9",
+          "budget": 1000,
+          "chainId": 56,
+          "credits": {
+            "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": "0",
+            "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": "0",
+            "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": "98191/100"
+          },
+          "paidFacts": [
+            "[56,\"0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9\",\"0x293d0a8fc6f6b41d32a2cdc21586b481818cab2d25597fc5d0fb7ff181a2e614\",32,\"erc20.transfer\"]"
+          ],
+          "roundId": "live-56-001",
+          "scores": {
+            "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": {
+              "G": 0,
+              "L": 0,
+              "N": 0,
+              "P": 0,
+              "Q": 0,
+              "QExact": "0",
+              "R": null,
+              "awardedFacts": [],
+              "credit": "0",
+              "fp": 0,
+              "reason": "miner-abstained",
+              "tp": 0
+            },
+            "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": {
+              "G": 0,
+              "L": 0,
+              "N": 0,
+              "P": 0,
+              "Q": 0,
+              "QExact": "0",
+              "R": null,
+              "awardedFacts": [],
+              "credit": "0",
+              "fp": 0,
+              "reason": "miner-abstained",
+              "tp": 0
+            },
+            "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": {
+              "G": 1,
+              "L": 0.8191,
+              "N": 1.0,
+              "P": 1.0,
+              "Q": 0.98191,
+              "QExact": "98191/100000",
+              "R": 1.0,
+              "awardedFacts": [
+                {
+                  "credit": "98191/100",
+                  "fact": "[56,\"0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9\",\"0x293d0a8fc6f6b41d32a2cdc21586b481818cab2d25597fc5d0fb7ff181a2e614\",32,\"erc20.transfer\"]",
+                  "resourceShare": "1"
+                }
+              ],
+              "credit": "98191/100",
+              "fp": 0,
+              "reason": "valid",
+              "tp": 1
+            }
+          },
+          "status": "SETTLED",
+          "unallocated": "1809/100",
+          "unitBudget": "1000",
+          "weights": {
+            "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": 0,
+            "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": 0,
+            "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": 65535
+          }
+        },
+        "selection": {
+          "baseline": [],
+          "caseDigest": "4cc1b4ee9ae9000794cbf67ba0a1662339ee995cbcdad46697f52dbd5acb668b",
+          "caseId": "live-56-001",
+          "selectionVersion": "frozen-catalog-v1"
+        },
+        "selectionSalt": "1673c77bcd07d4fce23229df60f64609da03fcc02e3a07c25db0bfc9a8e530ac",
+        "settledMs": 1796834867631,
+        "truth": {
+          "complete": true,
+          "facts": [
+            {
+              "amountRaw": "490885196579395268592",
+              "asset": "0x55d398326f99059ff775485246999027b3197955",
+              "blockHash": "0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9",
+              "chainId": 56,
+              "factType": "erc20.transfer",
+              "from": "0x46cf1cf8c69595804ba91dfdd8d6b960c9b0a7c4",
+              "logIndex": 32,
+              "to": "0x76801132a22801640284cd67f7dd41fed2926b6a",
+              "txHash": "0x293d0a8fc6f6b41d32a2cdc21586b481818cab2d25597fc5d0fb7ff181a2e614"
+            }
+          ],
+          "scopeDigest": "c76dead77d8900b2c06d2d72775b34c6e195b19644abb0360c59ee62f8ddb4c1",
+          "status": "VERIFIED"
+        }
+      }
+    }
+  ]
+}

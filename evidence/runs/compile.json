@@ -1,0 +1,17 @@
+{
+  "name": "compile",
+  "argv": [
+    "./.venv/bin/python",
+    "-m",
+    "compileall",
+    "-q",
+    "sidecoo_subnet",
+    "scripts",
+    "benchmarks",
+    "tests"
+  ],
+  "startedUtc": "2026-12-09T17:16:18.390985+00:00",
+  "elapsedSeconds": 3.848,
+  "exitCode": 0,
+  "log": "compile.log"
+}

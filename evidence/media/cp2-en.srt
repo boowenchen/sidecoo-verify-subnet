@@ -1,0 +1,71 @@
+1
+00:00:00,550 --> 00:00:03,650
+On BNB Chain, this swap paid tokens out.
+
+2
+00:00:03,650 --> 00:00:07,050
+By the end of the block, the pool held more of that same token.
+
+3
+00:00:07,050 --> 00:00:12,287
+Replay all 121 transactions and both providers confirm the net inflow.
+
+4
+00:00:13,406 --> 00:00:14,981
+Here is a second case.
+
+5
+00:00:14,981 --> 00:00:21,881
+A wallet analyst can trace this alert to one transfer using the chain, transaction hash and log index.
+
+6
+00:00:22,998 --> 00:00:26,586
+Replay decodes the transfer from two independent records.
+
+7
+00:00:26,586 --> 00:00:29,710
+The green result links the amount to the finalized block.
+
+8
+00:00:30,814 --> 00:00:33,152
+Remove one log and replay again.
+
+9
+00:00:33,152 --> 00:00:35,039
+The answer changes to unknown.
+
+10
+00:00:35,039 --> 00:00:39,162
+The validator suspends settlement, and the miner receives no penalty.
+
+11
+00:00:40,262 --> 00:00:45,250
+In this local rehearsal, three miners commit before a common deadline and then reveal.
+
+12
+00:00:45,250 --> 00:00:47,950
+Their signed answers determine the weights shown here.
+
+13
+00:00:49,062 --> 00:00:51,737
+Open a round to inspect its signed transcript.
+
+14
+00:00:51,737 --> 00:00:56,786
+An independent reviewer can use this file to verify the signatures and rebuild the weights.
+
+15
+00:00:57,886 --> 00:01:00,848
+With the same providers, the two systems tie.
+
+16
+00:01:00,848 --> 00:01:08,936
+In the simulated rate limit, miners with independent quotas return verifiable answers on 69.5 percent of cases.
+
+17
+00:01:08,936 --> 00:01:12,511
+The central runner with one provider reaches 49 percent.
+
+18
+00:01:12,511 --> 00:01:18,574
+During a simulated operator outage, those rates are 65 and 43.5 percent.

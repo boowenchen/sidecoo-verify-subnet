@@ -1,0 +1,42 @@
+[
+  {
+    "command": [
+      "python",
+      "-B",
+      "benchmarks/blind_suite.py",
+      "--phase",
+      "predict"
+    ],
+    "startUtc": "2026-12-09T16:34:10.127653+00:00",
+    "elapsedSeconds": 3.983,
+    "exitCode": 0,
+    "stdout": "Sealed 200 predictions; sha256 59ed1f8450b04abf356cd40f494fedc025f4a105303cba09b976510627926a87.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "benchmarks/blind_suite.py",
+      "--phase",
+      "score"
+    ],
+    "startUtc": "2026-12-09T16:34:14.110364+00:00",
+    "elapsedSeconds": 2.745,
+    "exitCode": 0,
+    "stdout": "200 held-out windows; TP 96, FP 0, FN 4, TN 96, UNKNOWN-negative 4.\nPrecision 100.00%, recall 96.00%, ensemble/strongest 1.400x, matched central fault gap 0.0 pp.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "benchmarks/blind_suite_isolated.py"
+    ],
+    "startUtc": "2026-12-09T16:34:16.855770+00:00",
+    "elapsedSeconds": 7.182,
+    "exitCode": 0,
+    "stdout": "200 label-inaccessible predictions match. 192 healthy rows, six actual RPCs per arm.\n",
+    "stderr": ""
+  }
+]

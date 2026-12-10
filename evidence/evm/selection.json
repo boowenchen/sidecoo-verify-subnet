@@ -1,0 +1,9 @@
+{
+  "version": "paired-receipts/v1",
+  "chains": {"8453":"Base USDC","56":"BNB Smart Chain Binance-Peg BSC-USD"},
+  "targetCountPerChain":25,
+  "rule":"Read finalized on both providers. Select the lower finalized height as common anchor; require equal canonical hashes there. Query Transfer logs in the last sixteen blocks at or below that anchor. Within each height, sort full ERC20 logs by transaction index then log index; take unique transactions round-robin over descending heights. Include the entire parent-linked ancestry between every receipt and the anchor.",
+  "selectionBeforeScoring":true,
+  "faults":["HTTP 429","pinned hash divergence","missing selected log"],
+  "comparison":"Entire normalized ordered receipt-log sequence, chain, height, block hash, transaction identity, receipt success and selected ERC20 event arguments. A provider exception or disagreement is UNKNOWN."
+}

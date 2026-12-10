@@ -1,0 +1,25 @@
+{
+  "version": "watch-window/v2",
+  "sample": "12 development and 200 shuffled held-out independent synthetic block/address groups. The 100 positives and 100 negatives include four unavailable groups per class. No seed selection or resampling after scoring.",
+  "target": "For the focus pool, verify a threshold-crossing reserve decrease, net token outflow or nominated swap output. A negative requires successful coverage of all three predicates. Secondary pools count only for fact discovery.",
+  "overlap": "Each positive has one rotating primary predicate. Even-indexed positives also cross a second predicate and indices divisible by six cross all three. On every window, the state strategy already needs a pool log read to find the final Sync; reading all pool logs allows it to establish the identical swap fact independently of receipt replay. Measure exact duplicate fact values and focus windows solved by multiple strategies.",
+  "budget": "Six attempted logical RPCs per arm per window, including failures. One worker, identical EVM response tape and 15-second case ceiling. Network allocation is 3 state, 2 flow and 1 receipt. The matched central process runs the same three strategies and call schedule.",
+  "singleComparators": "Rank all four single scripts by full-oracle-matching distinct facts per 1000 actual attempted reads. Report strict equal-spend results on healthy windows across all four comparators.",
+  "sameResources": "On block hash modulo four equal to zero, fail provider A. Both architectures use A for state and B for flow and receipt; all other resources and schedules match.",
+  "topology": {
+    "network": [
+      {"operator": "op-A", "provider": "rpc-A", "quota": 3},
+      {"operator": "op-B", "provider": "rpc-B", "quota": 2},
+      {"operator": "op-C", "provider": "rpc-C", "quota": 1}
+    ],
+    "central": {"operator": "op-A", "provider": "rpc-A", "quota": 6},
+    "scenarios": {
+      "provider429": {"kind": "provider", "target": "rpc-A", "hashBit": 0},
+      "operatorDown": {"kind": "operator", "target": "op-A", "hashBit": 1}
+    },
+    "schedule": "For each scenario independently inject its fault when the registered bit of the block hash is zero. Half of windows in expectation. Quotas reset each window. A failed provider request consumes quota; an offline operator cannot issue requests. No failover or retries in either arm. The two experiments use the same cases and independent bit positions. This is an exposure stress test of loss of the central dependency, not an estimated outage frequency.",
+    "responseMetric": "Count per window: a verified positive needs an exactly matching focus fact and no false facts; a verified negative needs a complete three-strategy negative scope and matching negative oracle. Every UNKNOWN, wrong alert or unproved negative stays in the denominator. Report numerator/200, network minus central percentage points, call counts and fault-window-only counts. Target gap at least 10 pp; disclose sub-target results.",
+    "control": "Publish both normal operation and an equally supplied central scheduler with the same routes as the ensemble under the matched-provider fault. Independent routes could also be purchased centrally."
+  },
+  "commitment": "Hash design, data, dev groups and salted oracle before predictions. Freeze evaluator and predictions before opening held-out labels. Seals are local timestamps. Publish calls and per-case outputs. Operating parties, quotas and faults are simulated."
+}

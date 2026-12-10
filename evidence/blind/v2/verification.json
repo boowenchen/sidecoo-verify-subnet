@@ -1,0 +1,56 @@
+{
+  "environment": "WSL2 Ubuntu 24.04, Python 3.12",
+  "runs": [
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "benchmarks/blind_suite.py",
+        "--phase",
+        "predict"
+      ],
+      "startUtc": "2026-12-09T17:33:37.115743+00:00",
+      "elapsedSeconds": 2.108,
+      "exitCode": 0,
+      "stdout": "Sealed 200 predictions; sha256 e662d63469ef550f0663e95ce38e34c01febe424eb3801c7fd858f4298d229bc."
+    },
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "benchmarks/blind_suite.py",
+        "--phase",
+        "score"
+      ],
+      "startUtc": "2026-12-09T17:33:39.223665+00:00",
+      "elapsedSeconds": 1.478,
+      "exitCode": 0,
+      "stdout": "200 held-out windows; TP 96, FP 0, FN 4, TN 96, UNKNOWN-negative 4.\nPrecision 100.00%, recall 96.00%, ensemble/strongest 1.337x, matched central fault gap 0.0 pp.\nprovider429: 139/200 vs 98/200 verified (+20.5 pp).\noperatorDown: 130/200 vs 87/200 verified (+21.5 pp)."
+    },
+    {
+      "command": [
+        "python3.12",
+        "-B",
+        "benchmarks/blind_suite_isolated.py"
+      ],
+      "startUtc": "2026-12-09T17:33:40.701869+00:00",
+      "elapsedSeconds": 2.382,
+      "exitCode": 0,
+      "stdout": "200 label-inaccessible predictions match. 192 healthy rows, six actual RPCs per arm."
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_blind_topology.py"
+      ],
+      "startUtc": "2026-12-09T17:33:43.084207+00:00",
+      "elapsedSeconds": 2.456,
+      "exitCode": 0,
+      "stdout": ".....                                                                    [100%]\n5 passed in 0.41s"
+    }
+  ]
+}

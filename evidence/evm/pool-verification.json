@@ -1,0 +1,44 @@
+[
+  {
+    "command": [
+      "sha256sum",
+      "--check",
+      "evidence/evm/POOL-SHA256SUMS"
+    ],
+    "startUtc": "2026-12-09T16:44:25.983897+00:00",
+    "elapsedSeconds": 0.644,
+    "exitCode": 0,
+    "stdout": "evidence/evm/pool-selection.json: OK\nevidence/evm/pool-8453.json.gz: OK\nevidence/evm/pool-56.json.gz: OK\nevidence/evm/pool-56-out.json.gz: OK\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "benchmarks/evm_replay_pools.py"
+    ],
+    "startUtc": "2026-12-09T16:44:26.628158+00:00",
+    "elapsedSeconds": 13.368,
+    "exitCode": 0,
+    "stdout": "pool-8453-68212483 | 3 facts | 2 reserves | 0.001751780493691862 WETH net out | {'Base': 16, 'PublicNode': 16}\npool-56-138371518 | 1 facts | 2 reserves | -0.098148765283065742 BSC-USD net out | {'Blast': 136, 'PublicNode': 16}\npool-56-138371507 | 3 facts | 2 reserves | 0.15421995918012084 BSC-USD net out | {'Blast': 147, 'PublicNode': 16}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "tests/test_evm_evidence.py",
+      "tests/test_evm_pools.py"
+    ],
+    "startUtc": "2026-12-09T16:44:42.996064+00:00",
+    "elapsedSeconds": 60.371,
+    "exitCode": 0,
+    "stdout": ".................                                                        [100%]\n17 passed in 31.13s\n",
+    "stderr": ""
+  }
+]

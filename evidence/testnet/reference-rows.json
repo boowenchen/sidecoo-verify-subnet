@@ -1,0 +1,270 @@
+{
+  "blockHash": "0x10f852c71d3810af8de1d8bf7dc38393bef1700cd382d6994b83d0ed744c430b",
+  "blockNumber": 8624090,
+  "evidenceClass": "public-competitor-reference",
+  "network": "test",
+  "subnets": {
+    "CycleTithe": {
+      "mechanism": 0,
+      "netuid": 673,
+      "neurons": [
+        {
+          "hotkeyAccountIdHex": "0x5e780f0e0c2fbe494a6b0dd477044d66dcfa3664baad274a3bedb0d5839fb46e",
+          "rowDenominator": 127362,
+          "u16": {
+            "0": 44296,
+            "1": 65535,
+            "3": 17531
+          },
+          "uid": 0,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0x3e7a0ca1f6ff44261ac024d63538befd414b3f7d6c28bfc70694ca70317fcc66",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 1,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0x720aa5c2e023df9d2ec5b3a7fea2bbe577de84cf52dbf0191a014521892af717",
+          "rowDenominator": 127362,
+          "u16": {
+            "0": 44296,
+            "1": 65535,
+            "3": 17531
+          },
+          "uid": 2,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0x0a1a58c2881199620a1544a56cdc211919de2f084e415e97897fd22507c09903",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 3,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0x1836110694590408623f2b69a3b7133b7fc2531c866eca3dbbdb89919d796262",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 4,
+          "validatorPermit": false
+        }
+      ],
+      "uidBurnRao": 500000
+    },
+    "Mona": {
+      "mechanism": 0,
+      "netuid": 677,
+      "neurons": [
+        {
+          "hotkeyAccountIdHex": "0x7c4d814c408236a68773f1bc365449985ab092b945321412597465343adf316b",
+          "rowDenominator": 235926,
+          "u16": {
+            "2": 65535,
+            "3": 52428,
+            "4": 52428,
+            "6": 65535
+          },
+          "uid": 0,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0x50dd6029e958f8b44cc74b7492d5c1b2d6436d1f3cd5bcc8b145fd2c055c5c18",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 1,
+          "validatorPermit": false
+        },
+        {
+          "hotkeyAccountIdHex": "0xa45ca3e3ab0e11611fc46bced9195e0d5b9994e584ea0a3bb19556ef53ff3074",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 2,
+          "validatorPermit": false
+        },
+        {
+          "hotkeyAccountIdHex": "0xa2f90ac30f0d1934b930840ae8bff944ae5878796fb3cac036f816875d625c5d",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 3,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0x32b08e640f7a0d83fc3debbdc71a5da2ca0546f8338d52e3f2fe178e1a8ab934",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 4,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0xb4bd91d06559303861965d2d84ace71f259d9d56e6eb876ef0127d9daf10580b",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 5,
+          "validatorPermit": false
+        },
+        {
+          "hotkeyAccountIdHex": "0x981b3a403db065a689e2a14967078cd815ba686a72d61eaf9c424f527423c136",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 6,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0x22a3f23da83da99e6c2b20dacb150277252521fb779e123accce1a0aa0bede75",
+          "rowDenominator": 235926,
+          "u16": {
+            "2": 65535,
+            "3": 52428,
+            "4": 52428,
+            "6": 65535
+          },
+          "uid": 7,
+          "validatorPermit": true
+        }
+      ],
+      "uidBurnRao": 500000
+    },
+    "Sabi": {
+      "mechanism": 0,
+      "netuid": 683,
+      "neurons": [
+        {
+          "hotkeyAccountIdHex": "0xa80f7808670d89922afb5867cf55c9500851ed32389991a85b7ce6343cf2e43d",
+          "rowDenominator": 70820,
+          "u16": {
+            "1": 65535,
+            "2": 5285
+          },
+          "uid": 0,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0xf04633abe88a5a6bf597d5945087332ce84657b0e0f43464cf9623887c58ad0a",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 1,
+          "validatorPermit": false
+        },
+        {
+          "hotkeyAccountIdHex": "0xeaa4aa82e0500dd1a597424e2d3412c7bf2c82a3c4c8afc51e92396da90bc841",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 2,
+          "validatorPermit": false
+        },
+        {
+          "hotkeyAccountIdHex": "0xba1e9e19c8a4bafb31893334a6652a2027f52930070156273861a708f4621560",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 3,
+          "validatorPermit": false
+        },
+        {
+          "hotkeyAccountIdHex": "0x0eee129be869448b5b738cf60142acbd62ebf9e631ec6a870ae346a81fb44447",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 4,
+          "validatorPermit": false
+        },
+        {
+          "hotkeyAccountIdHex": "0x2e9587af12eb16b72a3fe7335a4b9d69df7baec20cf1c9ad837bea09a4999e00",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 5,
+          "validatorPermit": false
+        }
+      ],
+      "uidBurnRao": 500000
+    },
+    "Tensile": {
+      "mechanism": 0,
+      "netuid": 680,
+      "neurons": [
+        {
+          "hotkeyAccountIdHex": "0x1e27701a1dc815cd45129ac254c85c4b22123c268f4ae4d71c3e6e55ef764d43",
+          "rowDenominator": 65535,
+          "u16": {
+            "1": 65535
+          },
+          "uid": 0,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0x740b41cedc84f34963424983472543ea54c304196461310e6c1e252e9c9cfd47",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 1,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0xe0368909110f98f56a7010270b5ef016d46cc48151a887f332f6c6a7f481c566",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 2,
+          "validatorPermit": true
+        }
+      ],
+      "uidBurnRao": 500000
+    },
+    "Vantage": {
+      "mechanism": 0,
+      "netuid": 682,
+      "neurons": [
+        {
+          "hotkeyAccountIdHex": "0xa6cb8738f4b1f3809a5af8dd17005ae9a9022dfd12a435814f11beca6b029407",
+          "rowDenominator": 194196,
+          "u16": {
+            "2": 65535,
+            "3": 64931,
+            "4": 63730
+          },
+          "uid": 0,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0xd2f1d205e7122788d9ceb5d28d9e7ba36486948fcddbe3131a7f71f1b0ac556f",
+          "rowDenominator": 195926,
+          "u16": {
+            "2": 65535,
+            "3": 65535,
+            "4": 64856
+          },
+          "uid": 1,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0xe4149e69b0c68c561919dd4d2363748c57242feff349c7d2767141761e8cbc2c",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 2,
+          "validatorPermit": false
+        },
+        {
+          "hotkeyAccountIdHex": "0xf83cb7175157ee0fb01434b98f3ad3b6ee89b6529fb057809a027a316852c115",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 3,
+          "validatorPermit": false
+        },
+        {
+          "hotkeyAccountIdHex": "0xaa7c13c33f83f6d115ee991944c7b81f74c2888933a53779ae68ef344f5b2b51",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 4,
+          "validatorPermit": true
+        },
+        {
+          "hotkeyAccountIdHex": "0xb29c90ef70239050d072b62212f3a3f9cda3057ec358f7ca10fe37b1478f6472",
+          "rowDenominator": 0,
+          "u16": {},
+          "uid": 5,
+          "validatorPermit": false
+        }
+      ],
+      "uidBurnRao": 500000
+    }
+  }
+}

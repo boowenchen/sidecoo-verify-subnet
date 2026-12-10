@@ -1,0 +1,13 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "sidecoo_subnet.incentive",
+    "verify",
+    "evidence/incentive/example-transcript.json"
+  ],
+  "startedAt": "2026-12-09T16:33:59.090563+00:00",
+  "elapsedSeconds": 31.226,
+  "exitCode": 0,
+  "stdout": "{\"roundId\": \"adversarial-00-00\", \"status\": \"SETTLED\", \"weights\": {\"5C5iuJFAFNHKVhMHTg658bpm9JEw6eKDS3nFujicmoQwXycv\": 0, \"5CFWzHuhiV4Sgr2Sz9b4G8aZ22YknUYBZfH6DUniMCJmTkLn\": 0, \"5CMNZcheCox1r9z484U475dvzrqcmERy3ZLdUtm7mQFEGhVi\": 0, \"5CiJ3nFLBS8LCydzXseSt4LBcTAHaP9G3dTDHNyhb3Hx67Xn\": 0, \"5CqjfEhNtq2eo4xFTyw5KCTTXQ72fqgN8HcQjmLrZTLoASvP\": 0, \"5CrAQ6pBJfmPzWzB9H686UpGTe8nDeC2QGk4ALszmZRkuBVW\": 65535, \"5Cu8mGzeZpJSkUBdMQtLNxpWSd6oW2NUnQw3S2JGEmywaWdH\": 0, \"5D5FacCK7rkHFocrVBkgm3UMT2ExTePg79LCXKHSUQCBc1Gq\": 0, \"5DPnLxNtKEianc3uSXFVz4gkKqonZiCWjnaQ7yyxMtSpbGxA\": 0, \"5DcBdLtN7bykZ5XXBs6mgjeuVPMfXKxQr3EMdx3YwF31ZhHz\": 0, \"5Di1DjnoneVTV5aFKgr43mD91eGH6vURNj4EJiQpFqssjJ2Q\": 0, \"5EfAMyRYRfDxvQaiwLnDY5rTbZvryT8UowHy9gQSoousMynV\": 0, \"5EyFiCGUm9ktUmaQEuZUiC4wfw7nHgKtb71osvz7btRf5ywT\": 0, \"5F41Kv4Fyup1jzGU7REM83eCm2cNieqSYWK7PkKLhdc4jZLN\": 0, \"5FWFKGiajpnghkRjmLCoyrKEAEnCnzkvnB5XB7VVTEchp4Ab\": 0, \"5FZCE2PW9EBQcxhf1zUHee8DnAHGDavB3sRVrTttfxvEGPfQ\": 0, \"5Fbv9zCwS3k4enFYaqmg3iaqiHcAip518jxxZth69GqmG795\": 0, \"5FmvUVeU2rU3YhbztMa3ZsCQn5ih34MC62bNHvjiC9VpPUUg\": 0, \"5Fq92KMEpGDXmPpiJWatSKP7dsNpWHcvfyf2aVMXbzx94o9e\": 0, \"5GMrHi8dsCQaXV2nzrczCoXhpKuw2rczREgMnXHHY7u2Jw9T\": 0, \"5GNQJZ3MEvrD8F5ftyGMESY9JcQguy6EE4HPd5XqGsJhTBoy\": 0, \"5GYR2xdumtzVmh8xSWHVRZ4Q3bQH6xLjsB95FsRQMAUBdUni\": 0, \"5GYcB54tx9TARZgco6vjZK8FdcrrXQJUcftNM51VYkqTuk7J\": 0, \"5GbCy9vEwLYBkjavzPd9mjEsjtXGjxJBaY8fg7XDZVfFjH41\": 0, \"5HEUhvsCJMd9uyQ7M1yx314CevG35Mv4Btuea4HqzYaB4Us2\": 0, \"5HMh168V3Y4H7u7hEnSHtcebw6Qh6XNTavdExZwhnNPLqf5K\": 0, \"5HNBvmvz53N1L2kmcXEwzAUVz1ZdDBFvXG1Axpd8dyq76VAm\": 0, \"5HWUtQYCBWidH6hCBBJ7AdFwc9KdPeVCeu8Q1fGZeTyVKYxy\": 0}}\n"
+}

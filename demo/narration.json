@@ -1,0 +1,30 @@
+[
+  {
+    "scene": "pool",
+    "text": "On BNB Chain, this swap paid tokens out. By the end of the block, the pool held more of that same token. Replay all 121 transactions and both providers confirm the net inflow."
+  },
+  {
+    "scene": "inspect",
+    "text": "Here is a second case. A wallet analyst can trace this alert to one transfer using the chain, transaction hash and log index."
+  },
+  {
+    "scene": "verify",
+    "text": "Replay decodes the transfer from two independent records. The green result links the amount to the finalized block."
+  },
+  {
+    "scene": "fault",
+    "text": "Remove one log and replay again. The answer changes to unknown. The validator suspends settlement, and the miner receives no penalty."
+  },
+  {
+    "scene": "settlement",
+    "text": "In this local rehearsal, three miners commit before a common deadline and then reveal. Their signed answers determine the weights shown here."
+  },
+  {
+    "scene": "round",
+    "text": "Open a round to inspect its signed transcript. An independent reviewer can use this file to verify the signatures and rebuild the weights."
+  },
+  {
+    "scene": "economics",
+    "text": "With the same providers, the two systems tie. In the simulated rate limit, miners with independent quotas return verifiable answers on 69.5 percent of cases. The central runner with one provider reaches 49 percent. During a simulated operator outage, those rates are 65 and 43.5 percent."
+  }
+]

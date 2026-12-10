@@ -1,0 +1,29 @@
+{
+  "landlockABI": 7,
+  "oracleOpen": "EACCES",
+  "input": "stdin public challenge observations",
+  "predictions": "455b86ab078b4b8dc8a7fb082a88869b806aaccd614b807c7929ed20406d2981",
+  "cases": 200,
+  "predictionFileSha256": "59ed1f8450b04abf356cd40f494fedc025f4a105303cba09b976510627926a87",
+  "healthyEqualSpend": {
+    "sample": 192,
+    "arms": {
+      "ensemble": {
+        "spentRPC": 1152,
+        "validUniqueFacts": 115,
+        "per1000RPC": 99.82638888888889
+      },
+      "SingleScriptBaseline": {
+        "spentRPC": 1152,
+        "validUniqueFacts": 81,
+        "per1000RPC": 70.3125
+      },
+      "central": {
+        "spentRPC": 1152,
+        "validUniqueFacts": 115,
+        "per1000RPC": 99.82638888888889
+      }
+    },
+    "ensembleVsSingle": 1.4197530864197532
+  }
+}

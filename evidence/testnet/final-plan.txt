@@ -1,0 +1,24 @@
+{
+  "genesis": "0x8f9cf856bf558a14440e75569c9e58594757048d7b3a84b5d25f6bd978263105",
+  "network": "test",
+  "roles": [
+    "validator",
+    "state",
+    "flow",
+    "receipt"
+  ],
+  "sdk": "11.3.8",
+  "signatures": 0,
+  "steps": [
+    "quote and check public funding",
+    "recover owned NetUID or register",
+    "activate after the on-chain delay",
+    "enable timelocked weights",
+    "register role hotkeys",
+    "publish four ServeAxon endpoints",
+    "freeze finalized admission and start signed HTTP",
+    "recompute signed round and commit",
+    "match finalized reveal event, hotkeys and raw u16"
+  ],
+  "transactions": 0
+}

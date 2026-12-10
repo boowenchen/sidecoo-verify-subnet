@@ -1,0 +1,42 @@
+{
+  "format": "real Playwright screen capture",
+  "englishVoice": "edge-tts / en-US-AndrewNeural",
+  "scenes": [
+    {
+      "name": "pool",
+      "seconds": 12.856
+    },
+    {
+      "name": "inspect",
+      "seconds": 9.592
+    },
+    {
+      "name": "verify",
+      "seconds": 7.816
+    },
+    {
+      "name": "fault",
+      "seconds": 9.448
+    },
+    {
+      "name": "settlement",
+      "seconds": 8.8
+    },
+    {
+      "name": "round",
+      "seconds": 8.824
+    },
+    {
+      "name": "economics",
+      "seconds": 21.808
+    }
+  ],
+  "duration": 79.144,
+  "width": 1920,
+  "height": 1080,
+  "startupTrimSeconds": 1.438,
+  "audioCodec": "aac",
+  "subtitleCodec": "mov_text",
+  "decodedFullVideoAndAudio": true,
+  "bytes": 2738327
+}

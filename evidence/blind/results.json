@@ -1,0 +1,725 @@
+{
+  "evidenceClass": "synthetic, held-out EVM ABI fixtures",
+  "cases": 200,
+  "positives": 100,
+  "negatives": 100,
+  "groupSplit": {
+    "dev": 12,
+    "heldOut": 200,
+    "blockHashOrAddressOverlap": 0
+  },
+  "truthKind": "bounded on-chain-like facts; no address ownership inference",
+  "strongestSingle": "SingleScriptBaseline",
+  "ensembleVsStrongest": 1.4004367178970354,
+  "exclusiveByStrategy": {
+    "ContractStateMiner": 39,
+    "PoolFlowMiner": 38,
+    "ReceiptReplayMiner": 38
+  },
+  "methods": {
+    "ContractStateMiner": {
+      "confusion": {
+        "unknownNegative": 4,
+        "TP": 39,
+        "FP": 0,
+        "FN": 61,
+        "TN": 96,
+        "unknownPositive": 4,
+        "precision": 1.0,
+        "recall": 0.39,
+        "precisionWilson95": [
+          0.91033,
+          1
+        ],
+        "recallWilson95": [
+          0.30017,
+          0.48797
+        ],
+        "unknownRate": 0.04
+      },
+      "factClaims": 42,
+      "uniqueValidFacts": 42,
+      "factPrecision": 1.0,
+      "rpcCalls": 1160,
+      "rpcMethods": {
+        "eth_call": 776,
+        "eth_getLogs": 384
+      },
+      "factsPer1000RPC": 36.206896551724135,
+      "verifiableRate": 0.96,
+      "perClass": {
+        "pool.reserve_decrease": {
+          "unknownNegative": 6,
+          "TP": 39,
+          "FP": 0,
+          "FN": 2,
+          "TN": 153,
+          "unknownPositive": 2,
+          "precision": 1.0,
+          "recall": 0.9512195121951219,
+          "precisionWilson95": [
+            0.91033,
+            1
+          ],
+          "recallWilson95": [
+            0.83861,
+            0.98652
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.net_outflow": {
+          "unknownNegative": 6,
+          "TP": 0,
+          "FP": 0,
+          "FN": 40,
+          "TN": 154,
+          "unknownPositive": 2,
+          "precision": null,
+          "recall": 0.0,
+          "precisionWilson95": null,
+          "recallWilson95": [
+            0,
+            0.08762
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.swap_output": {
+          "unknownNegative": 7,
+          "TP": 0,
+          "FP": 0,
+          "FN": 39,
+          "TN": 154,
+          "unknownPositive": 1,
+          "precision": null,
+          "recall": 0.0,
+          "precisionWilson95": null,
+          "recallWilson95": [
+            0,
+            0.08967
+          ],
+          "unknownRate": 0.04
+        }
+      }
+    },
+    "PoolFlowMiner": {
+      "confusion": {
+        "unknownNegative": 4,
+        "TP": 38,
+        "FP": 0,
+        "FN": 62,
+        "TN": 96,
+        "unknownPositive": 4,
+        "precision": 1.0,
+        "recall": 0.38,
+        "precisionWilson95": [
+          0.90819,
+          1.0
+        ],
+        "recallWilson95": [
+          0.29098,
+          0.4779
+        ],
+        "unknownRate": 0.04
+      },
+      "factClaims": 39,
+      "uniqueValidFacts": 39,
+      "factPrecision": 1.0,
+      "rpcCalls": 1160,
+      "rpcMethods": {
+        "eth_getLogs": 1160
+      },
+      "factsPer1000RPC": 33.62068965517241,
+      "verifiableRate": 0.96,
+      "perClass": {
+        "pool.reserve_decrease": {
+          "unknownNegative": 6,
+          "TP": 0,
+          "FP": 0,
+          "FN": 41,
+          "TN": 153,
+          "unknownPositive": 2,
+          "precision": null,
+          "recall": 0.0,
+          "precisionWilson95": null,
+          "recallWilson95": [
+            0,
+            0.08567
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.net_outflow": {
+          "unknownNegative": 6,
+          "TP": 38,
+          "FP": 0,
+          "FN": 2,
+          "TN": 154,
+          "unknownPositive": 2,
+          "precision": 1.0,
+          "recall": 0.95,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.83496,
+            0.98618
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.swap_output": {
+          "unknownNegative": 7,
+          "TP": 0,
+          "FP": 0,
+          "FN": 39,
+          "TN": 154,
+          "unknownPositive": 1,
+          "precision": null,
+          "recall": 0.0,
+          "precisionWilson95": null,
+          "recallWilson95": [
+            0,
+            0.08967
+          ],
+          "unknownRate": 0.04
+        }
+      }
+    },
+    "ReceiptReplayMiner": {
+      "confusion": {
+        "unknownNegative": 4,
+        "TP": 38,
+        "FP": 0,
+        "FN": 62,
+        "TN": 96,
+        "unknownPositive": 4,
+        "precision": 1.0,
+        "recall": 0.38,
+        "precisionWilson95": [
+          0.90819,
+          1.0
+        ],
+        "recallWilson95": [
+          0.29098,
+          0.4779
+        ],
+        "unknownRate": 0.04
+      },
+      "factClaims": 42,
+      "uniqueValidFacts": 42,
+      "factPrecision": 1.0,
+      "rpcCalls": 1160,
+      "rpcMethods": {
+        "eth_getTransactionReceipt": 1160
+      },
+      "factsPer1000RPC": 36.206896551724135,
+      "verifiableRate": 0.96,
+      "perClass": {
+        "pool.reserve_decrease": {
+          "unknownNegative": 6,
+          "TP": 0,
+          "FP": 0,
+          "FN": 41,
+          "TN": 153,
+          "unknownPositive": 2,
+          "precision": null,
+          "recall": 0.0,
+          "precisionWilson95": null,
+          "recallWilson95": [
+            0,
+            0.08567
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.net_outflow": {
+          "unknownNegative": 6,
+          "TP": 0,
+          "FP": 0,
+          "FN": 40,
+          "TN": 154,
+          "unknownPositive": 2,
+          "precision": null,
+          "recall": 0.0,
+          "precisionWilson95": null,
+          "recallWilson95": [
+            0,
+            0.08762
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.swap_output": {
+          "unknownNegative": 7,
+          "TP": 38,
+          "FP": 0,
+          "FN": 1,
+          "TN": 154,
+          "unknownPositive": 1,
+          "precision": 1.0,
+          "recall": 0.9743589743589743,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.86819,
+            0.99546
+          ],
+          "unknownRate": 0.04
+        }
+      }
+    },
+    "SingleScriptBaseline": {
+      "confusion": {
+        "unknownNegative": 4,
+        "TP": 70,
+        "FP": 0,
+        "FN": 30,
+        "TN": 96,
+        "unknownPositive": 4,
+        "precision": 1.0,
+        "recall": 0.7,
+        "precisionWilson95": [
+          0.94798,
+          1
+        ],
+        "recallWilson95": [
+          0.60415,
+          0.78105
+        ],
+        "unknownRate": 0.04
+      },
+      "factClaims": 81,
+      "uniqueValidFacts": 81,
+      "factPrecision": 1.0,
+      "rpcCalls": 1160,
+      "rpcMethods": {
+        "eth_getLogs": 1160
+      },
+      "factsPer1000RPC": 69.82758620689656,
+      "verifiableRate": 0.96,
+      "perClass": {
+        "pool.reserve_decrease": {
+          "unknownNegative": 6,
+          "TP": 0,
+          "FP": 0,
+          "FN": 41,
+          "TN": 153,
+          "unknownPositive": 2,
+          "precision": null,
+          "recall": 0.0,
+          "precisionWilson95": null,
+          "recallWilson95": [
+            0,
+            0.08567
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.net_outflow": {
+          "unknownNegative": 6,
+          "TP": 38,
+          "FP": 0,
+          "FN": 2,
+          "TN": 154,
+          "unknownPositive": 2,
+          "precision": 1.0,
+          "recall": 0.95,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.83496,
+            0.98618
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.swap_output": {
+          "unknownNegative": 7,
+          "TP": 38,
+          "FP": 0,
+          "FN": 1,
+          "TN": 154,
+          "unknownPositive": 1,
+          "precision": 1.0,
+          "recall": 0.9743589743589743,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.86819,
+            0.99546
+          ],
+          "unknownRate": 0.04
+        }
+      }
+    },
+    "ensemble": {
+      "confusion": {
+        "unknownNegative": 4,
+        "TP": 96,
+        "FP": 0,
+        "FN": 4,
+        "TN": 96,
+        "unknownPositive": 4,
+        "precision": 1.0,
+        "recall": 0.96,
+        "precisionWilson95": [
+          0.96152,
+          1
+        ],
+        "recallWilson95": [
+          0.90163,
+          0.98434
+        ],
+        "unknownRate": 0.04
+      },
+      "factClaims": 115,
+      "uniqueValidFacts": 115,
+      "factPrecision": 1.0,
+      "rpcCalls": 1176,
+      "rpcMethods": {
+        "eth_call": 392,
+        "eth_getLogs": 584,
+        "eth_getTransactionReceipt": 200
+      },
+      "factsPer1000RPC": 97.78911564625851,
+      "verifiableRate": 0.96,
+      "perClass": {
+        "pool.reserve_decrease": {
+          "unknownNegative": 6,
+          "TP": 39,
+          "FP": 0,
+          "FN": 2,
+          "TN": 153,
+          "unknownPositive": 2,
+          "precision": 1.0,
+          "recall": 0.9512195121951219,
+          "precisionWilson95": [
+            0.91033,
+            1
+          ],
+          "recallWilson95": [
+            0.83861,
+            0.98652
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.net_outflow": {
+          "unknownNegative": 6,
+          "TP": 38,
+          "FP": 0,
+          "FN": 2,
+          "TN": 154,
+          "unknownPositive": 2,
+          "precision": 1.0,
+          "recall": 0.95,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.83496,
+            0.98618
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.swap_output": {
+          "unknownNegative": 7,
+          "TP": 38,
+          "FP": 0,
+          "FN": 1,
+          "TN": 154,
+          "unknownPositive": 1,
+          "precision": 1.0,
+          "recall": 0.9743589743589743,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.86819,
+            0.99546
+          ],
+          "unknownRate": 0.04
+        }
+      }
+    },
+    "central": {
+      "confusion": {
+        "unknownNegative": 4,
+        "TP": 96,
+        "FP": 0,
+        "FN": 4,
+        "TN": 96,
+        "unknownPositive": 4,
+        "precision": 1.0,
+        "recall": 0.96,
+        "precisionWilson95": [
+          0.96152,
+          1
+        ],
+        "recallWilson95": [
+          0.90163,
+          0.98434
+        ],
+        "unknownRate": 0.04
+      },
+      "factClaims": 115,
+      "uniqueValidFacts": 115,
+      "factPrecision": 1.0,
+      "rpcCalls": 1176,
+      "rpcMethods": {
+        "eth_call": 392,
+        "eth_getLogs": 584,
+        "eth_getTransactionReceipt": 200
+      },
+      "factsPer1000RPC": 97.78911564625851,
+      "verifiableRate": 0.96,
+      "perClass": {
+        "pool.reserve_decrease": {
+          "unknownNegative": 6,
+          "TP": 39,
+          "FP": 0,
+          "FN": 2,
+          "TN": 153,
+          "unknownPositive": 2,
+          "precision": 1.0,
+          "recall": 0.9512195121951219,
+          "precisionWilson95": [
+            0.91033,
+            1
+          ],
+          "recallWilson95": [
+            0.83861,
+            0.98652
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.net_outflow": {
+          "unknownNegative": 6,
+          "TP": 38,
+          "FP": 0,
+          "FN": 2,
+          "TN": 154,
+          "unknownPositive": 2,
+          "precision": 1.0,
+          "recall": 0.95,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.83496,
+            0.98618
+          ],
+          "unknownRate": 0.04
+        },
+        "pool.swap_output": {
+          "unknownNegative": 7,
+          "TP": 38,
+          "FP": 0,
+          "FN": 1,
+          "TN": 154,
+          "unknownPositive": 1,
+          "precision": 1.0,
+          "recall": 0.9743589743589743,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.86819,
+            0.99546
+          ],
+          "unknownRate": 0.04
+        }
+      }
+    },
+    "ensembleFault": {
+      "confusion": {
+        "unknownNegative": 29,
+        "TP": 90,
+        "FP": 0,
+        "FN": 10,
+        "TN": 71,
+        "unknownPositive": 10,
+        "precision": 1.0,
+        "recall": 0.9,
+        "precisionWilson95": [
+          0.95906,
+          1
+        ],
+        "recallWilson95": [
+          0.82563,
+          0.94477
+        ],
+        "unknownRate": 0.195
+      },
+      "factClaims": 102,
+      "uniqueValidFacts": 102,
+      "factPrecision": 1.0,
+      "rpcCalls": 1074,
+      "rpcMethods": {
+        "eth_call": 341,
+        "eth_getLogs": 533,
+        "eth_getTransactionReceipt": 200
+      },
+      "factsPer1000RPC": 94.97206703910615,
+      "verifiableRate": 0.805,
+      "perClass": {
+        "pool.reserve_decrease": {
+          "unknownNegative": 31,
+          "TP": 26,
+          "FP": 0,
+          "FN": 15,
+          "TN": 128,
+          "unknownPositive": 8,
+          "precision": 1.0,
+          "recall": 0.6341463414634146,
+          "precisionWilson95": [
+            0.87127,
+            1
+          ],
+          "recallWilson95": [
+            0.48121,
+            0.7641
+          ],
+          "unknownRate": 0.195
+        },
+        "pool.net_outflow": {
+          "unknownNegative": 37,
+          "TP": 38,
+          "FP": 0,
+          "FN": 2,
+          "TN": 123,
+          "unknownPositive": 2,
+          "precision": 1.0,
+          "recall": 0.95,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.83496,
+            0.98618
+          ],
+          "unknownRate": 0.195
+        },
+        "pool.swap_output": {
+          "unknownNegative": 38,
+          "TP": 38,
+          "FP": 0,
+          "FN": 1,
+          "TN": 123,
+          "unknownPositive": 1,
+          "precision": 1.0,
+          "recall": 0.9743589743589743,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.86819,
+            0.99546
+          ],
+          "unknownRate": 0.195
+        }
+      }
+    },
+    "centralFault": {
+      "confusion": {
+        "unknownNegative": 29,
+        "TP": 90,
+        "FP": 0,
+        "FN": 10,
+        "TN": 71,
+        "unknownPositive": 10,
+        "precision": 1.0,
+        "recall": 0.9,
+        "precisionWilson95": [
+          0.95906,
+          1
+        ],
+        "recallWilson95": [
+          0.82563,
+          0.94477
+        ],
+        "unknownRate": 0.195
+      },
+      "factClaims": 102,
+      "uniqueValidFacts": 102,
+      "factPrecision": 1.0,
+      "rpcCalls": 1074,
+      "rpcMethods": {
+        "eth_call": 341,
+        "eth_getLogs": 533,
+        "eth_getTransactionReceipt": 200
+      },
+      "factsPer1000RPC": 94.97206703910615,
+      "verifiableRate": 0.805,
+      "perClass": {
+        "pool.reserve_decrease": {
+          "unknownNegative": 31,
+          "TP": 26,
+          "FP": 0,
+          "FN": 15,
+          "TN": 128,
+          "unknownPositive": 8,
+          "precision": 1.0,
+          "recall": 0.6341463414634146,
+          "precisionWilson95": [
+            0.87127,
+            1
+          ],
+          "recallWilson95": [
+            0.48121,
+            0.7641
+          ],
+          "unknownRate": 0.195
+        },
+        "pool.net_outflow": {
+          "unknownNegative": 37,
+          "TP": 38,
+          "FP": 0,
+          "FN": 2,
+          "TN": 123,
+          "unknownPositive": 2,
+          "precision": 1.0,
+          "recall": 0.95,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.83496,
+            0.98618
+          ],
+          "unknownRate": 0.195
+        },
+        "pool.swap_output": {
+          "unknownNegative": 38,
+          "TP": 38,
+          "FP": 0,
+          "FN": 1,
+          "TN": 123,
+          "unknownPositive": 1,
+          "precision": 1.0,
+          "recall": 0.9743589743589743,
+          "precisionWilson95": [
+            0.90819,
+            1.0
+          ],
+          "recallWilson95": [
+            0.86819,
+            0.99546
+          ],
+          "unknownRate": 0.195
+        }
+      }
+    }
+  },
+  "outageWindows": 53,
+  "centralFaultDifferencePP": 0.0,
+  "caseBudgetRPC": 6,
+  "openedAfterPredictions": "59ed1f8450b04abf356cd40f494fedc025f4a105303cba09b976510627926a87"
+}

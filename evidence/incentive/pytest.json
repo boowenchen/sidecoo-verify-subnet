@@ -1,0 +1,16 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp=evidence/incentive/.pytest-tmp",
+    "tests/test_incentive_settlement.py"
+  ],
+  "startedAt": "2026-12-09T16:35:46.877691+00:00",
+  "elapsedSeconds": 75.741,
+  "exitCode": 0,
+  "stdout": "..............                                                           [100%]\n14 passed in 48.02s\n"
+}

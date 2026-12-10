@@ -1,0 +1,266 @@
+{
+  "kind": "local CPU, zero GPU",
+  "cacheDefinition": "fresh gzip decode vs already parsed capture, OS page cache uncontrolled",
+  "rows": [
+    {
+      "caseId": "8453-001",
+      "freshDecodeUs": 282647.398,
+      "parsedInputUs": 123.227
+    },
+    {
+      "caseId": "8453-002",
+      "freshDecodeUs": 278006.349,
+      "parsedInputUs": 229.028
+    },
+    {
+      "caseId": "8453-003",
+      "freshDecodeUs": 269582.873,
+      "parsedInputUs": 6486.294
+    },
+    {
+      "caseId": "8453-004",
+      "freshDecodeUs": 357460.054,
+      "parsedInputUs": 1288.404
+    },
+    {
+      "caseId": "8453-005",
+      "freshDecodeUs": 254416.155,
+      "parsedInputUs": 149.507
+    },
+    {
+      "caseId": "8453-006",
+      "freshDecodeUs": 277408.728,
+      "parsedInputUs": 189.097
+    },
+    {
+      "caseId": "8453-007",
+      "freshDecodeUs": 72010.272,
+      "parsedInputUs": 198.21
+    },
+    {
+      "caseId": "8453-008",
+      "freshDecodeUs": 113082.967,
+      "parsedInputUs": 298.244
+    },
+    {
+      "caseId": "8453-009",
+      "freshDecodeUs": 42073.229,
+      "parsedInputUs": 220.548
+    },
+    {
+      "caseId": "8453-010",
+      "freshDecodeUs": 60867.139,
+      "parsedInputUs": 718.616
+    },
+    {
+      "caseId": "8453-011",
+      "freshDecodeUs": 60371.486,
+      "parsedInputUs": 157.601
+    },
+    {
+      "caseId": "8453-012",
+      "freshDecodeUs": 88614.944,
+      "parsedInputUs": 309.18
+    },
+    {
+      "caseId": "8453-013",
+      "freshDecodeUs": 138874.169,
+      "parsedInputUs": 240.11
+    },
+    {
+      "caseId": "8453-014",
+      "freshDecodeUs": 182196.973,
+      "parsedInputUs": 505.813
+    },
+    {
+      "caseId": "8453-015",
+      "freshDecodeUs": 210776.483,
+      "parsedInputUs": 149.856
+    },
+    {
+      "caseId": "8453-016",
+      "freshDecodeUs": 14738.321,
+      "parsedInputUs": 149.086
+    },
+    {
+      "caseId": "8453-017",
+      "freshDecodeUs": 58221.93,
+      "parsedInputUs": 912.573
+    },
+    {
+      "caseId": "8453-018",
+      "freshDecodeUs": 42803.901,
+      "parsedInputUs": 130.367
+    },
+    {
+      "caseId": "8453-019",
+      "freshDecodeUs": 48518.774,
+      "parsedInputUs": 691.345
+    },
+    {
+      "caseId": "8453-020",
+      "freshDecodeUs": 45689.42,
+      "parsedInputUs": 1671.669
+    },
+    {
+      "caseId": "8453-021",
+      "freshDecodeUs": 60256.049,
+      "parsedInputUs": 276.693
+    },
+    {
+      "caseId": "8453-022",
+      "freshDecodeUs": 123604.672,
+      "parsedInputUs": 178.07
+    },
+    {
+      "caseId": "8453-023",
+      "freshDecodeUs": 138293.339,
+      "parsedInputUs": 209.466
+    },
+    {
+      "caseId": "8453-024",
+      "freshDecodeUs": 173091.538,
+      "parsedInputUs": 150.772
+    },
+    {
+      "caseId": "8453-025",
+      "freshDecodeUs": 73879.841,
+      "parsedInputUs": 166.099
+    },
+    {
+      "caseId": "56-001",
+      "freshDecodeUs": 210815.309,
+      "parsedInputUs": 6867.052
+    },
+    {
+      "caseId": "56-002",
+      "freshDecodeUs": 199217.41,
+      "parsedInputUs": 142.733
+    },
+    {
+      "caseId": "56-003",
+      "freshDecodeUs": 137851.494,
+      "parsedInputUs": 164.486
+    },
+    {
+      "caseId": "56-004",
+      "freshDecodeUs": 138578.679,
+      "parsedInputUs": 128.543
+    },
+    {
+      "caseId": "56-005",
+      "freshDecodeUs": 130385.542,
+      "parsedInputUs": 202.105
+    },
+    {
+      "caseId": "56-006",
+      "freshDecodeUs": 81918.842,
+      "parsedInputUs": 831.705
+    },
+    {
+      "caseId": "56-007",
+      "freshDecodeUs": 131999.736,
+      "parsedInputUs": 679.731
+    },
+    {
+      "caseId": "56-008",
+      "freshDecodeUs": 127073.117,
+      "parsedInputUs": 768.602
+    },
+    {
+      "caseId": "56-009",
+      "freshDecodeUs": 80444.002,
+      "parsedInputUs": 2408.517
+    },
+    {
+      "caseId": "56-010",
+      "freshDecodeUs": 110308.036,
+      "parsedInputUs": 193.864
+    },
+    {
+      "caseId": "56-011",
+      "freshDecodeUs": 99055.596,
+      "parsedInputUs": 161.177
+    },
+    {
+      "caseId": "56-012",
+      "freshDecodeUs": 224908.556,
+      "parsedInputUs": 410.316
+    },
+    {
+      "caseId": "56-013",
+      "freshDecodeUs": 174566.163,
+      "parsedInputUs": 297.484
+    },
+    {
+      "caseId": "56-014",
+      "freshDecodeUs": 62541.814,
+      "parsedInputUs": 197.532
+    },
+    {
+      "caseId": "56-015",
+      "freshDecodeUs": 52706.437,
+      "parsedInputUs": 219.191
+    },
+    {
+      "caseId": "56-016",
+      "freshDecodeUs": 70955.763,
+      "parsedInputUs": 172.46
+    },
+    {
+      "caseId": "56-017",
+      "freshDecodeUs": 92243.068,
+      "parsedInputUs": 305.248
+    },
+    {
+      "caseId": "56-018",
+      "freshDecodeUs": 121129.57,
+      "parsedInputUs": 111.631
+    },
+    {
+      "caseId": "56-019",
+      "freshDecodeUs": 216354.228,
+      "parsedInputUs": 219.155
+    },
+    {
+      "caseId": "56-020",
+      "freshDecodeUs": 127539.202,
+      "parsedInputUs": 535.641
+    },
+    {
+      "caseId": "56-021",
+      "freshDecodeUs": 294217.818,
+      "parsedInputUs": 691.034
+    },
+    {
+      "caseId": "56-022",
+      "freshDecodeUs": 208021.88,
+      "parsedInputUs": 548.538
+    },
+    {
+      "caseId": "56-023",
+      "freshDecodeUs": 521336.982,
+      "parsedInputUs": 383.861
+    },
+    {
+      "caseId": "56-024",
+      "freshDecodeUs": 132195.624,
+      "parsedInputUs": 1738.99
+    },
+    {
+      "caseId": "56-025",
+      "freshDecodeUs": 75248.615,
+      "parsedInputUs": 56550.678
+    }
+  ],
+  "percentilesUs": {
+    "freshDecodeUs": {
+      "p50": 127306.15950000001,
+      "p95": 294217.818
+    },
+    "parsedInputUs": {
+      "p50": 234.56900000000002,
+      "p95": 6486.294
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "sealedUtc": "2026-12-09T17:31:03.966+00:00",
+  "sha256": "e662d63469ef550f0663e95ce38e34c01febe424eb3801c7fd858f4298d229bc",
+  "sample": 200,
+  "labelReads": 0,
+  "python": "3.12.3",
+  "machine": "x86_64",
+  "workers": 1,
+  "wallSeconds": 1.260721,
+  "cpuSeconds": 1.041782,
+  "p95SecondsAllArms": 0.01271922,
+  "maxSecondsAllArms": 0.03465905
+}

@@ -1,0 +1,351 @@
+{
+  "blockHash": "0x3325e1bf4e58ddd4cbd9e1ce13a07b0f5f3e224108869ba99ce0de484fd78638",
+  "blockNumber": 8608515,
+  "ciphertextBlake2b256": "0xc1d9ec502cf92bc9c91927e9defecb6a711a763a933278cb3866da5a0dd7931b",
+  "commit": {
+    "blockHash": "0xccfd1c141ba0d274b331d287bd01f5cda5b46d86409f04e6cee6807870101d25",
+    "blockNumber": 8608503,
+    "extrinsicId": "8608503-0005",
+    "revealRound": 34613693
+  },
+  "commitEvent": {
+    "attributes": [
+      "5ECa2JRiN7DztkwxjTpzEVcmy9qBAZdK6fUG3UX1Tt6HH84D",
+      673,
+      "0xc1d9ec502cf92bc9c91927e9defecb6a711a763a933278cb3866da5a0dd7931b",
+      34613693
+    ],
+    "event_id": "TimelockedWeightsCommitted",
+    "event_index": "076c",
+    "module_id": "SubtensorModule"
+  },
+  "evidenceClass": "public-competitor-reference",
+  "mechanism": 0,
+  "name": "CycleTithe",
+  "netuid": 673,
+  "network": "test",
+  "rawRpc": [
+    {
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "chain_getBlockHash",
+        "params": [
+          0
+        ]
+      },
+      "response": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "result": "0x8f9cf856bf558a14440e75569c9e58594757048d7b3a84b5d25f6bd978263105"
+      }
+    },
+    {
+      "request": {
+        "id": 2,
+        "jsonrpc": "2.0",
+        "method": "chain_getFinalizedHead",
+        "params": []
+      },
+      "response": {
+        "id": 2,
+        "jsonrpc": "2.0",
+        "result": "0x75a5b3ab8feda251625eaf3e1bc9f26e33cd0b0ed1543cfcdad0e77b0ddd59e0"
+      }
+    },
+    {
+      "request": {
+        "id": 3,
+        "jsonrpc": "2.0",
+        "method": "chain_getHeader",
+        "params": [
+          "0x75a5b3ab8feda251625eaf3e1bc9f26e33cd0b0ed1543cfcdad0e77b0ddd59e0"
+        ]
+      },
+      "response": {
+        "id": 3,
+        "jsonrpc": "2.0",
+        "result": {
+          "digest": {
+            "logs": [
+              "0x0661757261202ecbec0800000000",
+              "0x0466726f6e880155c1876bf5d5acaa4c01e9832b5a54280a77194cff0d8abec5be1fdb5d0767d100",
+              "0x05617572610101c8ec77300b0e1f7f30c889cabf173eba1e3295ea520d7bb7e9ad62548f31d47c5639fa3bc349cef2a85083b77531590fda08116a64c682f0865486a69fccd08f"
+            ]
+          },
+          "extrinsicsRoot": "0x8eee5f21f17b7dac3b7c37fdc329e35d08a5c1f84ba4f6655e10261194426aa8",
+          "number": "0x8398ee",
+          "parentHash": "0xbe883432e373b7482d02d8e9db301b2db5d72062733f07fc19a2f1cd42e9b72a",
+          "stateRoot": "0xbe89e69bd420d589b1d5fdc580d14bdcd1c75b2820370387d3d4c79dbf6565f3"
+        }
+      }
+    },
+    {
+      "request": {
+        "id": 4,
+        "jsonrpc": "2.0",
+        "method": "chain_getBlockHash",
+        "params": [
+          8608503
+        ]
+      },
+      "response": {
+        "id": 4,
+        "jsonrpc": "2.0",
+        "result": "0xccfd1c141ba0d274b331d287bd01f5cda5b46d86409f04e6cee6807870101d25"
+      }
+    },
+    {
+      "request": {
+        "id": 5,
+        "jsonrpc": "2.0",
+        "method": "chain_getHeader",
+        "params": [
+          "0xccfd1c141ba0d274b331d287bd01f5cda5b46d86409f04e6cee6807870101d25"
+        ]
+      },
+      "response": {
+        "id": 5,
+        "jsonrpc": "2.0",
+        "result": {
+          "digest": {
+            "logs": [
+              "0x066175726120298dec0800000000",
+              "0x0466726f6e88019f0a1f22d16d082e4ee5e6b9a946282d6d03717aca5154463c9ecc135daeb5fa00",
+              "0x05617572610101d8896c92f4b23e8fa9357fffdd7e0b68ff16bba74f04af50200b8f8b6d7a7b594dd1207259a8747142d724b334bea770b6b70baee4b15c0112841c544d6eb587"
+            ]
+          },
+          "extrinsicsRoot": "0xbc6f6ef0b1907b1544d5e3fa81b03edc20032388da77f2107d067655b3f53cc7",
+          "number": "0x835af7",
+          "parentHash": "0xce8af4e6edeb217ea25c3717ff91a201fd086f0bb7abf5a3b590c79fd5bd09da",
+          "stateRoot": "0xe832a3d88b85bd002031015f62392ea98421605fc9afc17a844ac7fd643c1ad8"
+        }
+      }
+    },
+    {
+      "request": {
+        "id": 6,
+        "jsonrpc": "2.0",
+        "method": "chain_getBlockHash",
+        "params": [
+          0
+        ]
+      },
+      "response": {
+        "id": 6,
+        "jsonrpc": "2.0",
+        "result": "0x8f9cf856bf558a14440e75569c9e58594757048d7b3a84b5d25f6bd978263105"
+      }
+    },
+    {
+      "request": {
+        "id": 7,
+        "jsonrpc": "2.0",
+        "method": "chain_getFinalizedHead",
+        "params": []
+      },
+      "response": {
+        "id": 7,
+        "jsonrpc": "2.0",
+        "result": "0x9fe48df5535aaca8acc7961369729d23f2f677c5ee19292cecc047fae906144b"
+      }
+    },
+    {
+      "request": {
+        "id": 8,
+        "jsonrpc": "2.0",
+        "method": "chain_getHeader",
+        "params": [
+          "0x9fe48df5535aaca8acc7961369729d23f2f677c5ee19292cecc047fae906144b"
+        ]
+      },
+      "response": {
+        "id": 8,
+        "jsonrpc": "2.0",
+        "result": {
+          "digest": {
+            "logs": [
+              "0x06617572612031cbec0800000000",
+              "0x0466726f6e88015b23480a163c8c8dba64685898bbe7f97834061619d117b94056c7bf1841f5e200",
+              "0x05617572610101b0469b0cb6872376de1e2edecddec6d75ed180c1d81b72c520ac4b4d126bae22c0aef9405b8ca5d00722eedd2d53cc8a2cb62184409e5c8f4ecd7e4203752f85"
+            ]
+          },
+          "extrinsicsRoot": "0xab1a718d6214593c2e7cc583427dc9d2acd1b40ea423ba199de617a2cc77b64b",
+          "number": "0x8398f1",
+          "parentHash": "0xa13b0a5f9deec2fd705ab99dcc0409dc4b7c3905e1ea2a88f8cf061482c9a61e",
+          "stateRoot": "0x85da435444775c73883676b1151693cc78581a63d23b169a5769c2f3242b60a0"
+        }
+      }
+    },
+    {
+      "request": {
+        "id": 9,
+        "jsonrpc": "2.0",
+        "method": "chain_getBlockHash",
+        "params": [
+          8608515
+        ]
+      },
+      "response": {
+        "id": 9,
+        "jsonrpc": "2.0",
+        "result": "0x3325e1bf4e58ddd4cbd9e1ce13a07b0f5f3e224108869ba99ce0de484fd78638"
+      }
+    },
+    {
+      "request": {
+        "id": 10,
+        "jsonrpc": "2.0",
+        "method": "chain_getHeader",
+        "params": [
+          "0x3325e1bf4e58ddd4cbd9e1ce13a07b0f5f3e224108869ba99ce0de484fd78638"
+        ]
+      },
+      "response": {
+        "id": 10,
+        "jsonrpc": "2.0",
+        "result": {
+          "digest": {
+            "logs": [
+              "0x066175726120358dec0800000000",
+              "0x0466726f6e8801a9783de4de0eb18618b3296dc5436d9ae348086532407c79c8f4bc06090ef79a00",
+              "0x05617572610101a6aae153cd0887de58406dca6816ac0e0a3b70b8f34ef684a02e992d862c001d2d7acdf321f385913927705fc95ed95c97d4843f9ce2428b17f6b459e768a98c"
+            ]
+          },
+          "extrinsicsRoot": "0x5317b4cbe8cbaefd67f236b8221839c9b73adfc90e923bd7a30bac3d317f4689",
+          "number": "0x835b03",
+          "parentHash": "0x12af2eabe8557b659f75a08c42f573f7309e5c999318c00ce5e899246e6c35a1",
+          "stateRoot": "0x9ab9c691c1bb95e95c450a36f7f737e1910823edfe069d5e9c22845a3cfa68bd"
+        }
+      }
+    },
+    {
+      "request": {
+        "id": 11,
+        "jsonrpc": "2.0",
+        "method": "state_queryStorageAt",
+        "params": [
+          [
+            "0x658faa385070e074c85bf6b568cf0555a1048e9d244171852dfe8db314dc68caa102",
+            "0x658faa385070e074c85bf6b568cf055556af5b07ace59da2c9d7f0d48bc93143a102",
+            "0x658faa385070e074c85bf6b568cf055501be1755d08418802946bca51b686325a102"
+          ],
+          "0x3325e1bf4e58ddd4cbd9e1ce13a07b0f5f3e224108869ba99ce0de484fd78638"
+        ]
+      },
+      "response": {
+        "id": 11,
+        "jsonrpc": "2.0",
+        "result": [
+          {
+            "block": "0x3325e1bf4e58ddd4cbd9e1ce13a07b0f5f3e224108869ba99ce0de484fd78638",
+            "changes": [
+              [
+                "0x658faa385070e074c85bf6b568cf0555a1048e9d244171852dfe8db314dc68caa102",
+                "0x0500"
+              ],
+              [
+                "0x658faa385070e074c85bf6b568cf055556af5b07ace59da2c9d7f0d48bc93143a102",
+                "0x140101010000"
+              ],
+              [
+                "0x658faa385070e074c85bf6b568cf055501be1755d08418802946bca51b686325a102",
+                "0x20a1070000000000"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "id": 12,
+        "jsonrpc": "2.0",
+        "method": "state_queryStorageAt",
+        "params": [
+          [
+            "0x658faa385070e074c85bf6b568cf05559f99a2ce711f3a31b2fc05604c93f179a1020000",
+            "0x658faa385070e074c85bf6b568cf0555a1e7036061f484bc3048a64b64e35ec4a1020000",
+            "0x658faa385070e074c85bf6b568cf05559f99a2ce711f3a31b2fc05604c93f179a1020100",
+            "0x658faa385070e074c85bf6b568cf0555a1e7036061f484bc3048a64b64e35ec4a1020100",
+            "0x658faa385070e074c85bf6b568cf05559f99a2ce711f3a31b2fc05604c93f179a1020200",
+            "0x658faa385070e074c85bf6b568cf0555a1e7036061f484bc3048a64b64e35ec4a1020200",
+            "0x658faa385070e074c85bf6b568cf05559f99a2ce711f3a31b2fc05604c93f179a1020300",
+            "0x658faa385070e074c85bf6b568cf0555a1e7036061f484bc3048a64b64e35ec4a1020300",
+            "0x658faa385070e074c85bf6b568cf05559f99a2ce711f3a31b2fc05604c93f179a1020400",
+            "0x658faa385070e074c85bf6b568cf0555a1e7036061f484bc3048a64b64e35ec4a1020400"
+          ],
+          "0x3325e1bf4e58ddd4cbd9e1ce13a07b0f5f3e224108869ba99ce0de484fd78638"
+        ]
+      },
+      "response": {
+        "id": 12,
+        "jsonrpc": "2.0",
+        "result": [
+          {
+            "block": "0x3325e1bf4e58ddd4cbd9e1ce13a07b0f5f3e224108869ba99ce0de484fd78638",
+            "changes": [
+              [
+                "0x658faa385070e074c85bf6b568cf05559f99a2ce711f3a31b2fc05604c93f179a1020000",
+                "0x5e780f0e0c2fbe494a6b0dd477044d66dcfa3664baad274a3bedb0d5839fb46e"
+              ],
+              [
+                "0x658faa385070e074c85bf6b568cf0555a1e7036061f484bc3048a64b64e35ec4a1020000",
+                "0x0c000008ad0100ffff03007b44"
+              ],
+              [
+                "0x658faa385070e074c85bf6b568cf05559f99a2ce711f3a31b2fc05604c93f179a1020100",
+                "0x3e7a0ca1f6ff44261ac024d63538befd414b3f7d6c28bfc70694ca70317fcc66"
+              ],
+              [
+                "0x658faa385070e074c85bf6b568cf0555a1e7036061f484bc3048a64b64e35ec4a1020100",
+                null
+              ],
+              [
+                "0x658faa385070e074c85bf6b568cf05559f99a2ce711f3a31b2fc05604c93f179a1020200",
+                "0x720aa5c2e023df9d2ec5b3a7fea2bbe577de84cf52dbf0191a014521892af717"
+              ],
+              [
+                "0x658faa385070e074c85bf6b568cf0555a1e7036061f484bc3048a64b64e35ec4a1020200",
+                "0x0c000008ad0100ffff03007b44"
+              ],
+              [
+                "0x658faa385070e074c85bf6b568cf05559f99a2ce711f3a31b2fc05604c93f179a1020300",
+                "0x0a1a58c2881199620a1544a56cdc211919de2f084e415e97897fd22507c09903"
+              ],
+              [
+                "0x658faa385070e074c85bf6b568cf0555a1e7036061f484bc3048a64b64e35ec4a1020300",
+                null
+              ],
+              [
+                "0x658faa385070e074c85bf6b568cf05559f99a2ce711f3a31b2fc05604c93f179a1020400",
+                "0x1836110694590408623f2b69a3b7133b7fc2531c866eca3dbbdb89919d796262"
+              ],
+              [
+                "0x658faa385070e074c85bf6b568cf0555a1e7036061f484bc3048a64b64e35ec4a1020400",
+                null
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "revealEvent": {
+    "attributes": [
+      673,
+      "5ECa2JRiN7DztkwxjTpzEVcmy9qBAZdK6fUG3UX1Tt6HH84D"
+    ],
+    "event_id": "TimelockedWeightsRevealed",
+    "event_index": "076d",
+    "module_id": "SubtensorModule"
+  },
+  "rowDenominator": 127362,
+  "u16": {
+    "0": 44296,
+    "1": 65535,
+    "3": 17531
+  },
+  "validator": "5ECa2JRiN7DztkwxjTpzEVcmy9qBAZdK6fUG3UX1Tt6HH84D",
+  "validatorUid": 0
+}

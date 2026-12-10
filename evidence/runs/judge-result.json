@@ -1,0 +1,28 @@
+{
+  "caseId": "8453-001",
+  "digest": "3e508ae6ebd2404a662b32847e43e0b40b7d35575cf8cc72f801ee0bdc36a44b",
+  "fault": "UNKNOWN",
+  "roundId": "live-8453-001",
+  "localWeights": {
+    "5CVEpiCLyr4MB2FnhXjj2wWFhDEXpRpaDZPW1Ppd44tE1m8V": 0,
+    "5G77c7JvWhdkgpRnmReVjmVRNYFJMNsZyVzowA7wgpXRjCXn": 0,
+    "5GE44gyWC7xnfrZ3qLstxdvU3fLUj12Bok1qQpWT4JRSBNbA": 65535
+  },
+  "rawWeightDifference": 0,
+  "publicReference": {
+    "project": "CycleTithe",
+    "netuid": 673,
+    "blockHash": "0x10f852c71d3810af8de1d8bf7dc38393bef1700cd382d6994b83d0ed744c430b",
+    "validatorUids": [
+      0,
+      2
+    ],
+    "u16": {
+      "0": 44296,
+      "1": 65535,
+      "3": 17531
+    }
+  },
+  "ownNetuid": null,
+  "elapsedSeconds": 0.99
+}

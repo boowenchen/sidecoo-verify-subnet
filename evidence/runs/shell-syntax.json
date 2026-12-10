@@ -1,0 +1,12 @@
+{
+  "name": "shell-syntax",
+  "argv": [
+    "bash",
+    "-n",
+    "scripts/deploy_testnet.sh"
+  ],
+  "startedUtc": "2026-12-09T17:20:26.221569+00:00",
+  "elapsedSeconds": 0.217,
+  "exitCode": 0,
+  "log": "shell-syntax.log"
+}

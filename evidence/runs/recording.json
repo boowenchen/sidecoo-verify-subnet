@@ -1,0 +1,21 @@
+{
+  "name": "recording",
+  "argv": [
+    "uv",
+    "run",
+    "--no-project",
+    "--python",
+    "3.12",
+    "--with",
+    "edge-tts",
+    "--with",
+    "playwright",
+    "python",
+    "-B",
+    "scripts/record_demo.py"
+  ],
+  "startedUtc": "2026-12-09T17:33:42.568902+00:00",
+  "elapsedSeconds": 103.291,
+  "exitCode": 0,
+  "log": "recording.log"
+}

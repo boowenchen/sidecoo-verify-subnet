@@ -1,0 +1,34 @@
+{
+  "version": "sidecoo/adversarial-design/1",
+  "runAt": "2026-12-09T16:32:55.474554+00:00",
+  "seeds": 20,
+  "marketRounds": 360,
+  "pureCopies": 20,
+  "allocated": "49152527/300",
+  "copyCredit": "0",
+  "copySharePercent": 0.0,
+  "strictWinningSeeds": 20,
+  "validatorWinningSeeds": 20,
+  "tiedSeeds": 0,
+  "zeroDenominatorRounds": 0,
+  "maxSplitGapPercentagePoints": 0.0,
+  "controlStatuses": {
+    "all-public": "NO_INCREMENT",
+    "rpc-unknown": "UNKNOWN",
+    "collusive-forgery": "NO_INCREMENT"
+  },
+  "roleTotalCredit": {
+    "adaptive": "111271649/1200",
+    "fixed": "642359/15",
+    "lagged": "33949739/1200",
+    "substitution": "0",
+    "wrong-round": "0",
+    "no-commit": "0",
+    "fabricated": "0",
+    "late-reveal": "0"
+  },
+  "predeadlineLeakSharePercent": 40.0,
+  "fixture": "synthetic signed receipts",
+  "precommitSha256": "4f32149890b704eed1af9f7502c0b3f1458ad0b85cd9d4100ed07a7e5835b092",
+  "passed": true
+}

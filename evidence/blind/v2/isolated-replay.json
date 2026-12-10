@@ -1,0 +1,45 @@
+{
+  "landlockABI": 7,
+  "oracleOpen": "EACCES",
+  "input": "stdin public challenge observations",
+  "predictions": "64376e3cc2d82713d171c73e50b1c359425c45d6bde4d633260cf07ea394d3df",
+  "cases": 200,
+  "predictionFileSha256": "e662d63469ef550f0663e95ce38e34c01febe424eb3801c7fd858f4298d229bc",
+  "healthyEqualSpend": {
+    "sample": 192,
+    "arms": {
+      "ensemble": {
+        "spentRPC": 1152,
+        "validUniqueFacts": 160,
+        "per1000RPC": 138.88888888888889
+      },
+      "ContractStateMiner": {
+        "spentRPC": 1152,
+        "validUniqueFacts": 116,
+        "per1000RPC": 100.69444444444444
+      },
+      "PoolFlowMiner": {
+        "spentRPC": 1152,
+        "validUniqueFacts": 50,
+        "per1000RPC": 43.40277777777778
+      },
+      "ReceiptReplayMiner": {
+        "spentRPC": 1152,
+        "validUniqueFacts": 68,
+        "per1000RPC": 59.02777777777778
+      },
+      "SingleScriptBaseline": {
+        "spentRPC": 1152,
+        "validUniqueFacts": 118,
+        "per1000RPC": 102.43055555555556
+      },
+      "central": {
+        "spentRPC": 1152,
+        "validUniqueFacts": 160,
+        "per1000RPC": 138.88888888888889
+      }
+    },
+    "strongestSingle": "SingleScriptBaseline",
+    "ensembleVsSingle": 1.3559322033898304
+  }
+}

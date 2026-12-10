@@ -1,0 +1,97 @@
+{
+  "utc": "2026-12-09T17:35:34.504266+00:00",
+  "screens": {
+    "desktop": {
+      "viewport": [
+        1440,
+        960
+      ],
+      "documentWidth": 1440,
+      "consoleErrors": [],
+      "outagePanel": [
+        "Windows solved by multiple miners",
+        "64 / 200",
+        "Matched provider access",
+        "81.5% vs. 81.5%",
+        "Single provider \u00b7 HTTP 429",
+        "69.5% vs. 49.0% (+20.5 pp)",
+        "Single operator \u00b7 offline",
+        "65.0% vs. 43.5% (+21.5 pp)"
+      ],
+      "verifiedCase": "56-001",
+      "result": "Both providers reproduced the same transfer. SHA-256 c76dead77d8900b2c06d2d72775b34c6e195b19644abb0360c59ee62f8ddb4c1",
+      "faultsUnknown": 3,
+      "signedTranscript": "round-002",
+      "searchEmpty": true,
+      "pagination": true
+    },
+    "mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "documentWidth": 390,
+      "consoleErrors": [],
+      "outagePanel": [
+        "Windows solved by multiple miners",
+        "64 / 200",
+        "Matched provider access",
+        "81.5% vs. 81.5%",
+        "Single provider \u00b7 HTTP 429",
+        "69.5% vs. 49.0% (+20.5 pp)",
+        "Single operator \u00b7 offline",
+        "65.0% vs. 43.5% (+21.5 pp)"
+      ],
+      "verifiedCase": "56-001",
+      "result": "Both providers reproduced the same transfer. SHA-256 c76dead77d8900b2c06d2d72775b34c6e195b19644abb0360c59ee62f8ddb4c1",
+      "faultsUnknown": 3,
+      "signedTranscript": "round-002",
+      "searchEmpty": true,
+      "pagination": true
+    }
+  },
+  "chromium": "159.0.8154.6",
+  "browserVerifiedPairs": 50,
+  "wholePoolBlocks": [
+    {
+      "caseId": "pool-8453-68212483",
+      "healthy": {
+        "status": "VERIFIED",
+        "digest": "ff04205e0ef4431b4c2ccae6cd69fceb476b203752cbe5b991ed7cf8eff8f4eb",
+        "delta": "1751780493691862",
+        "logs": 89,
+        "transactions": 33
+      },
+      "missing": "UNKNOWN"
+    },
+    {
+      "caseId": "pool-56-138371518",
+      "healthy": {
+        "status": "VERIFIED",
+        "digest": "62abb48cafa97eeeda13386feee2be47cdc3d7ca24b1c5bcd07c963614c7413f",
+        "delta": "-98148765283065742",
+        "logs": 763,
+        "transactions": 121
+      },
+      "missing": "UNKNOWN"
+    },
+    {
+      "caseId": "pool-56-138371507",
+      "healthy": {
+        "status": "VERIFIED",
+        "digest": "bcf06db8aa8f91e8ccf500ec45437728194fea03bf637800bfe669996e389109",
+        "delta": "154219959180120840",
+        "logs": 695,
+        "transactions": 132
+      },
+      "missing": "UNKNOWN"
+    }
+  ],
+  "snapshotRefresh": {
+    "configuredSeconds": 15,
+    "observedSeconds": 14.447,
+    "method": "serve earlier round time, restore recorded current snapshot"
+  },
+  "offlineDoubleClickVerified": true,
+  "offlineWholeBlockVerified": true
+}

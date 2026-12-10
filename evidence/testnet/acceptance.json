@@ -1,0 +1,53 @@
+{
+  "environment": "WSL2 Ubuntu / Python 3.12",
+  "finishedUtc": "2026-12-09T16:46:38.448440+00:00",
+  "steps": [
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_chain_testnet.py",
+        "--basetemp=.work/testnet/pytest-accept",
+        "--junitxml=evidence/testnet/pytest-chain.xml"
+      ],
+      "elapsedSeconds": 186.494,
+      "exit": 0,
+      "raw": "accept-1.txt"
+    },
+    {
+      "command": [
+        "bash",
+        "-n",
+        "scripts/deploy_testnet.sh"
+      ],
+      "elapsedSeconds": 0.215,
+      "exit": 0,
+      "raw": "accept-2.txt"
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/deploy_testnet.sh",
+        "plan"
+      ],
+      "elapsedSeconds": 4.036,
+      "exit": 0,
+      "raw": "accept-3.txt"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "sidecoo_subnet.chain",
+        "reference",
+        "--name",
+        "CycleTithe"
+      ],
+      "elapsedSeconds": 3.959,
+      "exit": 0,
+      "raw": "accept-4.txt"
+    }
+  ]
+}

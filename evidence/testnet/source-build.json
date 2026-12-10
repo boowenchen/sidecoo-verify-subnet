@@ -1,0 +1,16 @@
+{
+  "python": "3.12.3",
+  "compilation": "CPython compile() in memory",
+  "fileCount": 7,
+  "hashes": {
+    "sidecoo_subnet/chain/__init__.py": "416ea0e4a9674f732e135b95e73fccf01a4608ab390c9bdd710ec8df9f9605e1",
+    "sidecoo_subnet/chain/__main__.py": "8c6901627b1191034986a0f1c8fcba85eae2eaf5507e5dc1c5c2255d14330cc4",
+    "sidecoo_subnet/chain/encryption.py": "e06c0289161157fbef4dc5792a2d9910bf93e5dfece06779b2ae1faed08a41c8",
+    "sidecoo_subnet/chain/observer.py": "628124ff35dcf81090bf726ce899317b94127ad09523a8bfea5d5e6711ff7cb0",
+    "sidecoo_subnet/chain/operator.py": "a76a695692c7f24d81252cfe8d305e3e8da7426c07777b4f6e061777d1da9ea9",
+    "sidecoo_subnet/chain/testnet.py": "dd5267c636d140ca228c813b55057e4e7be608810dfab436046bbce13406830f",
+    "tests/test_chain_testnet.py": "7deaa07d32e3060e615e606b4bedc7b5fda19bc535b37139b925a864c826e894",
+    "scripts/deploy_testnet.sh": "ef2133572f0d19eb3dd58618119bacb2d22dd77c0c6983dc652de6afa2d2a535"
+  },
+  "checkedUtc": "2026-12-09T16:53:29.841718+00:00"
+}

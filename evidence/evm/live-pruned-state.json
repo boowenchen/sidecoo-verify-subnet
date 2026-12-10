@@ -1,0 +1,38 @@
+{
+  "kind": "post-reveal historical state failure reproduced using previous BSC source pair",
+  "observedUtc": "2026-12-09T17:39:50.817188+00:00",
+  "caseId": "live-pool-56-138379533-5d824e653b4849410ccb0edca477f3cda614a66308a395917942b510f85425f2-60-3095-f435ab1410898b62842d23273ee5b1ccd6cf4f02",
+  "blockNumber": 138379533,
+  "blockHash": "0x5d824e653b4849410ccb0edca477f3cda614a66308a395917942b510f85425f2",
+  "method": "eth_call",
+  "params": [
+    {
+      "to": "0xf435ab1410898b62842d23273ee5b1ccd6cf4f02",
+      "data": "0x0902f1ac"
+    },
+    "0x83f810d"
+  ],
+  "publicSources": {
+    "BNB Chain": "https://bsc-dataseed.bnbchain.org",
+    "PublicNode": "https://bsc-rpc.publicnode.com"
+  },
+  "independentResponses": {
+    "BNB Chain": {
+      "status": "ERROR",
+      "error": {
+        "code": -32000,
+        "message": "missing trie node"
+      }
+    },
+    "PublicNode": {
+      "status": "OK",
+      "result": "0x00000000000000000000000000000000000000000000000055b3780193694a7e0000000000000000000000000000000000000000038e77e65d9d3cbbe94f47e3000000000000000000000000000000000000000000000000000000006b199165"
+    }
+  },
+  "dualSourceDecision": {
+    "status": "UNKNOWN",
+    "facts": [],
+    "complete": false,
+    "reason": "ValueError"
+  }
+}

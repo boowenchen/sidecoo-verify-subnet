@@ -1,0 +1,88 @@
+{
+  "blockHash": "0xa812aa88419017c24c7736c825dd97f81ea3aef54012c03cf5ebf2ef11178b28",
+  "blockNumber": 8624273,
+  "conditions": {
+    "commitReveal": true,
+    "epoch": {
+      "block": 8624273,
+      "blocks_remaining": 76,
+      "blocks_since_last_step": 284,
+      "epoch_index": 77,
+      "last_epoch_block": 8623989,
+      "netuid": 673,
+      "next_epoch_start_block": 8624349,
+      "pending_epoch_at": null,
+      "seconds_remaining": 912.0,
+      "tempo": 360
+    },
+    "lifecycle": "started",
+    "maxWeightLimitU16": 65535,
+    "minAllowedWeights": 1,
+    "schedule": {
+      "current_block": 8624273,
+      "earliest_start_block": 8596581,
+      "netuid": 673,
+      "registered_at": 8596581,
+      "sdkDefaultStartDelay": 0,
+      "start_call_delay": 0
+    },
+    "stakeThresholdRao": 0,
+    "weightsVersionKey": 0
+  },
+  "evidenceClass": "public-competitor-reference",
+  "mechanism": 0,
+  "netuid": 673,
+  "network": "test",
+  "neurons": [
+    {
+      "hotkey": "5ECa2JRiN7DztkwxjTpzEVcmy9qBAZdK6fUG3UX1Tt6HH84D",
+      "permit": true,
+      "servedEndpoint": null,
+      "stakeRao": 28788373513251,
+      "u16": {
+        "0": 44296,
+        "1": 65535,
+        "3": 17531
+      },
+      "uid": 0
+    },
+    {
+      "hotkey": "5DUd5iusjRrEPJr18FQnfBEXTGSASieHLyajN7RiQfY7tDHC",
+      "permit": true,
+      "servedEndpoint": "94.237.97.125:8091",
+      "stakeRao": 4771260243166,
+      "u16": {},
+      "uid": 1
+    },
+    {
+      "hotkey": "5EeEUjZdkc7H3nMU7iKQSNVp1JtrKBEcT9cKfcWcnR3fzsMR",
+      "permit": true,
+      "servedEndpoint": null,
+      "stakeRao": 82244389384,
+      "u16": {
+        "0": 44296,
+        "1": 65535,
+        "3": 17531
+      },
+      "uid": 2
+    },
+    {
+      "hotkey": "5CHxAPJJCwU2yuMD52jMeDcxDAy6WtA5NW7qmZZCngAgbMy7",
+      "permit": true,
+      "servedEndpoint": "94.237.97.125:8093",
+      "stakeRao": 379005897816,
+      "u16": {},
+      "uid": 3
+    },
+    {
+      "hotkey": "5CcT4sKq4dzdAeZ33TZLLydKrGpvDvt2B276hw8YrWNTFixN",
+      "permit": false,
+      "servedEndpoint": "94.237.97.125:8094",
+      "stakeRao": 0,
+      "u16": {},
+      "uid": 4
+    }
+  ],
+  "sdk": "11.3.8",
+  "subnetCreateCostRao": 1000000000
+}

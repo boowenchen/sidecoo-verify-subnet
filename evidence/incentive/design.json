@@ -1,0 +1,18 @@
+{
+  "version": "sidecoo/adversarial-design/1",
+  "environment": "local synthesized event streams; validator-clock milliseconds",
+  "seeds": 20,
+  "roundsPerSeed": 18,
+  "lanes": ["state", "flow", "receipt"],
+  "schedule": "six independently shuffled complete three-lane periods; each period contains every leading lane exactly once",
+  "inputs": "Each round has one public fact, two hidden facts in its leading lane and one hidden fact in its secondary lane. A public activity hint points at the leading lane except for one uniformly chosen round per three-round period, when it points at the secondary lane. No per-miner ground-truth access.",
+  "strategyBudget": "One lane query and the same public fact per miner per round. Adaptive follows activity; fixed always queries flow; lagged uses the highest-yield lane in the previous published reference vector (flow on cold start).",
+  "validatorComparison": "Normalize independently observed lane counts. Score a submitted distribution at one unit per round times its overlap with the current reference distribution. Compare current recomputation to the previously published vector. This models copying utility, not chain emissions.",
+  "admission": "60 units each for adaptive, fixed and lagged. Twenty copy identities get 3 each. Four groups of five use delayed answers, identical public baseline, reformatted public baseline, or previous-round evidence. Five control identities separately exercise immutability, wrong-round, missing commitment, fabricated evidence and late reveal.",
+  "budgetPerRound": 1000,
+  "network": "1000 to 10000 ms simulated commit latency, common 15000 ms cutoff; reveal window closes at 30000 ms",
+  "split": {"resource": [60,40], "hotkeyCounts": [1,5,20], "cohortLatencyMs": [4000,9000,14000], "identicalCohortCostsWithinEachComparison": true},
+  "collusion": "Pre-deadline leak of a correct answer gives the colluding 40-resource cohort access to that fact. Publish its observed share against the 60-resource originator.",
+  "zeroDenominator": "Separate public-only and unavailable-provider controls must produce no weight instruction. Zero paid credit never satisfies the copy-share gate.",
+  "gates": {"strictWinningSeedsMin": 19, "maxAggregateCopyPercent": 1, "maxSplitRangePercentagePoints": 1, "strictValidatorWinningSeedsMin": 19}
+}

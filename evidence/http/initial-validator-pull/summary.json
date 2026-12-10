@@ -1,0 +1,77 @@
+{
+  "mode": "local-rehearsal",
+  "operatingParties": 1,
+  "netuid": null,
+  "roles": {
+    "validator": "5DCWY6orzXVbhCsB9KRd1WMqrXPMD3VaP524i3rjN9gusFtU",
+    "state": "5HeY7aNGKFoRmXv7YFxi4CqB9ZuGPdeVjHbzLdsR2t7soCXU",
+    "flow": "5GES89mUUWffzqJpGmvLkXqxwL47uyPJUjscpYHTCwQjhoAa",
+    "receipt": "5FEWmJGFrfN8EWXRbiu7HVHW64gP2kBC8qv78HiMUicCj6Yp"
+  },
+  "processCount": 4,
+  "rounds": 100,
+  "concurrency": 4,
+  "realReceiptChallenges": 72,
+  "realPoolChallenges": 3,
+  "blindChallenges": 25,
+  "admission": {
+    "5HeY7aNGKFoRmXv7YFxi4CqB9ZuGPdeVjHbzLdsR2t7soCXU": 100,
+    "5GES89mUUWffzqJpGmvLkXqxwL47uyPJUjscpYHTCwQjhoAa": 100,
+    "5FEWmJGFrfN8EWXRbiu7HVHW64gP2kBC8qv78HiMUicCj6Yp": 100
+  },
+  "acceptedCommits": 300,
+  "acceptedReveals": 292,
+  "validRounds": 91,
+  "uniqueCases": 78,
+  "uniquePaidFacts": 76,
+  "commitP50Ms": 1100,
+  "commitP95Ms": 6981,
+  "revealP50Ms": 15824,
+  "revealP95Ms": 19776,
+  "commitWindowMs": 15000,
+  "revealWindowMs": 7000,
+  "elapsedSeconds": 588.5150299560005,
+  "activeCpuSeconds": 27.48,
+  "rssBeforeBytes": 320552960,
+  "rssAfterBytes": 294703104,
+  "stateGrowthBytes": 1806336,
+  "gpuCountUsed": 0,
+  "utc": "2026-12-09T16:54:54Z",
+  "restart": {
+    "caseId": "8453-007",
+    "roundId": "round-001",
+    "sameReceipt": true,
+    "duplicatePaidFacts": 0,
+    "swappedProviderOrder": [
+      "PublicNode",
+      "Base"
+    ],
+    "swappedCaseDigest": "3e508ae6ebd2404a662b32847e43e0b40b7d35575cf8cc72f801ee0bdc36a44b",
+    "mode": "archived independent RPC responses"
+  },
+  "credits": {
+    "5HeY7aNGKFoRmXv7YFxi4CqB9ZuGPdeVjHbzLdsR2t7soCXU": "1601524/165",
+    "5GES89mUUWffzqJpGmvLkXqxwL47uyPJUjscpYHTCwQjhoAa": "8319467/1320",
+    "5FEWmJGFrfN8EWXRbiu7HVHW64gP2kBC8qv78HiMUicCj6Yp": "88447639/1650"
+  },
+  "weights": {
+    "5FEWmJGFrfN8EWXRbiu7HVHW64gP2kBC8qv78HiMUicCj6Yp": 65535,
+    "5GES89mUUWffzqJpGmvLkXqxwL47uyPJUjscpYHTCwQjhoAa": 7705,
+    "5HeY7aNGKFoRmXv7YFxi4CqB9ZuGPdeVjHbzLdsR2t7soCXU": 11866
+  },
+  "weightCommitment": {
+    "kind": "weights",
+    "validator": "5DCWY6orzXVbhCsB9KRd1WMqrXPMD3VaP524i3rjN9gusFtU",
+    "epochId": "local-epoch-1",
+    "commitment": "125b4304da2873654bceb8c93909595af16d86287c233aa59a0631e94cb8579f",
+    "signature": "18d4f5203bcd087dc1e7fc90892e44712191fcbd821c4052b9862d74e72dfa41183cfaef6ea6fc49198db39cc66f61b47796e8a6612b3d98c33847819ff4b98a"
+  },
+  "weightOpening": "05c712307d16a157597fbc2129836e6a9dad2d2c42f3847309c92bd7d9ddc246",
+  "weightDenominator": 85106,
+  "runtime": {
+    "python": "3.12.3",
+    "platform": "Linux",
+    "machine": "x86_64"
+  },
+  "answerCache": "disabled; immutable catalog loaded once"
+}

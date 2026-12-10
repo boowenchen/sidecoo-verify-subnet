@@ -1,0 +1,14 @@
+{
+  "name": "build",
+  "argv": [
+    "uv",
+    "build",
+    "--wheel",
+    "--out-dir",
+    "./.work/dist"
+  ],
+  "startedUtc": "2026-12-09T17:16:22.249561+00:00",
+  "elapsedSeconds": 222.852,
+  "exitCode": 0,
+  "log": "build.log"
+}

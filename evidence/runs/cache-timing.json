@@ -1,0 +1,12 @@
+{
+  "name": "cache-timing",
+  "argv": [
+    "./.venv/bin/python",
+    "-m",
+    "benchmarks.replay_cost"
+  ],
+  "startedUtc": "2026-12-09T16:46:37.174272+00:00",
+  "elapsedSeconds": 12.02,
+  "exitCode": 0,
+  "log": "cache-timing.log"
+}

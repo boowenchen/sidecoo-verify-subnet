@@ -1,0 +1,12 @@
+{
+  "ciphertextBytes": 299,
+  "ciphertextSha256": "640ded175305f21cbd031700a833ca3c5a766a0ea6b04781b7aa2f35d7f39c7d",
+  "drandRevealRound": 34677612,
+  "evidenceClass": "local-unsigned-sdk-build",
+  "function": "commit_timelocked_mechanism_weights",
+  "pallet": "SubtensorModule",
+  "recoveryDigestMatched": true,
+  "sdk": "11.3.8",
+  "signatures": 0,
+  "transactions": 0
+}

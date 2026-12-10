@@ -1,0 +1,22 @@
+[project]
+name = "sidecoo-verify-subnet"
+version = "0.2.0"
+description = "Reproducible EVM evidence and resource-conserving Bittensor incentives"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = ["bittensor==11.3.8"]
+
+[dependency-groups]
+dev = ["pytest>=8.3,<10", "psutil>=6,<8", "jsonschema>=4.23,<5"]
+
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["sidecoo_subnet", "sidecoo_subnet.chain", "sidecoo_subnet.evm", "sidecoo_subnet.incentive", "sidecoo_subnet.neurons"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,351 @@
+[
+  {
+    "command": [
+      "btcli",
+      "--network",
+      "test",
+      "--json",
+      "subnets",
+      "create-cost"
+    ],
+    "exit": 0,
+    "response": {
+      "create_cost": "\u03c41.000000000",
+      "tao": 1.0
+    }
+  },
+  {
+    "command": [
+      "btcli",
+      "--network",
+      "test",
+      "--json",
+      "subnets",
+      "burn-cost",
+      "673"
+    ],
+    "elapsedSeconds": 7.13,
+    "exit": 0,
+    "response": {
+      "burn_cost": "\u03c40.000500000",
+      "tao": 0.0005
+    }
+  },
+  {
+    "command": [
+      "btcli",
+      "--network",
+      "test",
+      "--json",
+      "hparams",
+      "check-start",
+      "--netuid",
+      "673"
+    ],
+    "elapsedSeconds": 7.12,
+    "exit": 0,
+    "response": {
+      "current_block": 8624345,
+      "earliest_start_block": 8596581,
+      "netuid": 673,
+      "registered_at": 8596581,
+      "start_call_delay": 0
+    }
+  },
+  {
+    "command": [
+      "btcli",
+      "--network",
+      "test",
+      "--json",
+      "subnets",
+      "metagraph",
+      "673"
+    ],
+    "elapsedSeconds": 6.94,
+    "exit": 0,
+    "response": {
+      "active": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "activity_cutoff": 5000,
+      "adjustment_alpha": 0,
+      "adjustment_interval": 100,
+      "alpha_dividends_per_hotkey": [
+        [
+          "5ECa2JRiN7DztkwxjTpzEVcmy9qBAZdK6fUG3UX1Tt6HH84D",
+          48282757316
+        ],
+        [
+          "5DUd5iusjRrEPJr18FQnfBEXTGSASieHLyajN7RiQfY7tDHC",
+          28655640322
+        ],
+        [
+          "5EeEUjZdkc7H3nMU7iKQSNVp1JtrKBEcT9cKfcWcnR3fzsMR",
+          493950332
+        ],
+        [
+          "5CHxAPJJCwU2yuMD52jMeDcxDAy6WtA5NW7qmZZCngAgbMy7",
+          2276265818
+        ],
+        [
+          "5CcT4sKq4dzdAeZ33TZLLydKrGpvDvt2B276hw8YrWNTFixN",
+          0
+        ]
+      ],
+      "alpha_high": 58982,
+      "alpha_in": 843022815976,
+      "alpha_in_emission": 0,
+      "alpha_low": 45875,
+      "alpha_out": 28137302653455,
+      "alpha_out_emission": 1000000000,
+      "alpha_stake": [
+        21461870073454,
+        4771260243166,
+        82244389384,
+        379005897816,
+        0
+      ],
+      "axons": [
+        {
+          "block": 0,
+          "ip": 0,
+          "ip_type": 0,
+          "placeholder1": 0,
+          "placeholder2": 0,
+          "port": 0,
+          "protocol": 0,
+          "version": 0
+        },
+        {
+          "block": 8608448,
+          "ip": 1592615293,
+          "ip_type": 4,
+          "placeholder1": 0,
+          "placeholder2": 0,
+          "port": 8091,
+          "protocol": 4,
+          "version": 1
+        },
+        {
+          "block": 0,
+          "ip": 0,
+          "ip_type": 0,
+          "placeholder1": 0,
+          "placeholder2": 0,
+          "port": 0,
+          "protocol": 0,
+          "version": 0
+        },
+        {
+          "block": 8608451,
+          "ip": 1592615293,
+          "ip_type": 4,
+          "placeholder1": 0,
+          "placeholder2": 0,
+          "port": 8093,
+          "protocol": 4,
+          "version": 1
+        },
+        {
+          "block": 8608454,
+          "ip": 1592615293,
+          "ip_type": 4,
+          "placeholder1": 0,
+          "placeholder2": 0,
+          "port": 8094,
+          "protocol": 4,
+          "version": 1
+        }
+      ],
+      "block": 8624346,
+      "block_at_registration": [
+        8596581,
+        8596626,
+        8607394,
+        8607409,
+        8607415
+      ],
+      "blocks_since_last_step": 357,
+      "bonds_moving_avg": 900000,
+      "burn": 500000,
+      "coldkeys": [
+        "5DCUfYZRNmVkZtdSu8xoKGaUrnEvY2aavp2yacdBpKRJbaJi",
+        "5Dw53pAphCU5EPFcV2uFyXtBmag21Qd42GLbWf4sSGH71hFb",
+        "5GvDsNHrTuGDHKQDSHbArAYncWXvEQWoC4tDuUjbp7LuYXVB",
+        "5DAiY3Qbrr8tFsDraeWNGzXF6R4THGymdeJEtbd5mhmGxaS8",
+        "5CV1DFKqNii2cTZwC2g413SmsHVWkN1snGu6PjDPr1G3jgLE"
+      ],
+      "collateral_earned": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "collateral_locked": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "collateral_min": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "commit_reveal_period": 1,
+      "commit_reveal_weights_enabled": true,
+      "consensus": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "difficulty": 10000000,
+      "dividends": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emission": [
+        249648973029,
+        41537166894,
+        715995087,
+        3299512148,
+        0
+      ],
+      "hotkeys": [
+        "5ECa2JRiN7DztkwxjTpzEVcmy9qBAZdK6fUG3UX1Tt6HH84D",
+        "5DUd5iusjRrEPJr18FQnfBEXTGSASieHLyajN7RiQfY7tDHC",
+        "5EeEUjZdkc7H3nMU7iKQSNVp1JtrKBEcT9cKfcWcnR3fzsMR",
+        "5CHxAPJJCwU2yuMD52jMeDcxDAy6WtA5NW7qmZZCngAgbMy7",
+        "5CcT4sKq4dzdAeZ33TZLLydKrGpvDvt2B276hw8YrWNTFixN"
+      ],
+      "identities": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "identity": {
+        "additional": "",
+        "description": "Deterministic WASM compute-efficiency & Sybil-resistant Bittensor subnet",
+        "discord": "",
+        "github_repo": "https://github.com/mevlanayalcin/cycletithe",
+        "logo_url": "",
+        "subnet_contact": "mevlanayalcin@gmail.com",
+        "subnet_name": "CycleTithe",
+        "subnet_url": "https://www.hackquest.io/projects/CycleTithe"
+      },
+      "immunity_period": 5000,
+      "incentives": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kappa": 32767,
+      "last_step": 8623989,
+      "last_update": [
+        8608503,
+        8596626,
+        8608506,
+        8607409,
+        8607415
+      ],
+      "liquid_alpha_enabled": false,
+      "max_burn": 100000000000,
+      "max_difficulty": 4611686018427387903,
+      "max_regs_per_block": 1,
+      "max_uids": 256,
+      "max_validators": 64,
+      "max_weights_limit": 65535,
+      "min_allowed_weights": 1,
+      "min_burn": 500000,
+      "min_difficulty": 10000000,
+      "moving_price": {
+        "bits": 46249
+      },
+      "name": "CycleTithe",
+      "netuid": 673,
+      "network_registered_at": 8596581,
+      "num_uids": 5,
+      "owner_coldkey": "5DCUfYZRNmVkZtdSu8xoKGaUrnEvY2aavp2yacdBpKRJbaJi",
+      "owner_hotkey": "5ECa2JRiN7DztkwxjTpzEVcmy9qBAZdK6fUG3UX1Tt6HH84D",
+      "pending_alpha_emission": 193078157892,
+      "pending_root_emission": 0,
+      "pow_registration_allowed": false,
+      "pruning_score": [],
+      "rank": [],
+      "registration_allowed": true,
+      "rho": 10,
+      "serving_rate_limit": 50,
+      "subnet_emission": 0,
+      "subnet_volume": 1268878411,
+      "symbol": "\u03a4",
+      "tao_dividends_per_hotkey": [
+        [
+          "5ECa2JRiN7DztkwxjTpzEVcmy9qBAZdK6fUG3UX1Tt6HH84D",
+          0
+        ],
+        [
+          "5DUd5iusjRrEPJr18FQnfBEXTGSASieHLyajN7RiQfY7tDHC",
+          0
+        ],
+        [
+          "5EeEUjZdkc7H3nMU7iKQSNVp1JtrKBEcT9cKfcWcnR3fzsMR",
+          0
+        ],
+        [
+          "5CHxAPJJCwU2yuMD52jMeDcxDAy6WtA5NW7qmZZCngAgbMy7",
+          0
+        ],
+        [
+          "5CcT4sKq4dzdAeZ33TZLLydKrGpvDvt2B276hw8YrWNTFixN",
+          0
+        ]
+      ],
+      "tao_in": 2268239473,
+      "tao_in_emission": 0,
+      "tao_stake": [
+        407028080520849,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_regs_per_interval": 2,
+      "tempo": 360,
+      "total_stake": [
+        28788375491745,
+        4771260243166,
+        82244389384,
+        379005897816,
+        0
+      ],
+      "trust": [],
+      "validator_permit": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "weights_rate_limit": 100,
+      "weights_version": 0
+    }
+  }
+]

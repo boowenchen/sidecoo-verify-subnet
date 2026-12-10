@@ -1,0 +1,54 @@
+{
+  "blockHash": "0x10f852c71d3810af8de1d8bf7dc38393bef1700cd382d6994b83d0ed744c430b",
+  "blockNumber": 8624090,
+  "evidenceClass": "public-competitor-reference",
+  "mechanism": 0,
+  "name": "CycleTithe",
+  "netuid": 673,
+  "neurons": [
+    {
+      "hotkeyAccountIdHex": "0x5e780f0e0c2fbe494a6b0dd477044d66dcfa3664baad274a3bedb0d5839fb46e",
+      "rowDenominator": 127362,
+      "u16": {
+        "0": 44296,
+        "1": 65535,
+        "3": 17531
+      },
+      "uid": 0,
+      "validatorPermit": true
+    },
+    {
+      "hotkeyAccountIdHex": "0x3e7a0ca1f6ff44261ac024d63538befd414b3f7d6c28bfc70694ca70317fcc66",
+      "rowDenominator": 0,
+      "u16": {},
+      "uid": 1,
+      "validatorPermit": true
+    },
+    {
+      "hotkeyAccountIdHex": "0x720aa5c2e023df9d2ec5b3a7fea2bbe577de84cf52dbf0191a014521892af717",
+      "rowDenominator": 127362,
+      "u16": {
+        "0": 44296,
+        "1": 65535,
+        "3": 17531
+      },
+      "uid": 2,
+      "validatorPermit": true
+    },
+    {
+      "hotkeyAccountIdHex": "0x0a1a58c2881199620a1544a56cdc211919de2f084e415e97897fd22507c09903",
+      "rowDenominator": 0,
+      "u16": {},
+      "uid": 3,
+      "validatorPermit": true
+    },
+    {
+      "hotkeyAccountIdHex": "0x1836110694590408623f2b69a3b7133b7fc2531c866eca3dbbdb89919d796262",
+      "rowDenominator": 0,
+      "u16": {},
+      "uid": 4,
+      "validatorPermit": false
+    }
+  ],
+  "uidBurnRao": 500000
+}

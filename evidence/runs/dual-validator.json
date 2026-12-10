@@ -1,0 +1,12 @@
+{
+  "name": "dual-validator",
+  "argv": [
+    "./.venv/bin/python",
+    "-m",
+    "benchmarks.dual_validator"
+  ],
+  "startedUtc": "2026-12-09T17:16:25.806659+00:00",
+  "elapsedSeconds": 64.552,
+  "exitCode": 0,
+  "log": "dual-validator.log"
+}

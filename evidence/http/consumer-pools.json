@@ -1,0 +1,230 @@
+{
+  "ownUse": true,
+  "independentAdoptions": 0,
+  "requests": [
+    {
+      "who": "team-operated rehearsal monitor",
+      "route": "/v1/evidence/pool-8453-68212483",
+      "status": 200,
+      "decision": "escalate net outflow",
+      "receipt": {
+        "case": {
+          "asset": "0x4200000000000000000000000000000000000006",
+          "assetSymbol": "WETH",
+          "blockHash": "0xdff7135bf052b2b4bb72f58930fa514e02be72d97c73054f7001f526103d773f",
+          "blockNumber": 68212483,
+          "caseId": "pool-8453-68212483",
+          "chainId": 8453,
+          "factory": "0x8909dc15e40173ff4699343b6eb8132c65e18ec6",
+          "kind": "pool-evm",
+          "otherAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "otherSymbol": "USDC",
+          "parentHash": "0x427a219183e228c1567bd0abbe30158e86865a1f2fa1f317cf3f93aedef9dfea",
+          "pool": "0x88a43bbdf9d098eec7bceda4e2494615dfd9bb9c",
+          "threshold": "1",
+          "token0Decimals": 18,
+          "txHash": "0xfe43848138df4381aae604003c9634ae43997bb0f6d17582cf9deb6a05ce5a14"
+        },
+        "schema": "sidecoo.verify/1",
+        "verification": {
+          "audit": {
+            "completeBlockLogs": 89,
+            "completeBlockTransactions": 33,
+            "finalReserves": [
+              "349351615246773566229",
+              "533170744419"
+            ],
+            "fullReceiptDigest": "ff04205e0ef4431b4c2ccae6cd69fceb476b203752cbe5b991ed7cf8eff8f4eb",
+            "grossInRaw": "0",
+            "grossOutRaw": "1751780493691862",
+            "parentReserves": [
+              "349353367027267258091",
+              "533168062869"
+            ],
+            "token0BalanceAfter": "349351615246773566229",
+            "token0BalanceBefore": "349353367027267258091"
+          },
+          "complete": true,
+          "facts": [
+            {
+              "amountRaw": "1751780493691862",
+              "asset": "0x4200000000000000000000000000000000000006",
+              "blockHash": "0xdff7135bf052b2b4bb72f58930fa514e02be72d97c73054f7001f526103d773f",
+              "chainId": 8453,
+              "factType": "pool.net_outflow",
+              "grossInRaw": "0",
+              "grossOutRaw": "1751780493691862",
+              "logIndex": 40,
+              "pool": "0x88a43bbdf9d098eec7bceda4e2494615dfd9bb9c",
+              "txHash": "0xfe43848138df4381aae604003c9634ae43997bb0f6d17582cf9deb6a05ce5a14"
+            },
+            {
+              "blockHash": "0xdff7135bf052b2b4bb72f58930fa514e02be72d97c73054f7001f526103d773f",
+              "chainId": 8453,
+              "factType": "pool.reserve_decrease",
+              "logIndex": 41,
+              "pool": "0x88a43bbdf9d098eec7bceda4e2494615dfd9bb9c",
+              "reserveAfterRaw": "349351615246773566229",
+              "reserveBeforeRaw": "349353367027267258091",
+              "txHash": "0xfe43848138df4381aae604003c9634ae43997bb0f6d17582cf9deb6a05ce5a14"
+            },
+            {
+              "amountRaw": "1751780493691862",
+              "blockHash": "0xdff7135bf052b2b4bb72f58930fa514e02be72d97c73054f7001f526103d773f",
+              "chainId": 8453,
+              "factType": "pool.swap_output",
+              "input1Raw": "2681550",
+              "logIndex": 42,
+              "pool": "0x88a43bbdf9d098eec7bceda4e2494615dfd9bb9c",
+              "txHash": "0xfe43848138df4381aae604003c9634ae43997bb0f6d17582cf9deb6a05ce5a14"
+            }
+          ],
+          "scopeDigest": "dc4bfd43ce50217898b33869ccdc0d258fd261ecf8d47780b8e83cf9e6146a09",
+          "status": "VERIFIED"
+        }
+      }
+    },
+    {
+      "who": "team-operated rehearsal monitor",
+      "route": "/v1/evidence/pool-56-138371518",
+      "status": 200,
+      "decision": "close single-swap outflow alert",
+      "receipt": {
+        "case": {
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "assetSymbol": "BSC-USD",
+          "blockHash": "0x8585454b464e6e39fe67006110fd3bebac22a11ccf7ce2edf2b96dd5fe28a631",
+          "blockNumber": 138371518,
+          "caseId": "pool-56-138371518",
+          "chainId": 56,
+          "factory": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+          "kind": "pool-evm",
+          "otherAsset": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "otherSymbol": "WBNB",
+          "parentHash": "0x2e794013a177d5370b667a5948f616e8b3eb3dd0fa04a9bd2ae6a9e56c3a4b38",
+          "pool": "0x16b9a82891338f9ba80e2d6970fdda79d1eb0dae",
+          "threshold": "1",
+          "token0Decimals": 18,
+          "txHash": "0xb38086882ea1637bbc29cf1c90266a94f40bfa2f985f4bd7c762562ea0701ff7"
+        },
+        "schema": "sidecoo.verify/1",
+        "verification": {
+          "audit": {
+            "completeBlockLogs": 763,
+            "completeBlockTransactions": 121,
+            "finalReserves": [
+              "6767986718158076145376314",
+              "14601192802846602453803"
+            ],
+            "fullReceiptDigest": "62abb48cafa97eeeda13386feee2be47cdc3d7ca24b1c5bcd07c963614c7413f",
+            "grossInRaw": "99000000000000000",
+            "grossOutRaw": "851234716934258",
+            "parentReserves": [
+              "6767986620009310862310572",
+              "14601193014053299484179"
+            ],
+            "token0BalanceAfter": "6767986718158076145376314",
+            "token0BalanceBefore": "6767986620009310862310572"
+          },
+          "complete": true,
+          "facts": [
+            {
+              "amountRaw": "851234716934258",
+              "blockHash": "0x8585454b464e6e39fe67006110fd3bebac22a11ccf7ce2edf2b96dd5fe28a631",
+              "chainId": 56,
+              "factType": "pool.swap_output",
+              "input1Raw": "1841048687289",
+              "logIndex": 224,
+              "pool": "0x16b9a82891338f9ba80e2d6970fdda79d1eb0dae",
+              "txHash": "0xb38086882ea1637bbc29cf1c90266a94f40bfa2f985f4bd7c762562ea0701ff7"
+            }
+          ],
+          "scopeDigest": "8719a612ddd718c6cbacbc18e7d67b2d350f1aaf6c7ad96d3cd18f16e82e535d",
+          "status": "VERIFIED"
+        }
+      }
+    },
+    {
+      "who": "team-operated rehearsal monitor",
+      "route": "/v1/evidence/pool-56-138371507",
+      "status": 200,
+      "decision": "escalate net outflow",
+      "receipt": {
+        "case": {
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "assetSymbol": "BSC-USD",
+          "blockHash": "0x2a08fa46f453a93efa5592a879a28165272c8583abf84df22c15582a253e0afb",
+          "blockNumber": 138371507,
+          "caseId": "pool-56-138371507",
+          "chainId": 56,
+          "factory": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+          "kind": "pool-evm",
+          "otherAsset": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "otherSymbol": "WBNB",
+          "parentHash": "0x9c7c6ffa6e75cc0d9cc23e2e04505829ebc9ef3cf7685db4dd5fac009d501516",
+          "pool": "0x16b9a82891338f9ba80e2d6970fdda79d1eb0dae",
+          "threshold": "1",
+          "token0Decimals": 18,
+          "txHash": "0xa2b6f31ced88ecc31f9877d3a5b917cb4f204401d410733b46aaff85a1354be7"
+        },
+        "schema": "sidecoo.verify/1",
+        "verification": {
+          "audit": {
+            "completeBlockLogs": 695,
+            "completeBlockTransactions": 132,
+            "finalReserves": [
+              "6767986614111280989267283",
+              "14601193026745844814921"
+            ],
+            "fullReceiptDigest": "bcf06db8aa8f91e8ccf500ec45437728194fea03bf637800bfe669996e389109",
+            "grossInRaw": "0",
+            "grossOutRaw": "154219959180120840",
+            "parentReserves": [
+              "6767986768331240169388123",
+              "14601192693199242673942"
+            ],
+            "token0BalanceAfter": "6767986614111280989267283",
+            "token0BalanceBefore": "6767986768331240169388123"
+          },
+          "complete": true,
+          "facts": [
+            {
+              "amountRaw": "154219959180120840",
+              "asset": "0x55d398326f99059ff775485246999027b3197955",
+              "blockHash": "0x2a08fa46f453a93efa5592a879a28165272c8583abf84df22c15582a253e0afb",
+              "chainId": 56,
+              "factType": "pool.net_outflow",
+              "grossInRaw": "0",
+              "grossOutRaw": "154219959180120840",
+              "logIndex": 378,
+              "pool": "0x16b9a82891338f9ba80e2d6970fdda79d1eb0dae",
+              "txHash": "0xa2b6f31ced88ecc31f9877d3a5b917cb4f204401d410733b46aaff85a1354be7"
+            },
+            {
+              "blockHash": "0x2a08fa46f453a93efa5592a879a28165272c8583abf84df22c15582a253e0afb",
+              "chainId": 56,
+              "factType": "pool.reserve_decrease",
+              "logIndex": 379,
+              "pool": "0x16b9a82891338f9ba80e2d6970fdda79d1eb0dae",
+              "reserveAfterRaw": "6767986614111280989267283",
+              "reserveBeforeRaw": "6767986768331240169388123",
+              "txHash": "0xa2b6f31ced88ecc31f9877d3a5b917cb4f204401d410733b46aaff85a1354be7"
+            },
+            {
+              "amountRaw": "154219959180120840",
+              "blockHash": "0x2a08fa46f453a93efa5592a879a28165272c8583abf84df22c15582a253e0afb",
+              "chainId": 56,
+              "factType": "pool.swap_output",
+              "input1Raw": "333546602140979",
+              "logIndex": 380,
+              "pool": "0x16b9a82891338f9ba80e2d6970fdda79d1eb0dae",
+              "txHash": "0xa2b6f31ced88ecc31f9877d3a5b917cb4f204401d410733b46aaff85a1354be7"
+            }
+          ],
+          "scopeDigest": "af904b192bc14069d8503efdd37cc57681825ffe28bb3d5de1cf0276b8dc5d44",
+          "status": "VERIFIED"
+        }
+      }
+    }
+  ]
+}

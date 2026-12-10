@@ -1,0 +1,15 @@
+{
+  "name": "english-voice",
+  "argv": [
+    "powershell",
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "scripts/make_voice.ps1"
+  ],
+  "startedUtc": "2026-12-09T17:16:36.842077+00:00",
+  "elapsedSeconds": 6.198,
+  "exitCode": 0,
+  "log": "english-voice.log"
+}

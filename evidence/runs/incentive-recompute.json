@@ -1,0 +1,13 @@
+{
+  "name": "incentive-recompute",
+  "argv": [
+    "./.venv/bin/python",
+    "-m",
+    "benchmarks.anti_gaming_sim",
+    "--verify-archive"
+  ],
+  "startedUtc": "2026-12-09T17:36:03.327833+00:00",
+  "elapsedSeconds": 11.561,
+  "exitCode": 0,
+  "log": "incentive-recompute.log"
+}

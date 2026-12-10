@@ -1,0 +1,247 @@
+[
+  {
+    "request": {
+      "id": 1,
+      "jsonrpc": "2.0",
+      "method": "chain_getBlockHash",
+      "params": [
+        0
+      ]
+    },
+    "response": {
+      "id": 1,
+      "jsonrpc": "2.0",
+      "result": "0x8f9cf856bf558a14440e75569c9e58594757048d7b3a84b5d25f6bd978263105"
+    }
+  },
+  {
+    "request": {
+      "id": 2,
+      "jsonrpc": "2.0",
+      "method": "chain_getFinalizedHead",
+      "params": []
+    },
+    "response": {
+      "id": 2,
+      "jsonrpc": "2.0",
+      "result": "0xf9359159640573cdbec49ac49357acbd8fc5cc5d7fe11233a797516d497a0749"
+    }
+  },
+  {
+    "request": {
+      "id": 3,
+      "jsonrpc": "2.0",
+      "method": "chain_getHeader",
+      "params": [
+        "0xf9359159640573cdbec49ac49357acbd8fc5cc5d7fe11233a797516d497a0749"
+      ]
+    },
+    "response": {
+      "id": 3,
+      "jsonrpc": "2.0",
+      "result": {
+        "digest": {
+          "logs": [
+            "0x066175726120eecaec0800000000",
+            "0x0466726f6e8801322558a77e98a9d5cc9e351e96615336c75c179352b18ddb7be8b7c232f03c1f00",
+            "0x056175726101012889d17f66ff5779961d14aa419f4e969667f3e005a2f30519cd5c4951ccf5759abc11f231cbf02f5b1627858471b1b5f487ffac1ac20addf88859cdb6467787"
+          ]
+        },
+        "extrinsicsRoot": "0xb008259ccb1544f14b0bd6e7fcdcda0457c75d764e3c32c1ea35b3d7f4e7651b",
+        "number": "0x8398ae",
+        "parentHash": "0x9d551cd78875f59fae9c01048cd3c5f2c1c999c30d08b301eb67671f7a7bb40f",
+        "stateRoot": "0x8dad47265e34ec74409735ec9eeacadf38563470a6c3de3e250d6acdad149db2"
+      }
+    }
+  },
+  {
+    "request": {
+      "id": 4,
+      "jsonrpc": "2.0",
+      "method": "state_queryStorageAt",
+      "params": [
+        [
+          "0x658faa385070e074c85bf6b568cf0555f222d9d386eee52e21c3269dcb2836c4",
+          "0x658faa385070e074c85bf6b568cf05555f3bb7bcd0a076a48abf8c256d221721",
+          "0x658faa385070e074c85bf6b568cf0555a336e39c4086c4d5f43b7e6dff8a04f6",
+          "0x658faa385070e074c85bf6b568cf05559432d347db1cb70ce515b7a097bb84d9"
+        ],
+        "0xf9359159640573cdbec49ac49357acbd8fc5cc5d7fe11233a797516d497a0749"
+      ]
+    },
+    "response": {
+      "id": 4,
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "block": "0xf9359159640573cdbec49ac49357acbd8fc5cc5d7fe11233a797516d497a0749",
+          "changes": [
+            [
+              "0x658faa385070e074c85bf6b568cf0555f222d9d386eee52e21c3269dcb2836c4",
+              "0x00e40b5402000000"
+            ],
+            [
+              "0x658faa385070e074c85bf6b568cf05555f3bb7bcd0a076a48abf8c256d221721",
+              "0xb902"
+            ],
+            [
+              "0x658faa385070e074c85bf6b568cf0555a336e39c4086c4d5f43b7e6dff8a04f6",
+              "0x0004"
+            ],
+            [
+              "0x658faa385070e074c85bf6b568cf05559432d347db1cb70ce515b7a097bb84d9",
+              "0xd002000000000000"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "id": 5,
+      "jsonrpc": "2.0",
+      "method": "state_call",
+      "params": [
+        "SubnetRegistrationRuntimeApi_get_network_registration_cost",
+        "0x",
+        "0xf9359159640573cdbec49ac49357acbd8fc5cc5d7fe11233a797516d497a0749"
+      ]
+    },
+    "response": {
+      "id": 5,
+      "jsonrpc": "2.0",
+      "result": "0x00ca9a3b00000000"
+    }
+  },
+  {
+    "request": {
+      "id": 6,
+      "jsonrpc": "2.0",
+      "method": "state_getRuntimeVersion",
+      "params": [
+        "0xf9359159640573cdbec49ac49357acbd8fc5cc5d7fe11233a797516d497a0749"
+      ]
+    },
+    "response": {
+      "id": 6,
+      "jsonrpc": "2.0",
+      "result": {
+        "apis": [
+          [
+            "0xdf6acb689907609b",
+            5
+          ],
+          [
+            "0x37e397fc7c91f5e4",
+            2
+          ],
+          [
+            "0x40fe3ad401f8959a",
+            6
+          ],
+          [
+            "0xfbc577b9d747efd6",
+            1
+          ],
+          [
+            "0xd2bc9897eed08f15",
+            3
+          ],
+          [
+            "0xf78b278be53f454c",
+            2
+          ],
+          [
+            "0xdd718d5cc53262d4",
+            1
+          ],
+          [
+            "0xab3c0572291feb8b",
+            1
+          ],
+          [
+            "0xed99c5acb25eedf5",
+            3
+          ],
+          [
+            "0xbc9d89904f5b923f",
+            1
+          ],
+          [
+            "0x37c8bb1350a9a2a8",
+            4
+          ],
+          [
+            "0xf3ff14d5ab527059",
+            3
+          ],
+          [
+            "0x582211f65bb14b89",
+            6
+          ],
+          [
+            "0xe65b00e46cedd0aa",
+            2
+          ],
+          [
+            "0x68b66ba122c93fa7",
+            2
+          ],
+          [
+            "0x42e62be4a39e5b60",
+            1
+          ],
+          [
+            "0x806df4ccaa9ed485",
+            1
+          ],
+          [
+            "0x8375104b299b74c5",
+            4
+          ],
+          [
+            "0x5d1fbfbe852f2807",
+            1
+          ],
+          [
+            "0xc6886e2f8e598b0a",
+            2
+          ],
+          [
+            "0x43580abff6baab45",
+            5
+          ],
+          [
+            "0x292808ec5d0c890b",
+            3
+          ],
+          [
+            "0xc0de4984d112f3b4",
+            1
+          ],
+          [
+            "0xcbca25e39f142387",
+            2
+          ],
+          [
+            "0xa8b093e6508d9e9c",
+            1
+          ],
+          [
+            "0x1c4585bd5c707202",
+            1
+          ]
+        ],
+        "authoringVersion": 1,
+        "implName": "node-subtensor",
+        "implVersion": 1,
+        "specName": "node-subtensor",
+        "specVersion": 499,
+        "stateVersion": 1,
+        "systemVersion": 1,
+        "transactionVersion": 2
+      }
+    }
+  }
+]

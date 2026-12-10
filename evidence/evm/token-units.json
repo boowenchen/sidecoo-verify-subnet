@@ -1,0 +1,100 @@
+{
+  "8453": {
+    "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "metadataHeight": 68212483,
+    "decimals": 6,
+    "calls": [
+      {
+        "operator": "Base",
+        "method": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "to": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "data": "0x313ce567"
+            },
+            "0x410d703"
+          ]
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000006"
+        },
+        "decimals": 6
+      },
+      {
+        "operator": "PublicNode",
+        "method": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "to": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "data": "0x313ce567"
+            },
+            "0x410d703"
+          ]
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000006"
+        },
+        "decimals": 6
+      }
+    ]
+  },
+  "56": {
+    "asset": "0x55d398326f99059ff775485246999027b3197955",
+    "metadataHeight": 138371518,
+    "decimals": 18,
+    "calls": [
+      {
+        "operator": "Blast",
+        "method": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "to": "0x55d398326f99059ff775485246999027b3197955",
+              "data": "0x313ce567"
+            },
+            "0x83f61be"
+          ]
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000012"
+        },
+        "decimals": 18
+      },
+      {
+        "operator": "PublicNode",
+        "method": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "to": "0x55d398326f99059ff775485246999027b3197955",
+              "data": "0x313ce567"
+            },
+            "0x83f61be"
+          ]
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000012"
+        },
+        "decimals": 18
+      }
+    ]
+  }
+}

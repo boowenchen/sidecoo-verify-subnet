@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b191a"><meta name="description" content="Inspect and reproduce finalized Base and BNB Smart Chain events with two independent sources.">
+  <title>Verify Subnet · sidecoo</title>
+  <link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+  <script defer src="replay.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a href="#overview" class="brand" aria-label="sidecoo home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>sidecoo<span class="brand-sub">Verify Subnet</span></a>
+  <nav aria-label="Sections"><a href="#explorer">Evidence</a><a href="#settlement">Settlement</a><a href="#economics">Economics</a></nav>
+  <span class="mode" id="mode">Loading snapshot</span>
+</div></header>
+<main class="wrap" id="overview">
+  <section class="hero">
+    <div><div class="eyebrow"><span class="signal"></span> SUBNET TELEMETRY</div><h1>Verification desk</h1><p>Trace a finalized transfer from two RPC receipts to its miner credit.</p></div>
+    <div class="coverage"><div class="mini-title">FINALIZED COVERAGE <span id="coverageTotal"></span></div>
+      <div class="coverage-line"><b>Base</b><div class="ticks" id="ticksBase"></div></div>
+      <div class="coverage-line"><b>BNB Chain</b><div class="ticks bnb" id="ticksBnb"></div></div>
+    </div>
+  </section>
+  <div class="stats" id="stats" aria-label="Benchmark summary"></div>
+  <section id="explorer" class="section">
+    <div class="section-head"><div><div class="eyebrow">EVM MAINNET READS</div><h2>Evidence explorer</h2></div><span class="muted" id="captureDate"></span></div>
+    <div class="workspace">
+      <aside class="case-list"><div class="filter" role="group" aria-label="Chain filter"><button data-chain="all" class="chosen">All</button><button data-chain="8453">Base</button><button data-chain="56">BNB Chain</button></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Find case, block or transaction" aria-label="Find case, block or transaction"></label>
+        <div id="cases"></div><div class="pager"><button id="prev" aria-label="Previous cases">‹</button><span id="page"></span><button id="next" aria-label="Next cases">›</button></div>
+      </aside>
+      <article class="inspector" aria-label="Selected evidence">
+        <div class="inspect-head"><div><div class="eyebrow" id="caseId"></div><h3 id="caseName">Selected transfer</h3></div><span class="badge" id="caseStatus">Loading</span></div>
+        <dl class="details" id="details"></dl>
+        <div class="source-pair" id="sources"></div>
+        <div class="run"><div><label for="fault">Replay condition</label><select id="fault"><option value="">Recorded receipts</option><option value="429">Inject HTTP 429</option><option value="fork">Inject a fork</option><option value="missing-log">Omit the selected log</option></select></div><button class="action" id="replay">▶ &nbsp; Replay evidence</button></div>
+        <div id="replayResult" aria-live="polite"></div>
+        <div class="proof-links"><a id="rawLink" class="raw-link" target="_blank" rel="noopener">Paired evidence JSON ↗</a><a id="caseRound" class="raw-link" href="#settlement"></a></div>
+      </article>
+    </div>
+  </section>
+  <section id="pools" class="section">
+    <div class="section-head"><div><div class="eyebrow">FULL BLOCK &amp; PARENT STATE</div><h2>Pool movements</h2></div></div>
+    <article class="panel"><div class="section-head"><h3 id="poolTitle">Finalized pool window</h3><label class="round-label">Window <select id="poolCase" aria-label="Select pool window"></select></label></div>
+    <dl class="details" id="poolDetails"></dl><button class="action" id="poolReplay">Reconcile whole block</button><div id="poolResult" aria-live="polite"></div><div class="proof-links" id="poolLinks"></div></article>
+  </section>
+  <section class="section" id="settlement">
+    <div class="section-head"><div><div class="eyebrow">BITTENSOR</div><h2>Settlement ledger</h2></div><span class="tag" id="chainMode"></span></div>
+    <div class="grid2"><article class="panel"><h3>Miner weights</h3><p class="muted" id="denominator"></p><div id="weights"></div></article>
+    <article class="panel"><h3>Chain observation</h3><dl class="details" id="chain"></dl></article></div>
+    <article class="panel round-panel"><div class="section-head"><h3>Local challenge receipts</h3><label class="round-label">Round <select id="rounds" aria-label="Select a challenge round"></select></label></div><div id="roundDetail"></div></article>
+  </section>
+  <section class="section" id="economics">
+    <div class="section-head"><div><div class="eyebrow">BENCHMARKS</div><h2>Incentives &amp; cost</h2></div></div>
+    <div class="grid2"><article class="panel"><h3>Adversarial replay</h3><dl class="details" id="gaming"></dl></article>
+    <article class="panel"><h3>Unit economics</h3><dl class="details" id="cost"></dl><p class="muted small" id="costNote"></p></article></div>
+    <article class="panel round-panel"><h3>Provider and operator outages</h3><p class="muted small">Sealed synthetic windows · verifiable replies · three miners vs. centralized scheduler</p><dl class="details" id="outages"></dl></article>
+  </section>
+  <footer><span id="freshness">sidecoo Verify Subnet</span><a href="data/telemetry.json">Telemetry JSON ↗</a></footer>
+</main>
+<div id="loadError" role="alert" hidden></div>
+</body></html>

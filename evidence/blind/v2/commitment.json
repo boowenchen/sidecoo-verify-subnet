@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "sealedUtc": "2026-12-09T17:30:51.856570+00:00",
+  "groups": 200,
+  "oracleCommitment": "6306470b3358eb2db3bbaa762c79d7e789473989e78d5a87ca2e4254a0a38b6a",
+  "files": {
+    "cases.json.gz": "80adce3b017590012e1dcdd0fa447d0d67c974d17f332e7dd4ceade1dde17c9d",
+    "dev.json.gz": "ab280b56d4bcbe1f5f2a7128a29b383f01f5812b90d8c99cea9d679c617f2e58",
+    "oracle-opening.json.gz": "6306470b3358eb2db3bbaa762c79d7e789473989e78d5a87ca2e4254a0a38b6a",
+    "design.json": "9b882ff83b935edc06bb1d81592c35a63bb4927a7873a0d52b2ff3ddf584324f"
+  }
+}

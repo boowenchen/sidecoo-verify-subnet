@@ -1,0 +1,13 @@
+{
+  "name": "judge-replay",
+  "argv": [
+    "./.venv/bin/python",
+    "scripts/judge_replay.py",
+    "--output",
+    "./evidence/runs/judge-result.json"
+  ],
+  "startedUtc": "2026-12-09T17:17:37.631672+00:00",
+  "elapsedSeconds": 72.519,
+  "exitCode": 0,
+  "log": "judge-replay.log"
+}

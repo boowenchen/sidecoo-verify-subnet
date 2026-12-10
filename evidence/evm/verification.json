@@ -1,0 +1,43 @@
+[
+  {
+    "command": [
+      "sha256sum",
+      "--check",
+      "evidence/evm/SHA256SUMS"
+    ],
+    "startUtc": "2026-12-09T16:33:50.161069+00:00",
+    "elapsedSeconds": 0.02,
+    "exitCode": 0,
+    "stdout": "evidence/evm/cases.json: OK\nevidence/evm/selection.json: OK\nevidence/evm/chain-56.json.gz: OK\nevidence/evm/chain-8453.json.gz: OK\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "benchmarks/evm_replay.py"
+    ],
+    "startUtc": "2026-12-09T16:33:50.181486+00:00",
+    "elapsedSeconds": 2.718,
+    "exitCode": 0,
+    "stdout": "PASS: 50/50 real transactions, two independent providers per chain, two clean passes, 6 UNKNOWN fault probes.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "tests/test_evm_evidence.py"
+    ],
+    "startUtc": "2026-12-09T16:33:52.899199+00:00",
+    "elapsedSeconds": 17.198,
+    "exitCode": 0,
+    "stdout": "............                                                             [100%]\n12 passed in 5.69s\n",
+    "stderr": ""
+  }
+]

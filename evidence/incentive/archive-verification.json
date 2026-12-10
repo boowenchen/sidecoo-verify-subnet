@@ -1,0 +1,11 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "benchmarks/anti_gaming_sim.py",
+    "--verify-archive"
+  ],
+  "startedAt": "2026-12-09T16:35:46.903168+00:00",
+  "elapsedSeconds": 70.743,
+  "exitCode": 0,
+  "stdout": "{\"rounds\": 360, \"split\": 180, \"controls\": 3}\n"
+}

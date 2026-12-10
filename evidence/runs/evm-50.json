@@ -1,0 +1,12 @@
+{
+  "name": "evm-50",
+  "argv": [
+    "./.venv/bin/python",
+    "-m",
+    "benchmarks.evm_replay"
+  ],
+  "startedUtc": "2026-12-09T16:43:10.816162+00:00",
+  "elapsedSeconds": 7.658,
+  "exitCode": 0,
+  "log": "evm-50.log"
+}

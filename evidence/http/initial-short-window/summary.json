@@ -1,0 +1,76 @@
+{
+  "mode": "local-rehearsal",
+  "operatingParties": 1,
+  "netuid": null,
+  "roles": {
+    "validator": "5EFdj9BpcPXwnMUYip3y16poxZ6V6zLCHbdhMWXUKKY7VLSn",
+    "state": "5Dr5PswbcXDcaSjrvxU1mXNp8m7iMMwdaSaQEkY57SuS9jxk",
+    "flow": "5GxhXWKx4dquRwuHWJaKGiX5fCVpp9Mr2ACt76PvFKjYjuGG",
+    "receipt": "5DUZXoHijAeXjKNK6WsAezmUJJ64ndgwC7NZGYcZFdt8sSNV"
+  },
+  "processCount": 4,
+  "rounds": 100,
+  "concurrency": 4,
+  "realReceiptChallenges": 75,
+  "blindChallenges": 25,
+  "admission": {
+    "5Dr5PswbcXDcaSjrvxU1mXNp8m7iMMwdaSaQEkY57SuS9jxk": 100,
+    "5GxhXWKx4dquRwuHWJaKGiX5fCVpp9Mr2ACt76PvFKjYjuGG": 100,
+    "5DUZXoHijAeXjKNK6WsAezmUJJ64ndgwC7NZGYcZFdt8sSNV": 100
+  },
+  "acceptedCommits": 293,
+  "acceptedReveals": 268,
+  "validRounds": 86,
+  "uniqueCases": 75,
+  "uniquePaidFacts": 71,
+  "commitP50Ms": 1089,
+  "commitP95Ms": 4201,
+  "revealP50Ms": 6106,
+  "revealP95Ms": 7896,
+  "commitWindowMs": 5800,
+  "revealWindowMs": 3000,
+  "elapsedSeconds": 265.6463298550002,
+  "activeCpuSeconds": 37.79,
+  "rssBeforeBytes": 320659456,
+  "rssAfterBytes": 450732032,
+  "stateGrowthBytes": 1765376,
+  "gpuCountUsed": 0,
+  "utc": "2026-12-09T16:37:27Z",
+  "restart": {
+    "caseId": "8453-007",
+    "roundId": "round-001",
+    "sameReceipt": true,
+    "duplicatePaidFacts": 0,
+    "swappedProviderOrder": [
+      "PublicNode",
+      "Base"
+    ],
+    "swappedCaseDigest": "3e508ae6ebd2404a662b32847e43e0b40b7d35575cf8cc72f801ee0bdc36a44b",
+    "mode": "archived independent RPC responses"
+  },
+  "credits": {
+    "5Dr5PswbcXDcaSjrvxU1mXNp8m7iMMwdaSaQEkY57SuS9jxk": "131608/15",
+    "5GxhXWKx4dquRwuHWJaKGiX5fCVpp9Mr2ACt76PvFKjYjuGG": "1777007/330",
+    "5DUZXoHijAeXjKNK6WsAezmUJJ64ndgwC7NZGYcZFdt8sSNV": "53775"
+  },
+  "weights": {
+    "5DUZXoHijAeXjKNK6WsAezmUJJ64ndgwC7NZGYcZFdt8sSNV": 65535,
+    "5Dr5PswbcXDcaSjrvxU1mXNp8m7iMMwdaSaQEkY57SuS9jxk": 10693,
+    "5GxhXWKx4dquRwuHWJaKGiX5fCVpp9Mr2ACt76PvFKjYjuGG": 6562
+  },
+  "weightCommitment": {
+    "kind": "weights",
+    "validator": "5EFdj9BpcPXwnMUYip3y16poxZ6V6zLCHbdhMWXUKKY7VLSn",
+    "epochId": "local-epoch-1",
+    "commitment": "e9ae085fabd399a5554d91bdd2c1c3ab7ad64e4914fadde3c5ec66e0b9941e91",
+    "signature": "2257238b31100e7fd0ed163b3f19555021e680ac1b44bff7cb5074f5499017312df6e9d8bb425e4c318716ccb7e52ff1037f9ce2584d23c2c028296fa82bd78f"
+  },
+  "weightOpening": "c07bd96e31af39c5ade61f8a71dd773df472c55ad893c649a8c1f2b50e20070f",
+  "weightDenominator": 82790,
+  "runtime": {
+    "python": "3.12.3",
+    "platform": "Linux",
+    "machine": "x86_64"
+  },
+  "answerCache": "disabled; immutable catalog loaded once"
+}

@@ -1,0 +1,23 @@
+{
+  "python": "3.12.3",
+  "compiledModules": 7,
+  "independentExampleU16MaximumError": 0,
+  "sourceAndEvidenceSha256": {
+    "sidecoo_subnet/incentive/__init__.py": "1e24c611871621e47991ab3acd919a16aac2666a89a37891a195f15741d3d161",
+    "sidecoo_subnet/incentive/__main__.py": "98146c0114030c174ea873e4332e12dde7bb6e1b408f6ade75b23da026b927f0",
+    "sidecoo_subnet/incentive/ledger.py": "62407e92c6e8773a6731d764ffcf64fda5532f01adc1ef5e4e5c85c729cadcf5",
+    "sidecoo_subnet/incentive/protocol.py": "9f89a3d5706cc4d17e0a3cf415646121f38e8932427de71c72ef1262114ca659",
+    "sidecoo_subnet/incentive/scoring.py": "3da75b64a69d583b54a9ebe083aad84b194bd35b7674cbb1a9df32ac38bc8621",
+    "benchmarks/anti_gaming_sim.py": "d8f64bd6a23c96818c41e5845878284a59d47345fff3515c1cc7e796654f4d0f",
+    "tests/test_incentive_settlement.py": "d2b052b9fbfc6aeda7494d97e30790605d03e234959ab45c763928240a9372a6",
+    "evidence/incentive/design.json": "0b0b52a06bf639311cc43b233f7278f6ddaa7fbe0864e43aadf324fb780a6896",
+    "evidence/incentive/precommit.json": "4f32149890b704eed1af9f7502c0b3f1458ad0b85cd9d4100ed07a7e5835b092",
+    "evidence/incentive/seed-openings.json": "56a86717911c4cfd8fb7ea751a788da01cb1aa06216455b043b268b2067aa9dc",
+    "evidence/incentive/summary.json": "2175e8b0355be28e38e577513204bf6b64422c919e9fd72e73338bb84e498046",
+    "evidence/incentive/rounds.jsonl.gz": "05ade8347cf4c2a9308de42edf19fe73e820a61f85fe32f9318705ef152397ea",
+    "evidence/incentive/split.jsonl.gz": "376b7a9da2c6749da29b4b190645b481c754581bf353da76c9f0da072028288b",
+    "evidence/incentive/control-transcripts.json": "804c054884177173be4fcc517140f0cc59d27b2adfefcdb73bc467420ecb2fca"
+  },
+  "completedAt": "2026-12-09T16:37:56.986657+00:00",
+  "exitCode": 0
+}

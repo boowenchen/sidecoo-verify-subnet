@@ -1,0 +1,14 @@
+{
+  "observedUtc": "2026-12-09T16:36:09.373736+00:00",
+  "network": "test",
+  "evidenceClass": "local-operator-inventory",
+  "windowsDefaultColdPublicFiles": 0,
+  "wslDefaultColdPublicFiles": 0,
+  "configuredIdentityVariablesPresent": [],
+  "designatedProjectWalletPublicFile": false,
+  "catalogBittensorMatches": 0,
+  "providedDeploymentReceipt": false,
+  "fundedTeamAddress": null,
+  "faucetRequestMade": false,
+  "scope": "The two default wallet directories, dedicated project public companion, named environment indicators, catalog and supplied team receipts. No unrelated private paths inspected."
+}

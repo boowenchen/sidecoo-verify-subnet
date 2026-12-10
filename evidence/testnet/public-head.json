@@ -1,0 +1,20 @@
+{
+  "blockHash": "0xf9359159640573cdbec49ac49357acbd8fc5cc5d7fe11233a797516d497a0749",
+  "blockNumber": 8624302,
+  "evidenceClass": "public-testnet-read-only",
+  "fetchedUtc": "2026-12-09T16:35:23.908700+00:00",
+  "genesis": "0x8f9cf856bf558a14440e75569c9e58594757048d7b3a84b5d25f6bd978263105",
+  "network": "test",
+  "ourFinalizedWeightRowsObserved": 0,
+  "ourNetuid": null,
+  "ownershipStatus": "No team deployment receipt supplied to observer",
+  "parameters": {
+    "LegacyWeightsMinStakeRaw": 10000000000,
+    "NetworkRateLimit": 720,
+    "SubnetLimit": 1024,
+    "TotalNetworks": 697
+  },
+  "runtimeSpec": 499,
+  "source": "https://test.finney.opentensor.ai",
+  "subnetCreateCostRao": 1000000000
+}

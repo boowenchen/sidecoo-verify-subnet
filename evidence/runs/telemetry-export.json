@@ -1,0 +1,11 @@
+{
+  "name": "telemetry-export",
+  "argv": [
+    "./.venv/bin/python",
+    "scripts/build_dashboard.py"
+  ],
+  "startedUtc": "2026-12-09T17:16:18.378492+00:00",
+  "elapsedSeconds": 7.389,
+  "exitCode": 0,
+  "log": "telemetry-export.log"
+}

@@ -1,0 +1,11 @@
+{
+  "purpose":"Two purposively selected historical product examples, outside both the 50-transfer sample and the 200-case evaluation. Query each tracked factory for its wrapped native asset/stablecoin pair, inspect recent finalized V2 Swap logs with positive token0 output, then independently verify the entire block.",
+  "capability":"A single ERC20 transfer cannot establish block-level net flow. Require both operators' complete block receipts and parent and current token0 balances. Check the reserve delta with the final Sync. Check that token0(), token1(), factory() and factory.getPair(token0,token1) agree.",
+  "cases":[
+    {"chainId":8453,"height":"0x410d703","txHash":"0xfe43848138df4381aae604003c9634ae43997bb0f6d17582cf9deb6a05ce5a14","pool":"0x88a43bbdf9d098eec7bceda4e2494615dfd9bb9c","factory":"0x8909dc15e40173ff4699343b6eb8132c65e18ec6","token0":"0x4200000000000000000000000000000000000006","token1":"0x833589fcd6edb6e08f4c7c32d4f71b54bda02913","symbol":"WETH","otherSymbol":"USDC"},
+    {"chainId":56,"height":"0x83f61be","txHash":"0xb38086882ea1637bbc29cf1c90266a94f40bfa2f985f4bd7c762562ea0701ff7","pool":"0x16b9a82891338f9ba80e2d6970fdda79d1eb0dae","factory":"0xca143ce32fe78f1f7019d7d551a6402fc5350c73","token0":"0x55d398326f99059ff775485246999027b3197955","token1":"0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c","symbol":"BSC-USD","otherSymbol":"WBNB"},
+    {"chainId":56,"height":"0x83f61b3","rawFile":"pool-56-out.json.gz","txHash":"0xa2b6f31ced88ecc31f9877d3a5b917cb4f204401d410733b46aaff85a1354be7","pool":"0x16b9a82891338f9ba80e2d6970fdda79d1eb0dae","factory":"0xca143ce32fe78f1f7019d7d551a6402fc5350c73","token0":"0x55d398326f99059ff775485246999027b3197955","token1":"0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c","symbol":"BSC-USD","otherSymbol":"WBNB"}
+  ],
+  "threshold":"one token0 base unit; this establishes direction without classifying risk or pricing tokens",
+  "additionalBscExample":"The first BSC sample's output swap coexists with block-wide token0 inflow. Retain that counterexample, then inspect earlier output swaps in descending block order and select the first whose historical token0 reserves actually fell."
+}

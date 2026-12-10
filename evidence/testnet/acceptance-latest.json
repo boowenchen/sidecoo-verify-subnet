@@ -1,0 +1,50 @@
+{
+  "environment": "WSL2 Ubuntu / Python 3.12",
+  "finishedUtc": "2026-12-09T16:54:34.203752+00:00",
+  "steps": [
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "pytest",
+        "tests/test_chain_testnet.py",
+        "-q",
+        "--basetemp=.work/testnet/final-tests",
+        "--junitxml=evidence/testnet/pytest-chain-full.xml"
+      ],
+      "elapsedSeconds": 112.192,
+      "exit": 0,
+      "raw": "final-tests.txt"
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/deploy_testnet.sh",
+        "encryption-check"
+      ],
+      "elapsedSeconds": 100.074,
+      "exit": 0,
+      "raw": "final-encryption.txt"
+    },
+    {
+      "command": [
+        "bash",
+        "-n",
+        "scripts/deploy_testnet.sh"
+      ],
+      "elapsedSeconds": 0.195,
+      "exit": 0,
+      "raw": "final-script.txt"
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/deploy_testnet.sh",
+        "plan"
+      ],
+      "elapsedSeconds": 3.377,
+      "exit": 0,
+      "raw": "final-plan.txt"
+    }
+  ]
+}

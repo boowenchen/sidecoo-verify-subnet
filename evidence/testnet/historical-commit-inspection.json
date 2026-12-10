@@ -1,0 +1,39 @@
+{
+  "commits": [
+    {
+      "ciphertext": "0xa23ec43ae35d95685965a02d2c0f853e3743e497013d8f66e9f97e13c7382203abf0e67c3fe3670f208025b43373713f0e5570eacdb343d228ebe47be04db24e258da33dc3075485f99fcce549224e8ab319f6fb28fce4d625a6d3e2a1c52f122000000000000000f4e819ce0cdad1baf3b1a2bf9781d62f79e054b62100ad684b0f20bbde79c50d200000000000000067b33afad24e0622c17c6998a6867463b6b1315e3fa04c7ebeda910d02ff2de16300000000000000470000000000000091929d627f170263ba9d588c883929cafeac51a1d111a5380a948717064b30995ee6dd42885824056e62e7603cd0eb5158814c05e7d5c8e08818a2e0872eb89aab7f33a42aec6e0c00000000000000e38ec56ab5ad8079aa8bfe4408000000000000004145535f47434d5f",
+      "hotkey": "5ECa2JRiN7DztkwxjTpzEVcmy9qBAZdK6fUG3UX1Tt6HH84D",
+      "revealRound": 34613693
+    }
+  ],
+  "events": [
+    {
+      "attributes": [
+        "5ECa2JRiN7DztkwxjTpzEVcmy9qBAZdK6fUG3UX1Tt6HH84D",
+        673,
+        "0xc1d9ec502cf92bc9c91927e9defecb6a711a763a933278cb3866da5a0dd7931b",
+        34613693
+      ],
+      "event": {
+        "attributes": [
+          "5ECa2JRiN7DztkwxjTpzEVcmy9qBAZdK6fUG3UX1Tt6HH84D",
+          673,
+          "0xc1d9ec502cf92bc9c91927e9defecb6a711a763a933278cb3866da5a0dd7931b",
+          34613693
+        ],
+        "event_id": "TimelockedWeightsCommitted",
+        "event_index": "076c",
+        "module_id": "SubtensorModule"
+      },
+      "event_id": "TimelockedWeightsCommitted",
+      "event_index": 7,
+      "extrinsic_idx": 5,
+      "module_id": "SubtensorModule",
+      "phase": "ApplyExtrinsic",
+      "topics": []
+    }
+  ],
+  "evidenceClass": "public-competitor-reference",
+  "height": 8608503,
+  "netuid": 673
+}

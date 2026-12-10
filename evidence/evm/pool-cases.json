@@ -1,0 +1,53 @@
+[
+  {
+    "kind": "pool-evm",
+    "chainId": 8453,
+    "caseId": "pool-8453-68212483",
+    "blockHash": "0xdff7135bf052b2b4bb72f58930fa514e02be72d97c73054f7001f526103d773f",
+    "parentHash": "0x427a219183e228c1567bd0abbe30158e86865a1f2fa1f317cf3f93aedef9dfea",
+    "blockNumber": 68212483,
+    "txHash": "0xfe43848138df4381aae604003c9634ae43997bb0f6d17582cf9deb6a05ce5a14",
+    "pool": "0x88a43bbdf9d098eec7bceda4e2494615dfd9bb9c",
+    "asset": "0x4200000000000000000000000000000000000006",
+    "otherAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "assetSymbol": "WETH",
+    "otherSymbol": "USDC",
+    "token0Decimals": 18,
+    "factory": "0x8909dc15e40173ff4699343b6eb8132c65e18ec6",
+    "threshold": "1"
+  },
+  {
+    "kind": "pool-evm",
+    "chainId": 56,
+    "caseId": "pool-56-138371518",
+    "blockHash": "0x8585454b464e6e39fe67006110fd3bebac22a11ccf7ce2edf2b96dd5fe28a631",
+    "parentHash": "0x2e794013a177d5370b667a5948f616e8b3eb3dd0fa04a9bd2ae6a9e56c3a4b38",
+    "blockNumber": 138371518,
+    "txHash": "0xb38086882ea1637bbc29cf1c90266a94f40bfa2f985f4bd7c762562ea0701ff7",
+    "pool": "0x16b9a82891338f9ba80e2d6970fdda79d1eb0dae",
+    "asset": "0x55d398326f99059ff775485246999027b3197955",
+    "otherAsset": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "assetSymbol": "BSC-USD",
+    "otherSymbol": "WBNB",
+    "token0Decimals": 18,
+    "factory": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+    "threshold": "1"
+  },
+  {
+    "kind": "pool-evm",
+    "chainId": 56,
+    "caseId": "pool-56-138371507",
+    "blockHash": "0x2a08fa46f453a93efa5592a879a28165272c8583abf84df22c15582a253e0afb",
+    "parentHash": "0x9c7c6ffa6e75cc0d9cc23e2e04505829ebc9ef3cf7685db4dd5fac009d501516",
+    "blockNumber": 138371507,
+    "txHash": "0xa2b6f31ced88ecc31f9877d3a5b917cb4f204401d410733b46aaff85a1354be7",
+    "pool": "0x16b9a82891338f9ba80e2d6970fdda79d1eb0dae",
+    "asset": "0x55d398326f99059ff775485246999027b3197955",
+    "otherAsset": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "assetSymbol": "BSC-USD",
+    "otherSymbol": "WBNB",
+    "token0Decimals": 18,
+    "factory": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+    "threshold": "1"
+  }
+]

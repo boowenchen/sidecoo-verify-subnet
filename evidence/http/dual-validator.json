@@ -1,0 +1,364 @@
+{
+  "mode": "local-rehearsal",
+  "operatingParties": 1,
+  "epochs": 3,
+  "maxU16Difference": 0,
+  "bothLockedNs": 1796836656951919994,
+  "netuid": null,
+  "commitments": [
+    {
+      "validator": "5HpQ62GYaMv2GvGDsLQYF3eszRuGYUFcrZj3Adq6MXv1VKhE",
+      "locks": [
+        {
+          "kind": "weights",
+          "validator": "5HpQ62GYaMv2GvGDsLQYF3eszRuGYUFcrZj3Adq6MXv1VKhE",
+          "epochId": "local-comparison-1",
+          "commitment": "bf4a5405d580b12452b0854950c643ee09c2dd66261d6284c9a950b663531c43",
+          "signature": "f2c7e158745ecfc8ce2f9f8e0dccc2bd6939ee293b63034c3738127777459c7943b2c773bad9a0181473d6cd9defe06217bfc835471d87a7de3aeedbe6b6ea83"
+        },
+        {
+          "kind": "weights",
+          "validator": "5HpQ62GYaMv2GvGDsLQYF3eszRuGYUFcrZj3Adq6MXv1VKhE",
+          "epochId": "local-comparison-2",
+          "commitment": "b0006007a4e709caf936f92dcb5f044742269b4fd9fb972457e11a8c819a1543",
+          "signature": "2aa559a4240c302b3731d913844448cfde03666318b69dcfb53441de6be87b7c2fe294176fee07c0c7fdcabdd39a347a375a417b0fddc273b8032ba15b552783"
+        },
+        {
+          "kind": "weights",
+          "validator": "5HpQ62GYaMv2GvGDsLQYF3eszRuGYUFcrZj3Adq6MXv1VKhE",
+          "epochId": "local-comparison-3",
+          "commitment": "bf185f58f794ed2fe672fdfd69b6039ef4b98bc00418bdda784ad0ce3154cf5c",
+          "signature": "ca620f441be549f1e84a093fe5777d251de920b23d72245e473a26b63d66eb19d5db7b77f95df3bb666b87135d0997ea5825d708962567fd215b831eedeef08c"
+        }
+      ]
+    },
+    {
+      "validator": "5ETm7p3eEJMRwtNHs66H5pZSthKAL6woPMum3CacxgoDsqRh",
+      "locks": [
+        {
+          "kind": "weights",
+          "validator": "5ETm7p3eEJMRwtNHs66H5pZSthKAL6woPMum3CacxgoDsqRh",
+          "epochId": "local-comparison-1",
+          "commitment": "40e6a7e2b7f59d3beaeaeb13a830d7aadd50b4afe140846d99c2b37e4ac777a3",
+          "signature": "da16f6c6585e831a156c942aee1642452fe7efc0ad46a84643890b83588f9a34fdffff9397aaf6feb34837957b6d0f122c0bc456b271a4c664a009e3c5bc5681"
+        },
+        {
+          "kind": "weights",
+          "validator": "5ETm7p3eEJMRwtNHs66H5pZSthKAL6woPMum3CacxgoDsqRh",
+          "epochId": "local-comparison-2",
+          "commitment": "85e8e64b8153b6b346b7f6240324bb24fb5821bcce4db3791712cab288c7e134",
+          "signature": "36943e42e2e80fff2a937fb40728286c2830602b33696496f20d4da2567ef204933ae730f77218b6dab7b1babfd1194226312e4e108cea9a4a79386c99022d82"
+        },
+        {
+          "kind": "weights",
+          "validator": "5ETm7p3eEJMRwtNHs66H5pZSthKAL6woPMum3CacxgoDsqRh",
+          "epochId": "local-comparison-3",
+          "commitment": "b0d876d48d82c8abc87b36e2a0ff801001e81b9abbeb4d708cb0b79128de1ff7",
+          "signature": "da7046a77a6e56afb4639e68afd259ae13cd998b517c0f31b7265ad18684916c0f74d8516e82f865ac325a9d2c0e3d1a0430b5174f3ceff2be688dca92e5a48a"
+        }
+      ]
+    }
+  ],
+  "openings": [
+    [
+      {
+        "epoch": 1,
+        "rounds": [
+          "round-001",
+          "round-002",
+          "round-003",
+          "round-004",
+          "round-005",
+          "round-006",
+          "round-007",
+          "round-008",
+          "round-009",
+          "round-010",
+          "round-011",
+          "round-012",
+          "round-013",
+          "round-014",
+          "round-015",
+          "round-016",
+          "round-017",
+          "round-018",
+          "round-019",
+          "round-020",
+          "round-021",
+          "round-022",
+          "round-023",
+          "round-024",
+          "round-025",
+          "round-026",
+          "round-027",
+          "round-028",
+          "round-029",
+          "round-030",
+          "round-031",
+          "round-032",
+          "round-033"
+        ],
+        "credits": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": "160325/6",
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": "22325/6",
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": "7000/3"
+        },
+        "row": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": 65535,
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": 9126,
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": 5723
+        },
+        "salt": "a536333ac6062f89ad0871d7154d112b56a5370e9cd23e04414b2aab327df2d3"
+      },
+      {
+        "epoch": 2,
+        "rounds": [
+          "round-034",
+          "round-035",
+          "round-036",
+          "round-037",
+          "round-038",
+          "round-039",
+          "round-040",
+          "round-041",
+          "round-042",
+          "round-043",
+          "round-044",
+          "round-045",
+          "round-046",
+          "round-047",
+          "round-048",
+          "round-049",
+          "round-050",
+          "round-051",
+          "round-052",
+          "round-053",
+          "round-054",
+          "round-055",
+          "round-056",
+          "round-057",
+          "round-058",
+          "round-059",
+          "round-060",
+          "round-061",
+          "round-062",
+          "round-063",
+          "round-064",
+          "round-065",
+          "round-066"
+        ],
+        "credits": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": "80000/3",
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": "12325/6",
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": "5000/3"
+        },
+        "row": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": 65535,
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": 5048,
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": 4096
+        },
+        "salt": "c5f379b0129b1a2e77c693db3d8315b7f5757cfa96b65fb75419bfac537c0b71"
+      },
+      {
+        "epoch": 3,
+        "rounds": [
+          "round-067",
+          "round-068",
+          "round-069",
+          "round-070",
+          "round-071",
+          "round-072",
+          "round-073",
+          "round-074",
+          "round-075",
+          "round-076",
+          "round-077",
+          "round-078",
+          "round-079",
+          "round-080",
+          "round-081",
+          "round-082",
+          "round-083",
+          "round-084",
+          "round-085",
+          "round-086",
+          "round-087",
+          "round-088",
+          "round-089",
+          "round-090",
+          "round-091",
+          "round-092",
+          "round-093",
+          "round-094",
+          "round-095",
+          "round-096",
+          "round-097",
+          "round-098",
+          "round-099",
+          "round-100"
+        ],
+        "credits": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": "2775/2",
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": "14133401/3300",
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": "276911/150"
+        },
+        "row": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": 21231,
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": 65535,
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": 28248
+        },
+        "salt": "192faed74724c7668192566ce06f8b9ae355e4a48f8ffab7077e206e52eb5129"
+      }
+    ],
+    [
+      {
+        "epoch": 1,
+        "rounds": [
+          "round-001",
+          "round-002",
+          "round-003",
+          "round-004",
+          "round-005",
+          "round-006",
+          "round-007",
+          "round-008",
+          "round-009",
+          "round-010",
+          "round-011",
+          "round-012",
+          "round-013",
+          "round-014",
+          "round-015",
+          "round-016",
+          "round-017",
+          "round-018",
+          "round-019",
+          "round-020",
+          "round-021",
+          "round-022",
+          "round-023",
+          "round-024",
+          "round-025",
+          "round-026",
+          "round-027",
+          "round-028",
+          "round-029",
+          "round-030",
+          "round-031",
+          "round-032",
+          "round-033"
+        ],
+        "credits": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": "160325/6",
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": "22325/6",
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": "7000/3"
+        },
+        "row": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": 65535,
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": 9126,
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": 5723
+        },
+        "salt": "6bd4f7f92d47648d13315757c7f1e92c503d3138ef6277d9602e179f54803fbb"
+      },
+      {
+        "epoch": 2,
+        "rounds": [
+          "round-034",
+          "round-035",
+          "round-036",
+          "round-037",
+          "round-038",
+          "round-039",
+          "round-040",
+          "round-041",
+          "round-042",
+          "round-043",
+          "round-044",
+          "round-045",
+          "round-046",
+          "round-047",
+          "round-048",
+          "round-049",
+          "round-050",
+          "round-051",
+          "round-052",
+          "round-053",
+          "round-054",
+          "round-055",
+          "round-056",
+          "round-057",
+          "round-058",
+          "round-059",
+          "round-060",
+          "round-061",
+          "round-062",
+          "round-063",
+          "round-064",
+          "round-065",
+          "round-066"
+        ],
+        "credits": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": "80000/3",
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": "12325/6",
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": "5000/3"
+        },
+        "row": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": 65535,
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": 5048,
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": 4096
+        },
+        "salt": "9313533a96c1f51b5897b6664628e1a7b8dc8f5aec33b6c9a40505021ccb4afe"
+      },
+      {
+        "epoch": 3,
+        "rounds": [
+          "round-067",
+          "round-068",
+          "round-069",
+          "round-070",
+          "round-071",
+          "round-072",
+          "round-073",
+          "round-074",
+          "round-075",
+          "round-076",
+          "round-077",
+          "round-078",
+          "round-079",
+          "round-080",
+          "round-081",
+          "round-082",
+          "round-083",
+          "round-084",
+          "round-085",
+          "round-086",
+          "round-087",
+          "round-088",
+          "round-089",
+          "round-090",
+          "round-091",
+          "round-092",
+          "round-093",
+          "round-094",
+          "round-095",
+          "round-096",
+          "round-097",
+          "round-098",
+          "round-099",
+          "round-100"
+        ],
+        "credits": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": "2775/2",
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": "14133401/3300",
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": "276911/150"
+        },
+        "row": {
+          "5D9iJSueNMfySJouoxEkuQpiR54qiMbn7FyqnzUeaAWCFdhB": 21231,
+          "5DAr3NBgF6wN6Hh5s7TCyekEkJep5bZDjwe2mUbjZjDhkvLL": 65535,
+          "5Do9qRrY8zjazVZtjKMuDrtDXk3XTdxtanCgLdU36dCtrTPi": 28248
+        },
+        "salt": "8ee223956f087e20396398c34537af3d007d80c9ce0c10247c8a5d31b74eca84"
+      }
+    ]
+  ]
+}

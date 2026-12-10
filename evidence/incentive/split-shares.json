@@ -1,0 +1,1442 @@
+[
+  {
+    "seed": 0,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 0,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 0,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 0,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 0,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 0,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 0,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 0,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 0,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 1,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 1,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 1,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 1,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 1,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 1,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 1,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 1,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 1,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 2,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 2,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 2,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 2,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 2,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 2,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 2,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 2,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 2,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 3,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 3,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 3,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 3,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 3,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 3,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 3,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 3,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 3,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 4,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 4,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 4,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 4,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 4,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 4,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 4,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 4,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 4,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 5,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 5,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 5,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 5,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 5,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 5,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 5,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 5,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 5,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 6,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 6,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 6,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 6,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 6,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 6,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 6,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 6,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 6,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 7,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 7,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 7,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 7,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 7,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 7,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 7,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 7,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 7,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 8,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 8,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 8,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 8,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 8,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 8,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 8,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 8,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 8,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 9,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 9,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 9,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 9,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 9,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 9,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 9,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 9,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 9,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 10,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 10,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 10,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 10,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 10,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 10,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 10,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 10,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 10,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 11,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 11,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 11,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 11,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 11,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 11,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 11,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 11,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 11,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 12,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 12,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 12,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 12,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 12,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 12,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 12,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 12,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 12,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 13,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 13,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 13,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 13,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 13,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 13,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 13,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 13,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 13,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 14,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 14,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 14,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 14,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 14,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 14,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 14,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 14,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 14,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 15,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 15,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 15,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 15,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 15,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 15,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 15,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 15,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 15,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 16,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 16,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 16,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 16,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 16,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 16,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 16,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 16,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 16,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 17,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 17,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 17,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 17,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 17,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 17,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 17,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 17,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 17,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 18,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 18,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 18,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 18,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 18,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 18,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 18,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 18,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 18,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 19,
+    "delayMs": 4000,
+    "hotkeys": 1,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 19,
+    "delayMs": 4000,
+    "hotkeys": 5,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 19,
+    "delayMs": 4000,
+    "hotkeys": 20,
+    "cohortCredit": "400",
+    "originatorCredit": "600",
+    "allocationPercent": 40.0
+  },
+  {
+    "seed": 19,
+    "delayMs": 9000,
+    "hotkeys": 1,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 19,
+    "delayMs": 9000,
+    "hotkeys": 5,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 19,
+    "delayMs": 9000,
+    "hotkeys": 20,
+    "cohortCredit": "384",
+    "originatorCredit": "600",
+    "allocationPercent": 39.02439024390244
+  },
+  {
+    "seed": 19,
+    "delayMs": 14000,
+    "hotkeys": 1,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 19,
+    "delayMs": 14000,
+    "hotkeys": 5,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  },
+  {
+    "seed": 19,
+    "delayMs": 14000,
+    "hotkeys": 20,
+    "cohortCredit": "364",
+    "originatorCredit": "600",
+    "allocationPercent": 37.75933609958506
+  }
+]

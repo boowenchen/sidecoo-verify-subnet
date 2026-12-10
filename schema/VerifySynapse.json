@@ -1,0 +1,342 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VerifySynapse v1",
+  "description": "Signed HTTP JSON body. The request target is bound in the btauth/1 signature. Commitments and openings also carry detached sr25519 signatures.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "sidecoo.verify/1"
+    },
+    "data": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/run"
+        },
+        {
+          "$ref": "#/$defs/seed"
+        },
+        {
+          "$ref": "#/$defs/challenge"
+        },
+        {
+          "$ref": "#/$defs/commit"
+        },
+        {
+          "$ref": "#/$defs/release"
+        },
+        {
+          "$ref": "#/$defs/reveal"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema",
+    "data"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "seed": {
+      "type": "object",
+      "properties": {
+        "roundId": {"type": "string", "minLength": 1, "maxLength": 160},
+        "seedCommitment": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      },
+      "required": ["roundId", "seedCommitment"],
+      "additionalProperties": false
+    },
+    "fact": {
+      "type": "object",
+      "properties": {
+        "chainId": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "blockHash": {
+          "type": "string",
+          "pattern": "^0x[0-9a-fA-F]{64}$"
+        },
+        "txHash": {
+          "type": "string",
+          "pattern": "^0x[0-9a-fA-F]{64}$"
+        },
+        "logIndex": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "factType": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "chainId",
+        "blockHash",
+        "txHash",
+        "logIndex",
+        "factType"
+      ],
+      "additionalProperties": true
+    },
+    "answer": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "VERIFIED",
+            "UNKNOWN"
+          ]
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fact"
+          }
+        },
+        "scopeDigest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "scopeProof": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "facts"
+      ],
+      "additionalProperties": false
+    },
+    "descriptor": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "sidecoo/settlement/1"
+        },
+        "validator": {
+          "type": "string",
+          "minLength": 30,
+          "maxLength": 64
+        },
+        "chainId": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "roundId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "blockHash": {
+          "type": "string",
+          "pattern": "^0x[0-9a-fA-F]{64}$"
+        },
+        "admission": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "openedMs": {
+          "type": "integer"
+        },
+        "commitEndMs": {
+          "type": "integer"
+        },
+        "revealEndMs": {
+          "type": "integer"
+        },
+        "budget": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "selectionCommitment": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "liveCaseId": {"type": "string", "minLength": 1, "maxLength": 160},
+        "seedCommitment": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "signature": {
+          "type": "string",
+          "pattern": "^(0x)?[a-fA-F0-9]{128}$"
+        }
+      },
+      "required": [
+        "version",
+        "validator",
+        "chainId",
+        "roundId",
+        "blockHash",
+        "admission",
+        "openedMs",
+        "commitEndMs",
+        "revealEndMs",
+        "budget",
+        "selectionCommitment",
+        "signature"
+      ],
+      "additionalProperties": false
+    },
+    "run": {
+      "type": "object",
+      "properties": {
+        "caseId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "roundId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        }
+      },
+      "required": [
+        "caseId"
+      ],
+      "additionalProperties": false
+    },
+    "challenge": {
+      "type": "object",
+      "properties": {
+        "caseId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "descriptor": {
+          "$ref": "#/$defs/descriptor"
+        }
+      },
+      "required": [
+        "caseId",
+        "descriptor"
+      ],
+      "additionalProperties": false
+    },
+    "commit": {
+      "type": "object",
+      "properties": {
+        "message": {
+          "type": "object",
+          "properties": {
+            "chainId": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "roundId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "hotkey": {
+              "type": "string",
+              "minLength": 30,
+              "maxLength": 64
+            },
+            "descriptorHash": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "signature": {
+              "type": "string",
+              "pattern": "^(0x)?[a-fA-F0-9]{128}$"
+            },
+            "kind": {
+              "const": "commit"
+            },
+            "commitment": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          },
+          "required": [
+            "chainId",
+            "roundId",
+            "hotkey",
+            "descriptorHash",
+            "signature",
+            "kind",
+            "commitment"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "message"
+      ],
+      "additionalProperties": false
+    },
+    "release": {
+      "type": "object",
+      "properties": {
+        "roundId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        }
+      },
+      "required": [
+        "roundId"
+      ],
+      "additionalProperties": false
+    },
+    "reveal": {
+      "type": "object",
+      "properties": {
+        "message": {
+          "type": "object",
+          "properties": {
+            "chainId": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "roundId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "hotkey": {
+              "type": "string",
+              "minLength": 30,
+              "maxLength": 64
+            },
+            "descriptorHash": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "signature": {
+              "type": "string",
+              "pattern": "^(0x)?[a-fA-F0-9]{128}$"
+            },
+            "kind": {
+              "const": "reveal"
+            },
+            "salt": {
+              "type": "string",
+              "pattern": "^[a-fA-F0-9]{32,128}$"
+            },
+            "answer": {
+              "$ref": "#/$defs/answer"
+            }
+          },
+          "required": [
+            "chainId",
+            "roundId",
+            "hotkey",
+            "descriptorHash",
+            "signature",
+            "kind",
+            "salt",
+            "answer"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "message"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

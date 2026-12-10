@@ -1,0 +1,12 @@
+{
+  "name": "signed-http",
+  "argv": [
+    "./.venv/bin/python",
+    "-um",
+    "benchmarks.http_rehearsal"
+  ],
+  "startedUtc": "2026-12-09T16:58:17.206952+00:00",
+  "elapsedSeconds": 575.196,
+  "exitCode": 1,
+  "log": "signed-http.log"
+}

@@ -1,0 +1,105 @@
+{
+  "status": "CLEAR",
+  "scopeDigest": "a6f34c2342f97b7112a76a43a9121f4f9b2e78186ccc54d19b55b38689278d80",
+  "facts": [],
+  "rpcCalls": 6,
+  "scopeProof": {
+    "coverage": "complete focus pool and announced swap transaction",
+    "caseId": "0x646dd4e397e1adbfa3242867",
+    "chainId": 56,
+    "blockHash": "0xc6eb8bf736d3890936846ce83d3c7e67cf16419560ceafbf29c3cc74569e886e",
+    "watch": {
+      "asset": "0x05359b3ad62fee742b0b0dcea11273f23a07ef65",
+      "pool": "0xc4df146aaf3d13f8210be77d675179a1ee93ed44",
+      "threshold": "3500785",
+      "txHash": "0xa3315720b5a92b8a867c6b94516ddd7fad84f5bebde8fa77c8f513faef5b6b16"
+    },
+    "source": "evidence/blind/cases.json.gz (lookup by caseId)",
+    "inputDigest": "a6f34c2342f97b7112a76a43a9121f4f9b2e78186ccc54d19b55b38689278d80",
+    "queries": [
+      {
+        "provider": "A",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0xc4df146aaf3d13f8210be77d675179a1ee93ed44",
+            "data": "0x0902f1ac"
+          },
+          {
+            "blockHash": "0xe945a823d0d7b0c6888b04d4abcfa3bbc7603f23179f55059fb0d6dd976799ca",
+            "requireCanonical": true
+          }
+        ],
+        "status": "OK"
+      },
+      {
+        "provider": "A",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0xc4df146aaf3d13f8210be77d675179a1ee93ed44",
+            "data": "0x0902f1ac"
+          },
+          {
+            "blockHash": "0xc6eb8bf736d3890936846ce83d3c7e67cf16419560ceafbf29c3cc74569e886e",
+            "requireCanonical": true
+          }
+        ],
+        "status": "OK"
+      },
+      {
+        "provider": "A",
+        "method": "eth_getLogs",
+        "params": [
+          {
+            "blockHash": "0xc6eb8bf736d3890936846ce83d3c7e67cf16419560ceafbf29c3cc74569e886e",
+            "address": "0xc4df146aaf3d13f8210be77d675179a1ee93ed44",
+            "topics": [
+              "0x1c411e9a96e071241c2f21f7726b17ae89e3cab4c78be50e062b03a9fffbbad1"
+            ]
+          }
+        ],
+        "status": "OK"
+      },
+      {
+        "provider": "B",
+        "method": "eth_getLogs",
+        "params": [
+          {
+            "blockHash": "0xc6eb8bf736d3890936846ce83d3c7e67cf16419560ceafbf29c3cc74569e886e",
+            "address": "0x05359b3ad62fee742b0b0dcea11273f23a07ef65",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000c4df146aaf3d13f8210be77d675179a1ee93ed44"
+            ]
+          }
+        ],
+        "status": "OK"
+      },
+      {
+        "provider": "B",
+        "method": "eth_getLogs",
+        "params": [
+          {
+            "blockHash": "0xc6eb8bf736d3890936846ce83d3c7e67cf16419560ceafbf29c3cc74569e886e",
+            "address": "0x05359b3ad62fee742b0b0dcea11273f23a07ef65",
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              null,
+              "0x000000000000000000000000c4df146aaf3d13f8210be77d675179a1ee93ed44"
+            ]
+          }
+        ],
+        "status": "OK"
+      },
+      {
+        "provider": "B",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0xa3315720b5a92b8a867c6b94516ddd7fad84f5bebde8fa77c8f513faef5b6b16"
+        ],
+        "status": "OK"
+      }
+    ]
+  }
+}

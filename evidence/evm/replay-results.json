@@ -1,0 +1,1049 @@
+{
+  "evidenceClass": "public EVM mainnet reads",
+  "caseCount": 50,
+  "verified": 50,
+  "comparedPasses": 2,
+  "identical": true,
+  "passDigests": [
+    "959fd1a74ff4d4c67d113f6d6fe43879f064afa2d97a1e6e28c260412ba234f3",
+    "959fd1a74ff4d4c67d113f6d6fe43879f064afa2d97a1e6e28c260412ba234f3"
+  ],
+  "chains": {
+    "8453": {
+      "providers": [
+        "Base",
+        "PublicNode"
+      ],
+      "anchorNumber": 68211037,
+      "anchorHash": "0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5",
+      "capturedUtc": "2026-12-09T16:24:06.363+00:00",
+      "uniqueBlocks": 16,
+      "cases": 25,
+      "readAttempts": {
+        "ok": 87
+      }
+    },
+    "56": {
+      "providers": [
+        "BNB Chain",
+        "PublicNode"
+      ],
+      "anchorNumber": 138369989,
+      "anchorHash": "0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9",
+      "capturedUtc": "2026-12-09T16:24:07.266+00:00",
+      "uniqueBlocks": 16,
+      "cases": 25,
+      "readAttempts": {
+        "ok": 87
+      }
+    }
+  },
+  "faults": [
+    {
+      "caseId": "8453-001",
+      "injected": "429",
+      "status": "UNKNOWN",
+      "reason": "source unavailable",
+      "facts": [],
+      "digest": null,
+      "penalize": false
+    },
+    {
+      "caseId": "8453-001",
+      "injected": "fork",
+      "status": "UNKNOWN",
+      "reason": "header ancestry mismatch",
+      "facts": [],
+      "digest": null,
+      "penalize": false
+    },
+    {
+      "caseId": "8453-001",
+      "injected": "missing-log",
+      "status": "UNKNOWN",
+      "reason": "selected log missing",
+      "facts": [],
+      "digest": null,
+      "penalize": false
+    },
+    {
+      "caseId": "56-001",
+      "injected": "429",
+      "status": "UNKNOWN",
+      "reason": "source unavailable",
+      "facts": [],
+      "digest": null,
+      "penalize": false
+    },
+    {
+      "caseId": "56-001",
+      "injected": "fork",
+      "status": "UNKNOWN",
+      "reason": "header ancestry mismatch",
+      "facts": [],
+      "digest": null,
+      "penalize": false
+    },
+    {
+      "caseId": "56-001",
+      "injected": "missing-log",
+      "status": "UNKNOWN",
+      "reason": "selected log missing",
+      "facts": [],
+      "digest": null,
+      "penalize": false
+    }
+  ],
+  "rows": {
+    "8453-001": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5",
+          "txHash": "0x73c13dcb94c6ed56145c7bdbbe95738ba3b495a1dc7a1beeef2e56e6f96d1661",
+          "logIndex": 12,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0xa0208cb600eee0faac8b20a05942664fa6e05fd6",
+          "to": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+          "amountRaw": "18500"
+        }
+      ],
+      "digest": "3e508ae6ebd2404a662b32847e43e0b40b7d35575cf8cc72f801ee0bdc36a44b",
+      "penalize": false
+    },
+    "8453-002": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x349302864ddebe7e4410fb0ea07967fee16486859c56fb8add28a1d9d40237a3",
+          "txHash": "0xbde76cd3fcc986c084c8b033b19af82be65b8fd81c48b83547c24929df19ad0d",
+          "logIndex": 6,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x924457d991a8cdc350ac07eb753bfcac0bb2b5ce",
+          "to": "0x27d28266b477f6df84b533251f45dc3f10df186b",
+          "amountRaw": "10000"
+        }
+      ],
+      "digest": "5c6908e8a135e69469ce2a4b7906c3f2a7df391aa4349662462fed0d0884185b",
+      "penalize": false
+    },
+    "8453-003": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x5564ef60ba16c9fc0e88600588516daa5e401c74f439ff39157f243d51dbb862",
+          "txHash": "0x06cf367baffa7e1d2106d6ed23ea495d7cc6d0b62a9ad777e48e12960813dd46",
+          "logIndex": 1,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0xc6758062163f7ed85369d7f51328be18d70329e7",
+          "to": "0xa0473ced0cd1bfb857e3e04b5fa4b6af18c5e44d",
+          "amountRaw": "5250000000"
+        }
+      ],
+      "digest": "bedc9746688a02794bc845cc7329dde390a9495efedb2f296680ecbb77edd14e",
+      "penalize": false
+    },
+    "8453-004": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0xf6848f222e33c461b1b7b1da422f3b97c1fa7b224ed8ec5fbb775c4986bc3a61",
+          "txHash": "0x863aa191d857cc315f5c65d6a44f59abbdfcdea6e16d75b13b096ebd882d544e",
+          "logIndex": 27,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0xa0473ced0cd1bfb857e3e04b5fa4b6af18c5e44d",
+          "to": "0xc6758062163f7ed85369d7f51328be18d70329e7",
+          "amountRaw": "49874999999"
+        }
+      ],
+      "digest": "c17175698c286bb22418cd05d490e796c9c1434ec05ac313bbebadfe50e8099c",
+      "penalize": false
+    },
+    "8453-005": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0xc6e685ffef7802b02a54b9b6b70f66e75d5204e1e10844166d08bf5a777646c2",
+          "txHash": "0xf38529b33d8af8dda7b2bfa81dd183d6a46ddc7867ccc3038aa5c7ca7eee3dd3",
+          "logIndex": 0,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x67ba8dbedc6d7f93f0f5967aa2420715f1edc756",
+          "to": "0xe4a42541e0f1623539652d33c612e9aee950c827",
+          "amountRaw": "2568362330"
+        }
+      ],
+      "digest": "a832e28b00ad47535c22cdf7e0553bf413422dcbea3d8bf2e13ce6fd8fa9f462",
+      "penalize": false
+    },
+    "8453-006": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x9d6bf831b175c2a3f5d8556006a1e1f32b1dbdc52b18bee241896f7d568ab53b",
+          "txHash": "0xd26f81bb9c22004305b3239d9b717631b426df8c6e9d7b5cdf49b103ba7c3721",
+          "logIndex": 7,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0xe4a42541e0f1623539652d33c612e9aee950c827",
+          "to": "0xa0473ced0cd1bfb857e3e04b5fa4b6af18c5e44d",
+          "amountRaw": "809491736"
+        }
+      ],
+      "digest": "f73621b94e86277f158524a465d2c3561cc6c545e8066422d4db1ae3dd44774e",
+      "penalize": false
+    },
+    "8453-007": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x1e752e74deab8d2f599e3c75220b27df449006bed52fda789d05ff93127ee054",
+          "txHash": "0x2d6e28f2aa3fa3dcfc8b727faee4a8954ea562f7d3764d3e67dae68ed1173718",
+          "logIndex": 2,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x5ee0b52c889b56875d3f7ce8845ac973691fbf0d",
+          "to": "0x868eed6bad4bd368cd053b766f84cc727697589a",
+          "amountRaw": "45000000"
+        }
+      ],
+      "digest": "9ddb3dd56a953203c574d872bcd34a913aead047e06846be3f6a533c50c09cf6",
+      "penalize": false
+    },
+    "8453-008": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x63b424e7ec2c792258cb6f9eb50ceb74b04483eed1dc2832d011aa7e7390d8a2",
+          "txHash": "0x3d3e8548d1910151e471533c3439c5190355c864fc5218baadb18d6add5b1fc5",
+          "logIndex": 61,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x5a04a0c287a06ffff04d8761dc1bed79d1451f3a",
+          "to": "0x589a2314a2e05f45e40c4823da3ba58d421db3d8",
+          "amountRaw": "5000"
+        }
+      ],
+      "digest": "f053981c897cbcbf0a70787a4cd62ab5abee33cea036245538d330e82bc8f3f3",
+      "penalize": false
+    },
+    "8453-009": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x0652193f428e409eef87a49a905a1f8a51b43c75fc3c0c831bfd12f328c1807f",
+          "txHash": "0xcb11e3ba2adb62a30e968845aa281efad1866f5321b70cbb36f6ddd5c76cf913",
+          "logIndex": 1,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x5a04a0c287a06ffff04d8761dc1bed79d1451f3a",
+          "to": "0x589a2314a2e05f45e40c4823da3ba58d421db3d8",
+          "amountRaw": "5000"
+        }
+      ],
+      "digest": "8f7c2166a58f0b3cfcf16dd049158cde3e0f5913d81514aa99b3b330bb143953",
+      "penalize": false
+    },
+    "8453-010": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0xc6e604d1b446dc7c1c5ff10e587d51401cd3280da2a474d4091af473038fe79c",
+          "txHash": "0xf26aa0e116bc0969bbc5a40cf2368dca36bf49bfb7ef07c4bc82d00a05743f58",
+          "logIndex": 19,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0xb6f640892e679b64be5279b6e864e62b84f34897",
+          "to": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+          "amountRaw": "39815338"
+        }
+      ],
+      "digest": "5cb8b1b1c5738393dd6d130879954bc2813eb2ab708aa4fe2122a8d3e619f7f3",
+      "penalize": false
+    },
+    "8453-011": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x091d33a5a69de3013b4de1f084318f514338ddb361d22622e8d4ed525bb13351",
+          "txHash": "0x9182116da324e0f30a9eab21c5355c87a0aee30d48c4737c461949c4317c1f9a",
+          "logIndex": 9,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x5a04a0c287a06ffff04d8761dc1bed79d1451f3a",
+          "to": "0x589a2314a2e05f45e40c4823da3ba58d421db3d8",
+          "amountRaw": "5000"
+        }
+      ],
+      "digest": "ea827c2e80681a55084544a0ed0f2b18014d8339838e8d1955984b4e43475d6b",
+      "penalize": false
+    },
+    "8453-012": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0xa4dd7749963853afd5795a32f8795a931664e0efbfb350fe1cb5d98c421f4e46",
+          "txHash": "0x299dc20859a5c566c78e05b2584a75d6152bbcaca0a978df9b4ff6100672d10d",
+          "logIndex": 13,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x62b5452e80e50b047dcf6dd3fb6a1d266c678eb5",
+          "to": "0xe4a42541e0f1623539652d33c612e9aee950c827",
+          "amountRaw": "266268424"
+        }
+      ],
+      "digest": "e3af160b0a8f88c2b1734536c6b604408f0e500e4729e449d434d269238aba83",
+      "penalize": false
+    },
+    "8453-013": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0xb9256604bcf8dc72b5ce9ecc7b5f948c0f4fce3a481f9608dce792db789c03f5",
+          "txHash": "0x690e7cce820cc60a0b892e899f30f2f1894c8eeb9796570df8822f9e95b7ff3d",
+          "logIndex": 10,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0xe4a42541e0f1623539652d33c612e9aee950c827",
+          "to": "0x880db7dda4407d99508574e680d067d1164b3cfe",
+          "amountRaw": "2820139618"
+        }
+      ],
+      "digest": "55ba195b8ecf669914d49b321865515a9cb51ae544ef73c597ebdac1fa80ef96",
+      "penalize": false
+    },
+    "8453-014": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x2386d50b72da5ed373866e99eadd044d87812b6bc118cf9336b8cc3683ef5cc2",
+          "txHash": "0x266c987a72d7c629aefafaf36e91cdf2fef90b00d7c3f7f6369b97fe9cf2472a",
+          "logIndex": 8,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0xc67489dbd11f4d980db4313890dcfe4ca3f3ea27",
+          "to": "0xd80f5c0c76818cc52f0056d51713facc12311bc2",
+          "amountRaw": "28102487737"
+        }
+      ],
+      "digest": "f5dbd3ea4b19a48ead7f305187e02dbbb52b29c3b2a167a54c8406f4e9d40cce",
+      "penalize": false
+    },
+    "8453-015": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x05ffa339f7dc1fcf9c87f85d10bbc6e72e753e187a31e1adac2a37cc7a77788b",
+          "txHash": "0xa59cefc39e04131f06a9e5030db74f74389b09220379a66fe0ef479bdcc9a784",
+          "logIndex": 5,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x5a04a0c287a06ffff04d8761dc1bed79d1451f3a",
+          "to": "0x589a2314a2e05f45e40c4823da3ba58d421db3d8",
+          "amountRaw": "5000"
+        }
+      ],
+      "digest": "23533b85be2144238e4920648d0a93491763d8e004e3e795f5c6b0823ab2d492",
+      "penalize": false
+    },
+    "8453-016": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x0bd804b657b322e71a85dd4ee2bffc13a5aa8c19e889939f5a677efb897cc932",
+          "txHash": "0xaf60fed50b0a93b4c070283e0a412c95cbbd18f219d58c8b8d2a6089cb0d5fed",
+          "logIndex": 15,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x5a04a0c287a06ffff04d8761dc1bed79d1451f3a",
+          "to": "0x589a2314a2e05f45e40c4823da3ba58d421db3d8",
+          "amountRaw": "5000"
+        }
+      ],
+      "digest": "9a7e61ce4edcf864640bc2d693a6b2328bec0077813e8e23cfb49ff50a599a3b",
+      "penalize": false
+    },
+    "8453-017": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0xcfcda3c00ed9cd1bcc77cf2d59609362c48d8f81e99a314bb40055259c4b87e5",
+          "txHash": "0x0883972b7ef2ac3c97f256c937d024a9616ba60e30e87175f55b8e3a5279f444",
+          "logIndex": 19,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x7ea7b557f50c90f1586c918f8c5497ce1c9141fb",
+          "to": "0xc11a03bc7581a7734379d016985462f376ab5f60",
+          "amountRaw": "99994527"
+        }
+      ],
+      "digest": "c40b66e32b3d2ab8c8f2c6360a9089abc7b43b3683551b7da3d1bf44cb3eb4b3",
+      "penalize": false
+    },
+    "8453-018": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x349302864ddebe7e4410fb0ea07967fee16486859c56fb8add28a1d9d40237a3",
+          "txHash": "0x18d4a25eb25ac1042e9854dfc6e663c36819573d797881554cda819f437716e2",
+          "logIndex": 13,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0xa0208cb600eee0faac8b20a05942664fa6e05fd6",
+          "to": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+          "amountRaw": "18500"
+        }
+      ],
+      "digest": "31ab8f5a326cb719df5dcc05253c3591eb8b5f5ed757455ac0291d9fd948e058",
+      "penalize": false
+    },
+    "8453-019": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x5564ef60ba16c9fc0e88600588516daa5e401c74f439ff39157f243d51dbb862",
+          "txHash": "0x50ff169067cdf124e2e68e1e2bc2e172437c675bf0bebda46d5b19233b0a577f",
+          "logIndex": 33,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x3ff4c04e42572d91423b2af52376d3338d0f50c1",
+          "to": "0x67ba8dbedc6d7f93f0f5967aa2420715f1edc756",
+          "amountRaw": "3506737700"
+        }
+      ],
+      "digest": "9c4c62e96d454361e0a26916ed0e6b623fef969310ccd32f85c4f3c8dd72e25e",
+      "penalize": false
+    },
+    "8453-020": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0xf6848f222e33c461b1b7b1da422f3b97c1fa7b224ed8ec5fbb775c4986bc3a61",
+          "txHash": "0x0c53b541c3d5adea6e7ee6ed7dc0adcb895f402c353f3fc34a681a3d830bcfa9",
+          "logIndex": 85,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x67ba8dbedc6d7f93f0f5967aa2420715f1edc756",
+          "to": "0x3ff4c04e42572d91423b2af52376d3338d0f50c1",
+          "amountRaw": "49874999999"
+        }
+      ],
+      "digest": "e71a386b61b99dfe5d74efe2d734b6a14f63d7e69d8ce944fb0942ba262d6188",
+      "penalize": false
+    },
+    "8453-021": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0xc6e685ffef7802b02a54b9b6b70f66e75d5204e1e10844166d08bf5a777646c2",
+          "txHash": "0x7791598fe69ead2b0d7476df41265f736d7222e1d5eb3a4cadd284606a4192e3",
+          "logIndex": 4,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x0120833f9a895f3f75db17cc55b8ed95423022d8",
+          "to": "0xa0473ced0cd1bfb857e3e04b5fa4b6af18c5e44d",
+          "amountRaw": "500556839"
+        }
+      ],
+      "digest": "7c340f8f9277f36303e029a44a177d239aa49f85edac138a2f91312e0c63725a",
+      "penalize": false
+    },
+    "8453-022": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x9d6bf831b175c2a3f5d8556006a1e1f32b1dbdc52b18bee241896f7d568ab53b",
+          "txHash": "0xcc2cd2cf63d9c3bf55bfea05411b0b38f68191711155fad2bb5a1c74911821b1",
+          "logIndex": 36,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0xa0208cb600eee0faac8b20a05942664fa6e05fd6",
+          "to": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+          "amountRaw": "18500"
+        }
+      ],
+      "digest": "8929138c9386b6bfd70c49d3e78b672be6419b5307b839cb323e5723875edbe1",
+      "penalize": false
+    },
+    "8453-023": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x1e752e74deab8d2f599e3c75220b27df449006bed52fda789d05ff93127ee054",
+          "txHash": "0x22cc9edcecbf51deb588e55d6a097048f9b0a53652b91e62aad95e8e28d4e3db",
+          "logIndex": 6,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x924457d991a8cdc350ac07eb753bfcac0bb2b5ce",
+          "to": "0x27d28266b477f6df84b533251f45dc3f10df186b",
+          "amountRaw": "10000"
+        }
+      ],
+      "digest": "1180b1cb8a7f528eb30b3ad1e1dbae34eb2bc28a6641612f62a45999ee4ad8e5",
+      "penalize": false
+    },
+    "8453-024": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x63b424e7ec2c792258cb6f9eb50ceb74b04483eed1dc2832d011aa7e7390d8a2",
+          "txHash": "0x43ba275f46cd55372174e79a0879b13ece39ba69b8869fa570b5c789eeea26d4",
+          "logIndex": 62,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0x97897be72a3f1a1c1f231fbc42690fe9c8db8476",
+          "to": "0xc43a5e66052837cca6d374757e43f513194df2d2",
+          "amountRaw": "1000000"
+        }
+      ],
+      "digest": "076e353b232ad3edb7e855ddc73d6b2afab716231cb570884041856ecbf83dbd",
+      "penalize": false
+    },
+    "8453-025": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 8453,
+          "blockHash": "0x0652193f428e409eef87a49a905a1f8a51b43c75fc3c0c831bfd12f328c1807f",
+          "txHash": "0x08b195221713877f2a2726dffc29bf0b4444ed95fce4dc2b1261411c6728faed",
+          "logIndex": 3,
+          "factType": "erc20.transfer",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "from": "0xc0ffd969c0d7141b666ec26b7cd2518b10099eea",
+          "to": "0xc5de7f0514e7531dea5d71a30597c4cf131f533a",
+          "amountRaw": "118160234"
+        }
+      ],
+      "digest": "b53b6e80cd48c8a2194b863ce0192650f4ceac6f8c8221ef5ee06743c8995166",
+      "penalize": false
+    },
+    "56-001": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9",
+          "txHash": "0x293d0a8fc6f6b41d32a2cdc21586b481818cab2d25597fc5d0fb7ff181a2e614",
+          "logIndex": 32,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x46cf1cf8c69595804ba91dfdd8d6b960c9b0a7c4",
+          "to": "0x76801132a22801640284cd67f7dd41fed2926b6a",
+          "amountRaw": "490885196579395268592"
+        }
+      ],
+      "digest": "c76dead77d8900b2c06d2d72775b34c6e195b19644abb0360c59ee62f8ddb4c1",
+      "penalize": false
+    },
+    "56-002": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x26ec40a0ed11da87702134df16f6b162707fc3ad83d626548c2c55e74fdc7466",
+          "txHash": "0x0b7e9d72e6eaf8f6784554406a78efebe580d8c72bad1e8c76524d8d8b28e5f7",
+          "logIndex": 1,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x238a358808379702088667322f80ac48bad5e6c4",
+          "to": "0x1b91688f4b67fdd660b3a7ea95b3246548c03d55",
+          "amountRaw": "195597595037725566191"
+        }
+      ],
+      "digest": "b2a53cdc720c4fffd2053e3b18110483d7c6c2d723c02dd098ae38e03b267849",
+      "penalize": false
+    },
+    "56-003": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x41439411ce3476a2227ae505d85b41e655b5f10805f661b01faabd70e7099ed9",
+          "txHash": "0x84281d1b30abb3dff672575cb5907c05e3a8085e6ea1d8b3a9c6a4d2ffb2af76",
+          "logIndex": 28,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x247f51881d1e3ae0f759afb801413a6c948ef442",
+          "to": "0x7c4c7ac39f3db79b10400b17a2f67dd6a4e9fec3",
+          "amountRaw": "300016542247926267336"
+        }
+      ],
+      "digest": "369e51735f8d3fb7315c927026e01ecf8a4a42bad008fb715d36777803140d11",
+      "penalize": false
+    },
+    "56-004": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x24772d15e96c792cd968bed12403c3bc3c1ad0c0547b3be875096fd4fdc0cc35",
+          "txHash": "0xb10be75cc1414ee24b026aaa5ae369e451b8c51d726cfe486b4d6dd54e0ca4a1",
+          "logIndex": 1,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x9d3dcf820a4c304e7fc69f8b43fd6d69e1621ad8",
+          "to": "0x8d5f08300dfc4fc0c0cf3e6258384c3bb8edf3b7",
+          "amountRaw": "110000000000000000"
+        }
+      ],
+      "digest": "d8c7a36611cffe2e4cf99d4c3e2154b616abeee0f83a8e12e33471fecce1234f",
+      "penalize": false
+    },
+    "56-005": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x08d81bf5aa9c3ae0b20a9ab61b4bb8f1873f62fa64d54dec2fc5e433b4570b13",
+          "txHash": "0x86ea630cab207a2a47be663c0123ada2b5663b645cfe112af2cc362d4553d490",
+          "logIndex": 2,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x2fba633d7b9bfe947cfa7d2d86aef05014b41024",
+          "to": "0x172fcd41e0913e95784454622d1c3724f546f849",
+          "amountRaw": "92159759250718963939"
+        }
+      ],
+      "digest": "27ece7f7638d09c5dc54e745e3d91d3df666c858e09783637e74283ca2313497",
+      "penalize": false
+    },
+    "56-006": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x3cb574bac3656bc7a25190eba45525905ba7133e46b06324fb3fc9e0c35d332a",
+          "txHash": "0x6647c22a6b2d8fdc4ce3118351d4ee1d64ba2a69bd0a56005362be205d23acd4",
+          "logIndex": 33,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x4f31fa980a675570939b737ebdde0471a4be40eb",
+          "to": "0x415ed6cc20bdf1a022fab04b52902512dcce7b78",
+          "amountRaw": "228963414686229807303"
+        }
+      ],
+      "digest": "5a9ebe41d98b8b6d43ed8531b8c212c1a26657e0c99cc5b11283a3ca0a0b9fad",
+      "penalize": false
+    },
+    "56-007": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x0fd4bdb991ed70ca8d78dd2bf997c0d69e126e181cb1c75b10304917ca233506",
+          "txHash": "0x1124cb3b641ff9c11860340e82892d63f22b73d8facb11fcb3452306660501f9",
+          "logIndex": 40,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0xe4eabce58fbb2c42f768a83e6ace2e120dab7329",
+          "to": "0x50cfe7c1938db66a1a6d2e86d36f39fbef3d5c4a",
+          "amountRaw": "89133476229809824295"
+        }
+      ],
+      "digest": "0a940c843925b6bf33a1136bb313d6b64bfb33b10ccc28fb8056de656832e2f5",
+      "penalize": false
+    },
+    "56-008": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0xf4695b92a7e4705f5e2b4a8a9a546e9022b01448bd487804951bfd02c58c1221",
+          "txHash": "0x13f7c7a74d63d660b40bdef98c0bb01cdd3070899a0316152d17761803c902c7",
+          "logIndex": 32,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0xe3a505f5396562f67bf2d9122043356547045312",
+          "to": "0xb300000b72deaeb607a12d5f54773d1c19c7028d",
+          "amountRaw": "10002654932034473937"
+        }
+      ],
+      "digest": "7c3c19d21dc0741debdbb3b6582261af36ab3dc1cd70b2ad68b41c21e6ae76e3",
+      "penalize": false
+    },
+    "56-009": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x81541c2dcb367baee3fee40ebdbf481955923bb76de436ce2bcc3743858352f5",
+          "txHash": "0x58558e5c541de21d6190ce8ff0f69194065e6593e296caae030e306f7f105245",
+          "logIndex": 37,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x36696169c63e42cd08ce11f5deebbcebae652050",
+          "to": "0xfcd267264965410800ebc487c250aff45ce3c42b",
+          "amountRaw": "25430899613283328324"
+        }
+      ],
+      "digest": "a47b059eb30dea366bba5cb983b0e0cafcf4b73312bf85d4c09eba987c75fe29",
+      "penalize": false
+    },
+    "56-010": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x16733f10224aea0b7d018912b450c7e518d3312982f335b12bb8ed4f71ba2f95",
+          "txHash": "0x159c4f61cd735cf2b48815d766cf7637b54edd6f85a82a326b50f2ed9f629b32",
+          "logIndex": 5,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x238a358808379702088667322f80ac48bad5e6c4",
+          "to": "0x1ef25b4b44627b1bf63293034156e8ddc308c8e9",
+          "amountRaw": "125735009016681270184"
+        }
+      ],
+      "digest": "dcca49e14dc3e1152cfa49ed0827aa0c91059840e376acc19cb86f7651d13de9",
+      "penalize": false
+    },
+    "56-011": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x684816d2826c5860f10f148c3c0da4f3bf804e80f8e56caa19691e4a87923e97",
+          "txHash": "0x7150a3577e173e127eecadfa7a46691c46885c72f44b453eff8a05072aa8fbe0",
+          "logIndex": 9,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x238a358808379702088667322f80ac48bad5e6c4",
+          "to": "0x1ef25b4b44627b1bf63293034156e8ddc308c8e9",
+          "amountRaw": "312891859826713872322"
+        }
+      ],
+      "digest": "bbd750b5291d27daeb22fd4a55c780dfeed7fbf740bc2c9aa53b599e812e5b91",
+      "penalize": false
+    },
+    "56-012": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0xc74fa7b92a1f5069a0a5ab00076ad2c0ba5a9971e4028d2f5d61a38a916438c8",
+          "txHash": "0x03480510bc260bf713bb9890f297ac7308a4c1aa7a65137b933f889970068810",
+          "logIndex": 29,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0xec0749cbd6f661b881f151391a9ff85057805eef",
+          "to": "0x247f51881d1e3ae0f759afb801413a6c948ef442",
+          "amountRaw": "120000000000000000000"
+        }
+      ],
+      "digest": "fbf90474b16b8885b0af80f11b1983bd5ad69bc3cc26d50b664be9ea079fe7c0",
+      "penalize": false
+    },
+    "56-013": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x472fe50fcf72646cf5ae89a342269468d75e54e921ed9075501059b1e371d9c1",
+          "txHash": "0xe2139d37122da98603d10f67582f22ac4ef0e6f2178416c1891d5366b07ef4c2",
+          "logIndex": 103,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x46cf1cf8c69595804ba91dfdd8d6b960c9b0a7c4",
+          "to": "0x76801132a22801640284cd67f7dd41fed2926b6a",
+          "amountRaw": "1206529848023899125597"
+        }
+      ],
+      "digest": "46a91166472d420393da220ef26169d13f2f28d925fa62c7d567edf5974562a5",
+      "penalize": false
+    },
+    "56-014": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x5b98b1243b52e08b97a3663ce7fcf3e4235538bdb3999e387f0f9a894db6d8ef",
+          "txHash": "0xbd92f6eaf57f1eccb9105d0219eb2efc8d44dab3694b0752cb8092303192450d",
+          "logIndex": 44,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x238a358808379702088667322f80ac48bad5e6c4",
+          "to": "0x47f47288bfede512348883ca0a20660df9421e91",
+          "amountRaw": "92333940157195812304"
+        }
+      ],
+      "digest": "40e1e832392add40645ea0b76784bbbda78dd0e0ed3013bc5fa0f0c63fa0634c",
+      "penalize": false
+    },
+    "56-015": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0xcd2624f484ae5cafaa82409a4c5fad7cf96675433279aec11085d4827d202413",
+          "txHash": "0xd0b86821382386f9dbf580e972d6094effd80b727b89145e9a837c1cdbf7e9c4",
+          "logIndex": 0,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0xb4db9fcda97fd7b02eaf1e8317e6ddb04bacc1af",
+          "to": "0x1ef25b4b44627b1bf63293034156e8ddc308c8e9",
+          "amountRaw": "708752950462984044864"
+        }
+      ],
+      "digest": "25c76ae2187cb79f9dd64e297ba886f3ee30f9c8a60ce9a1e431e5e0ab93b972",
+      "penalize": false
+    },
+    "56-016": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x160ff9d7f4696d049c5406e6a3000d8799639690c4c901995a63b4641589abf9",
+          "txHash": "0x6e2828c8070e6e5e72a516d7f840f2a0d15f5ba176daed3ef03df6cf780dc785",
+          "logIndex": 0,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0xc55644e979f53358ffc7d39452e11f54ccd9b63d",
+          "to": "0xab3cae698d245f5dee8736e43a450249285e43f5",
+          "amountRaw": "60070000000000000000"
+        }
+      ],
+      "digest": "b9c8fb225db750868cae51d938b1c28388e363042ed253862b68cc3d2bbba6f3",
+      "penalize": false
+    },
+    "56-017": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x7f6c9a30c30fd6688676525f99925cf6ac30372425d5b70c74f0038f676336c9",
+          "txHash": "0x7692d27a35fb67fae1d018f0037a011a13715f60c7da2e033a099ac537eb270f",
+          "logIndex": 48,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0xb1ba60cdb44c88ec5366ab94dcb2f992b31f71f2",
+          "to": "0xc5cfec7f1041600072edefc72dc0603d7a1881f1",
+          "amountRaw": "769703001803589757487"
+        }
+      ],
+      "digest": "4112ebe2d063b397eaca3dcde9685c6dd42a67746433c51854d81638168d1083",
+      "penalize": false
+    },
+    "56-018": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x26ec40a0ed11da87702134df16f6b162707fc3ad83d626548c2c55e74fdc7466",
+          "txHash": "0xa533c23c376dc7547a9f0de3f56c1cee66484689cc0a204221f31358fc1ee26a",
+          "logIndex": 97,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x663092b787688c7d333021e28d2986cda62ed749",
+          "to": "0x004e46586882fc05b586e917a0b735524317c47d",
+          "amountRaw": "37000000000000000000"
+        }
+      ],
+      "digest": "85bfba1f6ae31b1313ae49e8cd5029e0239b33c83bd5c21c58513985aed9715f",
+      "penalize": false
+    },
+    "56-019": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x41439411ce3476a2227ae505d85b41e655b5f10805f661b01faabd70e7099ed9",
+          "txHash": "0xacf71919ac21fc82e7259e5731ab0d93358238e42df771b434bf54f1291caae0",
+          "logIndex": 32,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x46cf1cf8c69595804ba91dfdd8d6b960c9b0a7c4",
+          "to": "0x7c4c7ac39f3db79b10400b17a2f67dd6a4e9fec3",
+          "amountRaw": "799959947203406513619"
+        }
+      ],
+      "digest": "ebcc129f4643c86f394edf5c1b736f5275676b04aa0b15708f67f8901668274d",
+      "penalize": false
+    },
+    "56-020": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x24772d15e96c792cd968bed12403c3bc3c1ad0c0547b3be875096fd4fdc0cc35",
+          "txHash": "0xdf2e2490ac811a8491e5428e9028062ccdb016d0ef04473495b6a8fc6114e488",
+          "logIndex": 6,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x809b0065d389d0d2822a20aa5ec53a8ce8441bd4",
+          "to": "0xa71180a5bfbc0dbd18f7b355e4afa101a319ff6a",
+          "amountRaw": "391530000000000000000"
+        }
+      ],
+      "digest": "b4935601b882159329e810e18f63a86afb7cfa0eeb26ae52fce226c810462488",
+      "penalize": false
+    },
+    "56-021": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x08d81bf5aa9c3ae0b20a9ab61b4bb8f1873f62fa64d54dec2fc5e433b4570b13",
+          "txHash": "0x5accaa05892c9eca10a4f5334d8ee7a94fc866de7ac13932a8010a4f07ba8c8a",
+          "logIndex": 38,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x172fcd41e0913e95784454622d1c3724f546f849",
+          "to": "0x1b81d678ffb9c0263b24a97847620c99d213eb14",
+          "amountRaw": "230326533383349421195"
+        }
+      ],
+      "digest": "a01302dc63176ad88b16113e3fc5a1a92aa691137f5d168f4382fd1b7199189f",
+      "penalize": false
+    },
+    "56-022": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x3cb574bac3656bc7a25190eba45525905ba7133e46b06324fb3fc9e0c35d332a",
+          "txHash": "0xadcaab34a6199e6bf0e72c8426e6aa5adbdb50b42f882ed31abe3961605b2ac9",
+          "logIndex": 61,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x172fcd41e0913e95784454622d1c3724f546f849",
+          "to": "0x01166078c63878b7a7a0546d4bdf23bfcb4db14f",
+          "amountRaw": "27454246202634031765"
+        }
+      ],
+      "digest": "45f8f4c950f33dbe5fe761ae1ce84e3e0ae543a96328b12db5b6d84a5676b06b",
+      "penalize": false
+    },
+    "56-023": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x0fd4bdb991ed70ca8d78dd2bf997c0d69e126e181cb1c75b10304917ca233506",
+          "txHash": "0x9ecfcee7206dec473f4f30dd319f1333f05172bd9927bca008dfa040cdd96cfc",
+          "logIndex": 62,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x172fcd41e0913e95784454622d1c3724f546f849",
+          "to": "0x26f807a591663304570dec9dd3d7d93b328dd654",
+          "amountRaw": "66362870669452011263"
+        }
+      ],
+      "digest": "f153d85237f37b9a740a42b8b68e8d3ab30140131a189b10ab268de1d8ef697d",
+      "penalize": false
+    },
+    "56-024": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0xf4695b92a7e4705f5e2b4a8a9a546e9022b01448bd487804951bfd02c58c1221",
+          "txHash": "0x404fa89f4f759fe6639389a00ec9c3ceb2f9c5df896add3ca74426e9ac492cbd",
+          "logIndex": 42,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x9e229b12cc9081d6a510b29ccbd6311743e277ed",
+          "to": "0x247f51881d1e3ae0f759afb801413a6c948ef442",
+          "amountRaw": "150137369351683487344"
+        }
+      ],
+      "digest": "412d93d061153f471433980bc52d687c07bb937758289280fc0246e52ad78673",
+      "penalize": false
+    },
+    "56-025": {
+      "status": "VERIFIED",
+      "reason": "two matching finalized receipts",
+      "facts": [
+        {
+          "chainId": 56,
+          "blockHash": "0x81541c2dcb367baee3fee40ebdbf481955923bb76de436ce2bcc3743858352f5",
+          "txHash": "0x37b27e6f7155cd3b7fd6025d66cb9797afeea49bc07f8792e8520a62d5204767",
+          "logIndex": 53,
+          "factType": "erc20.transfer",
+          "asset": "0x55d398326f99059ff775485246999027b3197955",
+          "from": "0x4f31fa980a675570939b737ebdde0471a4be40eb",
+          "to": "0x1de460f363af910f51726def188f9004276bf4bc",
+          "amountRaw": "218361676732810841305"
+        }
+      ],
+      "digest": "c2aac6cdb4f6e400305dae3a58a307b715d1ae0835175a151f8f73fd3dd56397",
+      "penalize": false
+    }
+  }
+}

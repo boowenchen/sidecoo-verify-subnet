@@ -1,0 +1,17 @@
+{
+  "name": "pytest",
+  "argv": [
+    "./.venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "--basetemp",
+    "./.work/pytest-full",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "startedUtc": "2026-12-09T17:20:26.500270+00:00",
+  "elapsedSeconds": 60.529,
+  "exitCode": 0,
+  "log": "pytest.log"
+}

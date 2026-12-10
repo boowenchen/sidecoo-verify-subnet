@@ -1,0 +1,12 @@
+{
+  "name": "blind-isolated",
+  "argv": [
+    "./.venv/bin/python",
+    "-m",
+    "benchmarks.blind_suite_isolated"
+  ],
+  "startedUtc": "2026-12-09T16:43:28.911845+00:00",
+  "elapsedSeconds": 13.605,
+  "exitCode": 0,
+  "log": "blind-isolated.log"
+}

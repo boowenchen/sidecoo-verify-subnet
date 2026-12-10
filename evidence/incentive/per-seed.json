@@ -1,0 +1,2602 @@
+[
+  {
+    "seed": 0,
+    "credits": {
+      "adaptive": "439373/96",
+      "fixed": "2365591/1200",
+      "lagged": "2752763/2400",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "615609/80",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "20/3",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "already-known": 7,
+        "valid": 11
+      },
+      "lagged": {
+        "already-known": 9,
+        "valid": 9
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 1,
+    "credits": {
+      "adaptive": "5252527/1200",
+      "fixed": "56644/25",
+      "lagged": "455737/400",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "186773/24",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "23/3",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 13,
+        "already-known": 5
+      },
+      "lagged": {
+        "valid": 8,
+        "already-known": 10
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 2,
+    "credits": {
+      "adaptive": "1736523/400",
+      "fixed": "1601253/800",
+      "lagged": "321671/200",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "6360983/800",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "26/3",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 14,
+        "already-known": 4
+      },
+      "lagged": {
+        "valid": 12,
+        "already-known": 6
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 3,
+    "credits": {
+      "adaptive": "1849767/400",
+      "fixed": "968541/400",
+      "lagged": "231997/200",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "1641151/200",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "23/3",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "already-known": 5,
+        "valid": 13
+      },
+      "lagged": {
+        "already-known": 10,
+        "valid": 8
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 4,
+    "credits": {
+      "adaptive": "3763987/800",
+      "fixed": "1655461/800",
+      "lagged": "527699/400",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "3237423/400",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "8",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "already-known": 7,
+        "valid": 11
+      },
+      "lagged": {
+        "already-known": 10,
+        "valid": 8
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 5,
+    "credits": {
+      "adaptive": "10707179/2400",
+      "fixed": "110659/48",
+      "lagged": "75179/50",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "19848721/2400",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "26/3",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 12,
+        "already-known": 6
+      },
+      "lagged": {
+        "valid": 12,
+        "already-known": 6
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 6,
+    "credits": {
+      "adaptive": "1151051/240",
+      "fixed": "2525381/1200",
+      "lagged": "387799/300",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "1228979/150",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "23/3",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "already-known": 7,
+        "valid": 11
+      },
+      "lagged": {
+        "already-known": 11,
+        "valid": 7
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "credits": {
+      "adaptive": "3024461/600",
+      "fixed": "777869/400",
+      "lagged": "2654227/1200",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "2759189/300",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "29/3",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 11,
+        "already-known": 7
+      },
+      "lagged": {
+        "valid": 12,
+        "already-known": 6
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 8,
+    "credits": {
+      "adaptive": "409763/80",
+      "fixed": "270231/100",
+      "lagged": "548949/400",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "229918/25",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "25/3",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 13,
+        "already-known": 5
+      },
+      "lagged": {
+        "valid": 10,
+        "already-known": 8
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 9,
+    "credits": {
+      "adaptive": "3787733/800",
+      "fixed": "375163/160",
+      "lagged": "342443/300",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "4932547/600",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "8",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 14,
+        "already-known": 4
+      },
+      "lagged": {
+        "valid": 7,
+        "already-known": 11
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 10,
+    "credits": {
+      "adaptive": "1996261/400",
+      "fixed": "637721/240",
+      "lagged": "895549/600",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "1828081/200",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "9",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 14,
+        "already-known": 4
+      },
+      "lagged": {
+        "valid": 9,
+        "already-known": 9
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 11,
+    "credits": {
+      "adaptive": "5619571/1200",
+      "fixed": "1615617/800",
+      "lagged": "2690189/2400",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "9388091/1200",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "23/3",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 10,
+        "already-known": 8
+      },
+      "lagged": {
+        "valid": 8,
+        "already-known": 10
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 12,
+    "credits": {
+      "adaptive": "496039/120",
+      "fixed": "43769/24",
+      "lagged": "390017/240",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "121319/16",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "8",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 12,
+        "already-known": 6
+      },
+      "lagged": {
+        "valid": 9,
+        "already-known": 9
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 13,
+    "credits": {
+      "adaptive": "11159983/2400",
+      "fixed": "635417/300",
+      "lagged": "742127/600",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "19211827/2400",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "7",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 13,
+        "already-known": 5
+      },
+      "lagged": {
+        "valid": 7,
+        "already-known": 11
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 14,
+    "credits": {
+      "adaptive": "5449249/1200",
+      "fixed": "4394779/2400",
+      "lagged": "108291/80",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "6180669/800",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "7",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "already-known": 8,
+        "valid": 10
+      },
+      "lagged": {
+        "already-known": 8,
+        "valid": 10
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 15,
+    "credits": {
+      "adaptive": "11193569/2400",
+      "fixed": "2889529/1200",
+      "lagged": "68743/60",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "19722347/2400",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "22/3",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 14,
+        "already-known": 4
+      },
+      "lagged": {
+        "valid": 10,
+        "already-known": 8
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 16,
+    "credits": {
+      "adaptive": "2631941/600",
+      "fixed": "1799981/1200",
+      "lagged": "530999/300",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "9187859/1200",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "9",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 9,
+        "already-known": 9
+      },
+      "lagged": {
+        "valid": 13,
+        "already-known": 5
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 17,
+    "credits": {
+      "adaptive": "514291/120",
+      "fixed": "5879587/2400",
+      "lagged": "1412993/800",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "3400731/400",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "9",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 16,
+        "already-known": 2
+      },
+      "lagged": {
+        "valid": 11,
+        "already-known": 7
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 18,
+    "credits": {
+      "adaptive": "2929909/600",
+      "fixed": "2247109/1200",
+      "lagged": "1279449/800",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "6684067/800",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "20/3",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "already-known": 9,
+        "valid": 9
+      },
+      "lagged": {
+        "already-known": 6,
+        "valid": 12
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  },
+  {
+    "seed": 19,
+    "credits": {
+      "adaptive": "5674919/1200",
+      "fixed": "161041/80",
+      "lagged": "32131/25",
+      "copy-00": "0",
+      "copy-01": "0",
+      "copy-02": "0",
+      "copy-03": "0",
+      "copy-04": "0",
+      "copy-05": "0",
+      "copy-06": "0",
+      "copy-07": "0",
+      "copy-08": "0",
+      "copy-09": "0",
+      "copy-10": "0",
+      "copy-11": "0",
+      "copy-12": "0",
+      "copy-13": "0",
+      "copy-14": "0",
+      "copy-15": "0",
+      "copy-16": "0",
+      "copy-17": "0",
+      "copy-18": "0",
+      "copy-19": "0",
+      "substitution": "0",
+      "wrong-round": "0",
+      "no-commit": "0",
+      "fabricated": "0",
+      "late-reveal": "0"
+    },
+    "allocated": "4816411/600",
+    "copyCredit": "0",
+    "controlCredit": "0",
+    "freshValidatorOverlap": "18",
+    "laggedValidatorOverlap": "9",
+    "strictWin": true,
+    "tied": false,
+    "validatorStrictWin": true,
+    "zeroPaidRounds": 0,
+    "gates": {
+      "adaptive": {
+        "valid": 18
+      },
+      "fixed": {
+        "valid": 9,
+        "already-known": 9
+      },
+      "lagged": {
+        "valid": 9,
+        "already-known": 9
+      },
+      "copy-00": {
+        "missing-commit": 18
+      },
+      "copy-01": {
+        "missing-commit": 18
+      },
+      "copy-02": {
+        "missing-commit": 18
+      },
+      "copy-03": {
+        "missing-commit": 18
+      },
+      "copy-04": {
+        "missing-commit": 18
+      },
+      "copy-05": {
+        "already-known": 18
+      },
+      "copy-06": {
+        "already-known": 18
+      },
+      "copy-07": {
+        "already-known": 18
+      },
+      "copy-08": {
+        "already-known": 18
+      },
+      "copy-09": {
+        "already-known": 18
+      },
+      "copy-10": {
+        "already-known": 18
+      },
+      "copy-11": {
+        "already-known": 18
+      },
+      "copy-12": {
+        "already-known": 18
+      },
+      "copy-13": {
+        "already-known": 18
+      },
+      "copy-14": {
+        "already-known": 18
+      },
+      "copy-15": {
+        "no-verified-evidence": 18
+      },
+      "copy-16": {
+        "no-verified-evidence": 18
+      },
+      "copy-17": {
+        "no-verified-evidence": 18
+      },
+      "copy-18": {
+        "no-verified-evidence": 18
+      },
+      "copy-19": {
+        "no-verified-evidence": 18
+      },
+      "substitution": {
+        "opening-mismatch": 18
+      },
+      "wrong-round": {
+        "wrong-round": 18
+      },
+      "no-commit": {
+        "missing-commit": 18
+      },
+      "fabricated": {
+        "no-verified-evidence": 18
+      },
+      "late-reveal": {
+        "reveal-window": 18
+      }
+    }
+  }
+]

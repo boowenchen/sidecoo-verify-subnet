@@ -1,0 +1,15 @@
+{
+  "name": "judge-pool-replay",
+  "argv": [
+    "./.venv/bin/python",
+    "scripts/judge_replay.py",
+    "--case-id",
+    "pool-8453-68212483",
+    "--output",
+    "./evidence/runs/judge-pool.json"
+  ],
+  "startedUtc": "2026-12-09T17:18:56.036449+00:00",
+  "elapsedSeconds": 59.978,
+  "exitCode": 0,
+  "log": "judge-pool-replay.log"
+}
